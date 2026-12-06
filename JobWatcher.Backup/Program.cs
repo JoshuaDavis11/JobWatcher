@@ -99,18 +99,25 @@ if (candidates.Count > 0)
 {
     Dictionary<string, (bool Relevant, string Reason)> decisions = new();
     var apiKey = Env("GEMINI_API_KEY");
+    Console.WriteLine($"Candidates needing a relevance decision: {candidates.Count}");
     if (!string.IsNullOrWhiteSpace(apiKey))
     {
+        // Separate client: AI calls can legitimately take longer than the 60s used for job sites.
+        using var aiHttp = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
+        var errors = new List<string>();
         try
         {
-            decisions = await new GeminiClassifier(http, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-latest")
-                .ClassifyAsync(candidates, cts.Token);
+            decisions = await new GeminiClassifier(aiHttp, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-latest")
+                .ClassifyAsync(candidates, errors, cts.Token);
         }
-        catch (Exception ex)
-        {
-            Console.WriteLine($"AI check failed, using keyword rules: {ex.Message}");
-            aiNote = "AI check unavailable this run; used keyword rules.";
-        }
+        catch (Exception ex) { errors.Add(ex.Message); }
+
+        Console.WriteLine($"AI decided {decisions.Count}/{candidates.Count}" +
+                          (errors.Count > 0 ? $"; {errors.Count} batch(es) failed: {errors[0]}" : ""));
+        if (decisions.Count < candidates.Count)
+            aiNote = decisions.Count == 0
+                ? "AI check unavailable this run; used keyword rules."
+                : $"AI check partly failed; {candidates.Count - decisions.Count} listing(s) used keyword rules.";
     }
     foreach (var l in candidates)
     {

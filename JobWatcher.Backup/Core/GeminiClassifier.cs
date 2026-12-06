@@ -26,11 +26,39 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
         training is provided) SHOULD be marked relevant, with the caveat in the reason.
         """;
 
+    /// <summary>
+    /// Classifies in small batches. A batch that fails (after one retry) is simply left out of the result,
+    /// so only those listings fall back to keyword rules. <paramref name="errors"/> collects the failure messages.
+    /// </summary>
     public async Task<Dictionary<string, (bool Relevant, string Reason)>> ClassifyAsync(
-        IReadOnlyList<JobListing> jobs, CancellationToken ct)
+        IReadOnlyList<JobListing> jobs, List<string> errors, CancellationToken ct)
     {
         var result = new Dictionary<string, (bool, string)>();
-        foreach (var batch in jobs.Chunk(25))
+        foreach (var batch in jobs.Chunk(8))
+        {
+            for (var attempt = 1; attempt <= 2; attempt++)
+            {
+                try
+                {
+                    using var perCall = CancellationTokenSource.CreateLinkedTokenSource(ct);
+                    perCall.CancelAfter(TimeSpan.FromSeconds(120));
+                    foreach (var kv in await ClassifyBatchAsync(batch, perCall.Token)) result[kv.Key] = kv.Value;
+                    break;
+                }
+                catch (Exception ex) when (!ct.IsCancellationRequested)
+                {
+                    if (attempt == 2) errors.Add(ex.Message);
+                    else await Task.Delay(3000, ct);
+                }
+            }
+            await Task.Delay(1500, ct); // stay well under free-tier per-minute limits
+        }
+        return result;
+    }
+
+    private async Task<Dictionary<string, (bool, string)>> ClassifyBatchAsync(JobListing[] batch, CancellationToken ct)
+    {
+        var result = new Dictionary<string, (bool, string)>();
         {
             var items = new JsonArray();
             foreach (var j in batch)
@@ -80,7 +108,6 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
                 var reason = el.TryGetProperty("reason", out var rs) ? rs.GetString() ?? "" : "";
                 result[key] = (relevant, "AI: " + reason);
             }
-            await Task.Delay(1500, ct); // stay well under free-tier per-minute limits
         }
         return result;
     }
