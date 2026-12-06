@@ -1,0 +1,127 @@
+using System.Text.Json.Nodes;
+using JobWatcher.Backup.Core;
+
+namespace JobWatcher.Backup.Sources;
+
+/// <summary>SmartRecruiters public postings API (used by NEXTDC).</summary>
+public sealed class SmartRecruitersSource(string name, string companyId, string companyName) : IJobSource
+{
+    public string Name => name;
+
+    public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
+    {
+        var results = new List<JobListing>();
+        for (var offset = 0; offset < 1000; offset += 100)
+        {
+            var json = await SourceHelpers.GetJsonAsync(http,
+                $"https://api.smartrecruiters.com/v1/companies/{companyId}/postings?limit=100&offset={offset}", ct);
+            var content = json?["content"]?.AsArray() ?? [];
+            foreach (var p in content)
+            {
+                var loc = p?["location"];
+                var location = string.Join(", ", new[] { SourceHelpers.Str(loc?["city"]), SourceHelpers.Str(loc?["region"]), SourceHelpers.Str(loc?["country"]) }
+                    .Where(s => s.Length > 0));
+                var id = SourceHelpers.Str(p?["id"]);
+                results.Add(new JobListing(
+                    Source: Name,
+                    Id: id,
+                    Title: SourceHelpers.Str(p?["name"]),
+                    Company: companyName,
+                    Location: location,
+                    Url: $"https://jobs.smartrecruiters.com/{companyId}/{id}",
+                    PostedAt: SourceHelpers.Date(p?["releasedDate"]),
+                    Summary: SourceHelpers.Str(p?["experienceLevel"]?["label"])));
+            }
+            await SourceHelpers.Pause(ct);
+            if (content.Count < 100) break;
+        }
+        return results;
+    }
+}
+
+/// <summary>Workable public jobs API (used by CDC Data Centres and Datacom).</summary>
+public sealed class WorkableSource(string name, string accountSlug, string companyName) : IJobSource
+{
+    public string Name => name;
+
+    public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
+    {
+        var results = new List<JobListing>();
+        string? token = null;
+        for (var page = 0; page < 30; page++)
+        {
+            var body = new JsonObject
+            {
+                ["query"] = "", ["location"] = new JsonArray(), ["department"] = new JsonArray(),
+                ["worktype"] = new JsonArray(), ["remote"] = new JsonArray()
+            };
+            if (token != null) body["token"] = token;
+
+            var json = await SourceHelpers.PostJsonAsync(http, $"https://apply.workable.com/api/v3/accounts/{accountSlug}/jobs", body, ct);
+            foreach (var j in json?["results"]?.AsArray() ?? [])
+            {
+                if (SourceHelpers.Str(j?["isInternal"]) == "true") continue;
+                var loc = j?["location"];
+                var location = string.Join(", ", new[] { SourceHelpers.Str(loc?["city"]), SourceHelpers.Str(loc?["region"]), SourceHelpers.Str(loc?["country"]) }
+                    .Where(s => s.Length > 0));
+                var code = SourceHelpers.Str(j?["shortcode"]);
+                results.Add(new JobListing(
+                    Source: Name,
+                    Id: code,
+                    Title: SourceHelpers.Str(j?["title"]),
+                    Company: companyName,
+                    Location: location,
+                    Url: $"https://apply.workable.com/{accountSlug}/j/{code}/",
+                    PostedAt: SourceHelpers.Date(j?["published"]),
+                    Summary: j?["department"] is System.Text.Json.Nodes.JsonArray deps
+                        ? string.Join(", ", deps.Select(SourceHelpers.Str))
+                        : SourceHelpers.Str(j?["department"])));
+            }
+            token = SourceHelpers.Str(json?["nextPage"]);
+            await SourceHelpers.Pause(ct);
+            if (token.Length == 0) break;
+        }
+        return results;
+    }
+}
+
+/// <summary>Workday career sites (used by Equinix). Searches with a text query per call.</summary>
+public sealed class WorkdaySource(string name, string host, string tenant, string site, string companyName, IEnumerable<string> searches) : IJobSource
+{
+    public string Name => name;
+
+    public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
+    {
+        var results = new Dictionary<string, JobListing>();
+        foreach (var search in searches)
+        {
+            for (var offset = 0; offset < 200; offset += 20)
+            {
+                var body = new JsonObject
+                {
+                    ["appliedFacets"] = new JsonObject(), ["limit"] = 20, ["offset"] = offset, ["searchText"] = search
+                };
+                var json = await SourceHelpers.PostJsonAsync(http, $"https://{host}/wday/cxs/{tenant}/{site}/jobs", body, ct);
+                var postings = json?["jobPostings"]?.AsArray() ?? [];
+                foreach (var p in postings)
+                {
+                    var path = SourceHelpers.Str(p?["externalPath"]);
+                    // Requisition id is the trailing "_JR-123456" part of the path.
+                    var id = path.Contains('_') ? path[(path.LastIndexOf('_') + 1)..] : path;
+                    if (id.Length == 0 || results.ContainsKey(id)) continue;
+                    results[id] = new JobListing(
+                        Source: Name,
+                        Id: id,
+                        Title: SourceHelpers.Str(p?["title"]),
+                        Company: companyName,
+                        Location: SourceHelpers.Str(p?["locationsText"]),
+                        Url: $"https://{host}/{site}{path}",
+                        Summary: SourceHelpers.Str(p?["postedOn"]));
+                }
+                await SourceHelpers.Pause(ct);
+                if (postings.Count < 20) break;
+            }
+        }
+        return results.Values.ToList();
+    }
+}

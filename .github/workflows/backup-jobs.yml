@@ -1,0 +1,97 @@
+name: Backup job watcher
+
+# Daily check + Sunday summary for backup-career listings (data centre trainee roles,
+# Sydney Trains / TfNSW apprenticeships). Posts to Discord. Memory of what has
+# already been seen lives on the separate `backup-jobs-state` branch, so the bot
+# never commits to master.
+#
+# Note: GitHub only runs `schedule` triggers from the DEFAULT branch, so this file
+# must be merged into master to run automatically. Times are UTC.
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # daily  ~8:17am Sydney (AEDT) / 7:17am (AEST)
+    - cron: "13 7 * * 0"    # Sunday ~6:13pm Sydney (AEDT) / 5:13pm (AEST) - weekly summary
+  # On pull requests that change the watcher: run self-tests + a dry run (prints, never posts or saves).
+  pull_request:
+    paths:
+      - "JobWatcher.Backup/**"
+      - ".github/workflows/backup-jobs.yml"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run = daily check, digest = weekly summary, selftest = offline tests"
+        type: choice
+        options: [run, digest, selftest]
+        default: run
+      dry_run:
+        description: "Print messages instead of posting, and don't save state"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backup-job-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Check out state branch (create it on first run)
+        run: |
+          git config --global user.name "backup-job-watcher[bot]"
+          git config --global user.email "backup-job-watcher@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin backup-jobs-state >/dev/null 2>&1; then
+            git fetch --depth=1 origin backup-jobs-state
+            git worktree add state-branch FETCH_HEAD
+            git -C state-branch switch -c backup-jobs-state
+          else
+            git worktree add --orphan -b backup-jobs-state state-branch
+          fi
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Pick mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "mode=run" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "13 7 * * 0" ]; then
+            echo "mode=digest" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=run" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run watcher
+        working-directory: JobWatcher.Backup
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          STATE_PATH: ${{ github.workspace }}/state-branch/backup-jobs.json
+          DRY_RUN: ${{ (github.event_name == 'pull_request' || inputs.dry_run) && 'true' || 'false' }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; fi
+          dotnet run -c Release -- ${{ steps.mode.outputs.mode }}
+
+      - name: Save state
+        if: ${{ github.event_name != 'pull_request' && steps.mode.outputs.mode != 'selftest' && !inputs.dry_run }}
+        working-directory: state-branch
+        run: |
+          if [ ! -f backup-jobs.json ]; then echo "No state file written"; exit 0; fi
+          git add backup-jobs.json
+          if git diff --cached --quiet; then echo "State unchanged"; exit 0; fi
+          git commit -m "Update backup job watcher state [skip ci]"
+          git push origin backup-jobs-state
