@@ -99,6 +99,10 @@ public static class SelfTest
         Check(!Filters.StrictRule(L("Senior Data Center Support Services Technician", "Sydney")).Relevant, "senior excluded by keyword rule");
         Check(!Filters.StrictRule(L("Data Center Critical Facilities VI (Shift lead)", "Sydney")).Relevant, "level VI excluded");
         Check(Filters.StrictRule(L("24/7 Data Centre Technician", "Horsley Park")).Relevant, "24/7 DC technician kept");
+        Check(!Filters.StrictRule(L("Logistics Specialist, Data Center Operations, SYD InfraOps", "Sydney")).Relevant, "logistics specialist excluded");
+        Check(!Filters.StrictRule(L("Software Development Engineer, Data Center Life Cycle (DCLC)", "Sydney")).Relevant, "SDE excluded by keyword rule");
+        Check(Filters.StrictRule(L("Data Center Engineering Operations Trainee", "Sydney")).Relevant, "engineering ops trainee kept");
+        Check(Filters.StrictRule(L("Critical Environment Technician (Business Hours)", "Eastern Creek")).Relevant, "critical environment technician kept");
         Check(Filters.TitleSimilarity("Datacenter IT Technician Trainee (6 months)", "Data Center IT Technician Trainee") >= 0.75,
             "spelling variants treated as same title");
     }

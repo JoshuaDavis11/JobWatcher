@@ -48,27 +48,35 @@ public static class Filters
     public static bool LooksPossiblyRelevant(JobListing job) =>
         RoleWords.IsMatch(job.Title) || RoleWords.IsMatch(job.Summary);
 
-    private static readonly Regex StrictInclude = new(
-        @"data\s*cent(er|re)|datacent(er|re)|trainee|traineeship|apprentic|graduate|cadet|junior|entry[\s-]?level|" +
-        @"critical\s+environment\s+technician|telecom|remote\s+hands|expression\s+of\s+interest",
+    // Entry-level signals that are enough on their own.
+    private static readonly Regex EntryLevelWords = new(
+        @"trainee|traineeship|apprentic|graduate|\bgrad\b|cadet|junior|entry[\s-]?level|remote\s+hands|expression\s+of\s+interest",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex SeniorWords = new(
         @"\b(senior|sr\.?|lead|principal|manager|director|head|chief|architect|executive|vp|president|" +
-        @"staff|expert|specialist\s+iii|level\s+[3-9]|iii|iv|v|vi)\b|commissioning|design\s+(manager|engineer)",
+        @"staff|expert|level\s+[3-9]|iii|iv|v|vi)\b|commissioning|design\s+(manager|engineer)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    // Professional / non-technician roles that usually need experience (kept only if they also say trainee/graduate etc).
+    private static readonly Regex ExperiencedRoleWords = new(
+        @"\b(engineer|developer|specialist|analyst|consultant|logistics|security|coordinator|planner|officer)\b",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     /// <summary>
-    /// Fallback relevance rule used when the AI check is unavailable:
-    /// entry-level-sounding data centre / trainee / apprentice roles, excluding senior titles.
+    /// Fallback relevance rule used when the AI check is unavailable. Deliberately conservative:
+    /// trainee / apprentice / graduate / junior roles, or technician roles in data centre / IT / telecoms,
+    /// excluding senior titles and experienced professional roles.
     /// </summary>
     public static (bool Relevant, string Reason) StrictRule(JobListing job)
     {
-        if (SeniorWords.IsMatch(job.Title)) return (false, "keyword rule: senior/lead title");
-        if (StrictInclude.IsMatch(job.Title)) return (true, "keyword rule: entry-level / data centre / trainee title");
-        if (Regex.IsMatch(job.Title, @"technician", RegexOptions.IgnoreCase) &&
-            Regex.IsMatch(job.Title + " " + job.Summary, @"data|critical|telecom|network|it\b", RegexOptions.IgnoreCase))
-            return (true, "keyword rule: technician role");
+        var title = job.Title;
+        if (SeniorWords.IsMatch(title)) return (false, "keyword rule: senior/lead title");
+        if (EntryLevelWords.IsMatch(title)) return (true, "keyword rule: trainee / apprentice / graduate / junior title");
+        if (ExperiencedRoleWords.IsMatch(title)) return (false, "keyword rule: experienced professional role");
+        if (Regex.IsMatch(title, @"technician", RegexOptions.IgnoreCase) &&
+            Regex.IsMatch(title + " " + job.Summary, @"data|critical|telecom|network|\bit\b|hardware", RegexOptions.IgnoreCase))
+            return (true, "keyword rule: data centre / IT technician role");
         return (false, "keyword rule: no entry-level match");
     }
 
