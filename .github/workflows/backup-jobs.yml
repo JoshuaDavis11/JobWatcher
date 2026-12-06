@@ -12,6 +12,11 @@ on:
   schedule:
     - cron: "17 21 * * *"   # daily  ~8:17am Sydney (AEDT) / 7:17am (AEST)
     - cron: "13 7 * * 0"    # Sunday ~6:13pm Sydney (AEDT) / 5:13pm (AEST) - weekly summary
+  # On pull requests that change the watcher: run self-tests + a dry run (prints, never posts or saves).
+  pull_request:
+    paths:
+      - "JobWatcher.Backup/**"
+      - ".github/workflows/backup-jobs.yml"
   workflow_dispatch:
     inputs:
       mode:
@@ -59,7 +64,9 @@ jobs:
       - name: Pick mode
         id: mode
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "mode=run" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "13 7 * * 0" ]; then
             echo "mode=digest" >> "$GITHUB_OUTPUT"
@@ -74,11 +81,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           STATE_PATH: ${{ github.workspace }}/state-branch/backup-jobs.json
-          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
-        run: dotnet run -c Release -- ${{ steps.mode.outputs.mode }}
+          DRY_RUN: ${{ (github.event_name == 'pull_request' || inputs.dry_run) && 'true' || 'false' }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; fi
+          dotnet run -c Release -- ${{ steps.mode.outputs.mode }}
 
       - name: Save state
-        if: ${{ steps.mode.outputs.mode != 'selftest' && !inputs.dry_run }}
+        if: ${{ github.event_name != 'pull_request' && steps.mode.outputs.mode != 'selftest' && !inputs.dry_run }}
         working-directory: state-branch
         run: |
           if [ ! -f backup-jobs.json ]; then echo "No state file written"; exit 0; fi
