@@ -25,7 +25,7 @@ public sealed class SeekSourceTests : IDisposable
     {
         var (jobs, _) = await Fetch(new SeekSearch("junior software developer", "All Sydney NSW"));
 
-        Assert.Equal(["90000001", "90000002", "90000003"], jobs.Select(j => j.Id));
+        Assert.Equal(["90000001", "90000002", "90000003", "90000004"], jobs.Select(j => j.Id));
         var junior = jobs[0];
         Assert.Equal("SEEK", junior.Source);
         Assert.Equal("Junior Software Developer", junior.Title);
@@ -65,6 +65,32 @@ public sealed class SeekSourceTests : IDisposable
         Assert.Contains("location=All%20Sydney%20NSW", sydney, StringComparison.Ordinal);
         Assert.DoesNotContain("work_arrangement", sydney, StringComparison.Ordinal);
         Assert.Contains("work_arrangement=remote", handler.Requests[1].RequestUri!.AbsoluteUri, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task CardWithNoWorkTypeDoesNotBreakTheSource()
+    {
+        var (jobs, _) = await Fetch(new SeekSearch("junior developer"));
+        var card = jobs.Single(j => j.Id == "90000004");
+        Assert.DoesNotContain("Employment type", card.Summary, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public async Task ContractAdIsHardExcludedByDevRules()
+    {
+        var (jobs, _) = await Fetch(new SeekSearch("associate software engineer"));
+        var contract = jobs.Single(j => j.Id == "90000003");
+        Assert.StartsWith("Employment type: Contract/Temp.", contract.Summary, StringComparison.Ordinal);
+        Assert.True(new DevRules(internships: false).HardExclude(contract).Excluded);
+    }
+
+    [Fact]
+    public async Task RemoteAdForAnotherStateIsStillDropped()
+    {
+        var (jobs, _) = await Fetch(new SeekSearch("junior developer", RemoteOnly: true));
+        var brisbane = jobs.Single(j => j.Id == "90000004");
+        Assert.Equal("Remote - Australia", brisbane.Location);
+        Assert.Equal(LocationVerdict.No, new DevRules(internships: false).Location(brisbane));
     }
 
     [Fact]

@@ -90,11 +90,14 @@ jobs:
       # reading the new code. If it fails to start, the SEEK source reports as failing (other feeds are unaffected).
       - name: Start SEEK scraper
         id: seek
-        if: ${{ steps.mode.outputs.mode == 'run' }}
+        # Not on pull requests: keeps SEEK traffic to the daily run (test with a manual dry run instead).
+        if: ${{ steps.mode.outputs.mode == 'run' && github.event_name != 'pull_request' }}
         continue-on-error: true
         env:
           SEEK_SCRAPER_SHA: b8348762f752ff5ca8c0e68e1027413abd87f222
         run: |
+          # Set first: if anything below fails, SEEK reports as a failing source (not "not configured").
+          echo "url=http://127.0.0.1:8000" >> "$GITHUB_OUTPUT"
           dir="${{ runner.temp }}/seek-scraper"
           git init -q "$dir"
           git -C "$dir" fetch -q --depth=1 https://github.com/omkarcloud/seek-scraper.git "$SEEK_SCRAPER_SHA"
@@ -102,11 +105,10 @@ jobs:
           docker build -q -t seek-scraper "$dir"
           docker run -d --name seek-scraper --cap-drop ALL --security-opt no-new-privileges -p 127.0.0.1:8000:8000 seek-scraper
           for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then echo "url=http://127.0.0.1:8000" >> "$GITHUB_OUTPUT"; exit 0; fi
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then exit 0; fi
             sleep 2
           done
           docker logs seek-scraper || true
-          echo "url=http://127.0.0.1:8000" >> "$GITHUB_OUTPUT"  # still set it, so SEEK shows up as a failing source
           exit 1
 
       - name: Run watcher

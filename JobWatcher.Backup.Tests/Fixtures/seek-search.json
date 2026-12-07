@@ -43,6 +43,18 @@
       "company": { "id": "", "name": "Contract Co", "link": null, "logo": null }
     },
     {
+      "id": "90000004",
+      "title": "Junior Developer - Brisbane",
+      "link": "https://www.seek.com.au/job/90000004",
+      "teaser": "Remote role for Queensland residents.",
+      "bullet_points": [],
+      "listed_at": "2027-02-18T01:00:00Z",
+      "work_types": [],
+      "work_arrangements": [{ "value": "remote", "label": "Remote" }],
+      "locations": [{ "label": "Brisbane QLD", "country_code": "AU", "areas": [] }],
+      "company": { "id": "444", "name": "Queensland Co", "link": null, "logo": null }
+    },
+    {
       "id": "",
       "title": "Card without an id is skipped"
     }

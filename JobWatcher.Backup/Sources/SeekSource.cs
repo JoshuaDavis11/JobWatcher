@@ -1,3 +1,4 @@
+using System.Text.Json.Nodes;
 using JobWatcher.Backup.Core;
 
 namespace JobWatcher.Backup.Sources;
@@ -22,7 +23,7 @@ public sealed class SeekSource(string name, IEnumerable<SeekSearch> searches) : 
         foreach (var search in searches)
         {
             var url = $"{baseUrl}/jobs/search?query={Uri.EscapeDataString(search.Query)}" +
-                      "&country=AU&sort=date&date_range=last_14_days&page_size=100" +
+                      "&country=AU&sort=date&date_range=last_30_days&page_size=100" +
                       (search.Location != null ? $"&location={Uri.EscapeDataString(search.Location)}" : "") +
                       (search.RemoteOnly ? "&work_arrangement=remote" : "");
             var json = await SourceHelpers.GetJsonAsync(http, url, ct);
@@ -42,7 +43,7 @@ public sealed class SeekSource(string name, IEnumerable<SeekSearch> searches) : 
                 var bullets = (j?["bullet_points"]?.AsArray() ?? []).Select(SourceHelpers.Str).Where(s => s.Length > 0);
                 var text = string.Join(" ", new[] { SourceHelpers.Str(j?["teaser"]) }.Concat(bullets)
                     .Append(remote && listed.Length > 0 ? $"Listed location: {listed}." : "").Where(s => s.Length > 0));
-                var workType = SourceHelpers.Str(j?["work_types"]?[0]?["label"]);
+                var workType = j?["work_types"] is JsonArray { Count: > 0 } types ? SourceHelpers.Str(types[0]?["label"]) : "";
 
                 results[id] = new JobListing(
                     Source: Name,
