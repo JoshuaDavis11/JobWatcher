@@ -73,8 +73,9 @@ public sealed class FeedRunnerTests : IDisposable
         Assert.Contains("rules changed (v7 -> v8)", output);
         Assert.Contains("dropped: Graduate Electrical Engineer (Co) - rule: non-software role", output);
         Assert.Contains("Filters updated.", output);
-        // (The count isn't asserted: the closed "Mainfreight Graduate Program" is re-scored by Fallback and dropped too.)
         Assert.DoesNotContain("dropped: Graduate Software Developer", output);
+        // Closed listings are re-scored by Fallback but not listed as dropped: the post is about what's open.
+        Assert.DoesNotContain("dropped: Mainfreight Graduate Program", output);
     }
 
     [Fact]
