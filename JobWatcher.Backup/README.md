@@ -33,7 +33,7 @@ worker project and doesn't touch it.
 3. **Add both as GitHub secrets**: repo → Settings → Secrets and variables → Actions → New repository secret:
    - `DISCORD_WEBHOOK_URL`: the webhook URL
    - `GEMINI_API_KEY`: the Gemini key
-   - *(optional)* under the **Variables** tab, `GEMINI_MODEL` to pin a specific model (default `gemini-flash-latest`).
+   - *(optional)* under the **Variables** tab, `GEMINI_MODEL` to pin a specific model (default `gemini-flash-lite-latest`; the non-Lite model was very slow/hanging on the free tier in testing).
 4. **Merge this branch into `master`.** GitHub only runs scheduled workflows from the default branch.
 5. **Test it**: repo → Actions → *Backup job watcher* → Run workflow:
    - `mode = run`, `dry_run = true` → prints what it *would* post (check the logs).

@@ -33,7 +33,7 @@ public static class AiDiagnostics
         }
         catch (Exception ex) { Console.WriteLine("aitest: list models failed: " + ex.Message); }
 
-        var toTry = new List<string> { Environment.GetEnvironmentVariable("GEMINI_MODEL") ?? "gemini-flash-latest" };
+        var toTry = new List<string> { Environment.GetEnvironmentVariable("GEMINI_MODEL") is { Length: > 0 } gm ? gm : "gemini-flash-lite-latest" };
         toTry.AddRange(models.Where(m => m.Contains("lite")).Take(2));
         toTry.AddRange(models.Where(m => !m.Contains("lite") && !m.Contains("preview") && !m.Contains("image") && !m.Contains("tts")).Take(2));
         foreach (var model in toTry.Distinct())

@@ -11,7 +11,7 @@ using JobWatcher.Backup.Sources;
 // Environment variables:
 //   DISCORD_WEBHOOK_URL   Discord channel webhook (if missing, messages are printed instead)
 //   GEMINI_API_KEY        Google AI Studio key for the AI relevance check (optional; falls back to keyword rules)
-//   GEMINI_MODEL          default "gemini-flash-latest"
+//   GEMINI_MODEL          default "gemini-flash-lite-latest"
 //   STATE_PATH            default "state/backup-jobs.json"
 //   DRY_RUN               "true" = print instead of posting, and don't save state
 
@@ -108,7 +108,7 @@ if (candidates.Count > 0)
         var errors = new List<string>();
         try
         {
-            decisions = await new GeminiClassifier(aiHttp, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-latest")
+            decisions = await new GeminiClassifier(aiHttp, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-lite-latest")
                 .ClassifyAsync(candidates, errors, cts.Token);
         }
         catch (Exception ex) { errors.Add(ex.Message); }

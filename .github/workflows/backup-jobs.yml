@@ -83,7 +83,7 @@ jobs:
           STATE_PATH: ${{ github.workspace }}/state-branch/backup-jobs.json
           DRY_RUN: ${{ (github.event_name == 'pull_request' || inputs.dry_run) && 'true' || 'false' }}
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; dotnet run -c Release -- aitest; fi
+          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; fi
           dotnet run -c Release -- ${{ steps.mode.outputs.mode }}
 
       - name: Save state
