@@ -1,0 +1,20 @@
+# Banned APIs for JobWatcher.Backup (+ tests). Format: <DocumentationCommentId>;<reason>
+# Add a line here when a review finds a mistake an analyzer could catch.
+
+# Time: the watcher runs in UTC on GitHub Actions; pass `now` in, or use UtcNow + the Sydney TimeZoneInfo.
+P:System.DateTime.Now;Use DateTimeOffset.UtcNow (or the `now` passed in) and convert with the Sydney TimeZoneInfo
+P:System.DateTime.Today;Use the `now` passed in, converted with the Sydney TimeZoneInfo
+P:System.DateTimeOffset.Now;Use DateTimeOffset.UtcNow (or the `now` passed in)
+
+# Blocking: everything is async; blocking wastes the 25-minute run budget and can deadlock.
+M:System.Threading.Thread.Sleep(System.Int32);Use await Task.Delay(..., ct)
+M:System.Threading.Thread.Sleep(System.TimeSpan);Use await Task.Delay(..., ct)
+M:System.Threading.Tasks.Task.Wait;Use await
+P:System.Threading.Tasks.Task`1.Result;Use await
+M:System.Runtime.CompilerServices.TaskAwaiter.GetResult;Use await
+M:System.Runtime.CompilerServices.TaskAwaiter`1.GetResult;Use await
+
+# Unattended: runs in CI with no console attached; these would hang the job.
+M:System.Console.ReadLine;Runs unattended in GitHub Actions
+M:System.Console.ReadKey;Runs unattended in GitHub Actions
+M:System.Console.ReadKey(System.Boolean);Runs unattended in GitHub Actions

@@ -1,0 +1,30 @@
+{
+  "total": 3,
+  "results": [
+    {
+      "shortcode": "A1B2C3D4E5",
+      "title": "Junior Network Technician",
+      "isInternal": false,
+      "location": { "city": "Sydney", "region": "New South Wales", "country": "Australia" },
+      "published": "2027-02-10T00:00:00.000Z",
+      "department": ["Infrastructure", "Networks"]
+    },
+    {
+      "shortcode": "INTERNAL01",
+      "title": "Internal transfer only",
+      "isInternal": true,
+      "location": { "city": "Sydney", "region": "", "country": "Australia" },
+      "published": "2027-02-11T00:00:00.000Z",
+      "department": "HR"
+    },
+    {
+      "shortcode": "F6G7H8I9J0",
+      "title": "Data Centre Technician",
+      "isInternal": false,
+      "location": { "city": "Eastern Creek", "region": "", "country": "Australia" },
+      "published": "2027-02-12T00:00:00.000Z",
+      "department": "Operations"
+    }
+  ],
+  "nextPage": ""
+}

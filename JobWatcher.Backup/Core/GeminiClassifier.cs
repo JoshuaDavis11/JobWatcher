@@ -137,7 +137,7 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
             answer = answer.Trim().Trim('`');
             if (answer.StartsWith("json", StringComparison.OrdinalIgnoreCase)) answer = answer[4..];
 
-            foreach (var el in JsonDocument.Parse(answer).RootElement.EnumerateArray())
+            foreach (var el in JsonElement.Parse(answer).EnumerateArray())
             {
                 var key = el.GetProperty("key").GetString();
                 if (key == null) continue;

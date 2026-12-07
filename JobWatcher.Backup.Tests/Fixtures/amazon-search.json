@@ -1,0 +1,34 @@
+{
+  "hits": 2,
+  "jobs": [
+    {
+      "id_icims": "2876543",
+      "title": "Datacenter IT Technician Trainee (6 months)",
+      "normalized_location": "Sydney, New South Wales, AUS",
+      "location": "AU, NSW, Sydney",
+      "job_path": "/en/jobs/2876543/datacenter-it-technician-trainee",
+      "posted_date": "February 3, 2027",
+      "job_schedule_type": "full-time",
+      "description_short": "Join our data centre team as a trainee.",
+      "basic_qualifications": "Interest in IT hardware.",
+      "preferred_qualifications": "Some networking knowledge."
+    },
+    {
+      "id_icims": "2876544",
+      "title": "Data Center Technical Operations Engineer",
+      "normalized_location": "",
+      "location": "AU, NSW, Eastern Creek",
+      "job_path": "/en/jobs/2876544/dc-tech-ops-engineer",
+      "posted_date": "February 1, 2027",
+      "job_schedule_type": "",
+      "description_short": "Maintain power and cooling systems.",
+      "basic_qualifications": "Electrical licence.",
+      "preferred_qualifications": ""
+    },
+    {
+      "id_icims": "",
+      "title": "Listing without an id is skipped",
+      "job_path": "/en/jobs/none"
+    }
+  ]
+}
