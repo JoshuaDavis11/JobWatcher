@@ -20,6 +20,7 @@
 - **Tests never make live HTTP calls.** Use `Fixtures/*.json` with `FixtureHandler`. Add new cases to the test project, not `SelfTest.cs`.
 - Banned APIs are in `BannedSymbols.txt` (e.g. `DateTime.Now`, `.Result`). Don't suppress RS0030; fix the code or add a reasoned ban.
 - Keep Backup free of NuGet dependencies (base library only).
+- The SDK is pinned in `global.json` (CI uses it too). Bump it only on its own PR and fix any new analyzer errors there.
 - Work on a branch and open a PR; never push to master.
 
 ## Workflow
