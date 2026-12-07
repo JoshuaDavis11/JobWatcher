@@ -165,7 +165,8 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
             : [];
         foreach (var t in nowMatching) { t.LastChange = ChangeKind.New; t.LastChangeAt = now; }
         var dropped = reclassifying
-            ? state.Jobs.Values.Where(t => t.Relevant == false && previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && was).ToList()
+            ? state.Jobs.Values.Where(t => t.Status == JobStatus.Open && t.Relevant == false &&
+                                           previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && was).ToList()
             : [];
         var droppedCount = dropped.Count;
         foreach (var t in dropped) Console.WriteLine($"[{feed.Key}] dropped: {t.Listing.Title} ({t.Listing.Company}) - {t.RelevanceReason}");

@@ -117,7 +117,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex EntryWords = new(
-        @"junior|\bjnr\b|graduate|\bgrad\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"junior|\bjnr\b|graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
         @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
@@ -224,7 +224,7 @@ public sealed class DevRules(bool internships) : IFeedRules
     {
         var isIntern = InternWords.IsMatch(job.Title);
         if (internships != isIntern) return false;            // internships go to one feed, jobs to the other
-        return DevWords.IsMatch(job.Title) || (internships && DevWords.IsMatch(job.Summary));
+        return DevWords.IsMatch(job.Title) || IsSoftwareTitle(job.Title) || (internships && DevWords.IsMatch(job.Summary));
     }
 
     public (bool Relevant, string Reason) Fallback(JobListing job)

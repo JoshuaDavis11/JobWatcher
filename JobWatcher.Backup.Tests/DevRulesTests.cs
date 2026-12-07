@@ -202,6 +202,76 @@ public class DevRulesTests
     public void InternshipFallbackNeedsSoftwareSignal(string title, string summary, bool relevant) =>
         Assert.Equal(relevant, _intern.Fallback(Listing(title, summary: summary)).Relevant);
 
+    // --- Review fixes: tighter software / tech-program words ---
+
+    [Theory]
+    [InlineData("Graduate Engineer – Operational Technology (OT)")]
+    [InlineData("Digital Data Analyst Graduate Program")]
+    [InlineData("Business Intelligence Graduate – Technology")]
+    [InlineData("Graduate Electrical Engineer – Digital Substations")]
+    [InlineData("Commercial & Technology Graduate Program")]
+    public void TechProgramWordsDontOverrideNonSoftwareTitle(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.True(_dev.HardExclude(job).Excluded);
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+    }
+
+    [Theory]
+    [InlineData("Graduate Engineer – Make it Happen")] // lower-case "it" is a word, not IT
+    [InlineData("Graduate Lab Tech")]                  // tech = technician
+    [InlineData("Graduate Field Service Tech")]
+    [InlineData("Graduate Reactor Operator")]          // "react" only as a whole word
+    [InlineData("Trainee Clinical Coder")]             // health-records coding
+    [InlineData("Graduate QA Officer")]                // QA alone is also manufacturing
+    public void LookalikeTitlesNotKeptByTitle(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
+
+    [Theory]
+    [InlineData("Technology Graduates Program 2027")]
+    [InlineData("IT Grads 2027")]
+    [InlineData("Tech Graduate Program")]
+    [InlineData("ICT Graduate Intake")]
+    public void TechProgramVariantsKeptByTitle(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
+    // Each title matches the tech-program pattern and nothing else rejects it: only the guard stops the shortcut.
+    [Theory]
+    [InlineData("IT Audit Graduate Program")]
+    [InlineData("Technology Risk Graduate Program")]
+    [InlineData("Digital Consulting Graduate Program")]
+    [InlineData("Technology Support Graduate Program")]
+    public void GuardWordStopsTechProgramShortcut(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.False(_dev.HardExclude(job).Excluded); // the guard alone sends it to the AI, it doesn't exclude
+        Assert.Null(_dev.Decide(job));
+        Assert.False(_dev.Fallback(job).Relevant);
+    }
+
+    [Fact]
+    public void UnguardedSiblingIsKept() => Assert.True(DevRules.IsSoftwareTitle("IT Graduate Program"));
+
+    [Fact]
+    public void DigitalSalesGraduateProgramNotKept()
+    {
+        var job = Listing("Digital Sales Graduate Program"); // "sales" is also a non-software word, so it's excluded
+        Assert.False(DevRules.IsSoftwareTitle(job.Title));
+        Assert.True(_dev.HardExclude(job).Excluded);
+    }
+
     private void AssertKeptByTitle(string title)
     {
         var job = Listing(title);
