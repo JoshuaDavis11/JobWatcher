@@ -30,9 +30,18 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
         var (state, isNewState) = StateStore.Load(StatePath);
 
         // Sources not configured (missing optional API key) are left out entirely, not treated as failures.
+        // Listings the cheap filters reject (location, role words, senior/excluded titles) are dropped here and never
+        // stored: those checks are instant to redo every run, and it keeps the memory file small. Only listings that
+        // need an AI decision are remembered.
         var results = feed.SourceNames
             .Where(allResults.ContainsKey).Select(n => allResults[n])
-            .Where(r => r.Error != SourceStatus.NotConfigured).ToList();
+            .Where(r => r.Error != SourceStatus.NotConfigured)
+            .Select(r => r with
+            {
+                Listings = r.Listings.Where(l => rules.Location(l) != LocationVerdict.No && rules.PossiblyRelevant(l) &&
+                                                 !rules.HardExclude(l).Excluded).ToList()
+            })
+            .ToList();
 
         // ---- Per-source health, so a broken site is reported instead of silently returning nothing ----
         var healthAlerts = new List<string>();
