@@ -127,7 +127,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         // (No "coder": "Clinical Coder" is a health-records job. No bare "QA" / "quality engineer": also manufacturing.)
         @"software|developer|\bdev\b|programmer|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
         @"\bjava\b|python|typescript|javascript|\breact\b|angular|\bnode\b|mobile|\bios\b|android|devops|\bsre\b|" +
-        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\s+(&\s+\w+\s+)?(engineer|developer)|" +
+        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\b(?:[\s/&-]+\w+){0,2}?[\s/-]+(engineer|developer)|\b(engineer|developer)\s*[-–:,(]\s*ai\b|" +
         @"qa\s+automation|test\s+automation|automation\s+test",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
@@ -141,7 +141,11 @@ public sealed class DevRules(bool internships) : IFeedRules
     // ...unless the title names a non-software stream ("Digital Communications Graduate" is a PR job).
     private static readonly Regex TechProgramGuard = new(
         @"\brisk\b|marketing|support|audit|sales|consult|school[\s-]?based|business\s+analy|" +
-        @"communications?|\bmedia\b|content|design|\bhr\b|human\s+resources|\bpeople\b|finance|legal|procurement",
+        // Anchored so real tech programs survive: "Telecommunications", "Content Platforms", "Solution/Systems Design",
+        // "Product Design & Engineering" are not guarded.
+        @"(?<!tele)\bcommunications?\b|\bmedia\b|\bcontent\s+(creat|writ|market|produc|strateg)|" +
+        @"\b(graphic|visual|interior|fashion|digital|ux|ui)\s+design\b(?!.*engineer)|" +
+        @"\bhr\b|human\s+resources|\bpeople\b|finance|legal|procurement",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     // Non-software titles that DevWords lets through. Only excluded when the title has no software word,
