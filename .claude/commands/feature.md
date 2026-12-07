@@ -15,3 +15,4 @@ Follow these steps in order.
 6. **Review**: run the `reviewer` agent on `git diff master...HEAD`.
 7. **Fix every MUST FIX** item, then run the reviewer again until it reports `No MUST FIX issues.` List SHOULD FIX items for me rather than silently skipping them.
 8. **Open a PR**: commit, push the branch (never master) and run `gh pr create` with a summary, test results, any `ProfileVersion` bump, and the remaining SHOULD FIX items. If the change affects Discord output, include the relevant `DRY_RUN=true` output.
+9. **Explain**: run the `explainer` agent on the branch and show me its explanation in full.

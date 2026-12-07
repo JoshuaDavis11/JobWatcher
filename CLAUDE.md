@@ -25,5 +25,5 @@
 
 ## Workflow
 - `/feature <idea>`: plan → approval → implement → test → review → PR. `/review-all`: whole-codebase review.
-- Agents in `.claude/agents/`: `planner` (writes `docs/plans/`), `reviewer`, `tester`.
+- Agents in `.claude/agents/`: `planner` (writes `docs/plans/`), `reviewer`, `tester`, `explainer` (walks the owner through finished changes in plain language; read-only).
 - A Stop hook runs build + tests when Backup files change; fix failures before finishing.
