@@ -105,9 +105,11 @@ jobs:
           docker build -q -t seek-scraper "$dir"
           docker run -d --name seek-scraper --cap-drop ALL --security-opt no-new-privileges -p 127.0.0.1:8000:8000 seek-scraper
           for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then exit 0; fi
+            # Quiet: the first few checks fail while the server starts, which is expected.
+            if curl -fs http://127.0.0.1:8000/health >/dev/null 2>&1; then echo "SEEK scraper is up"; exit 0; fi
             sleep 2
           done
+          echo "SEEK scraper did not become healthy in 60s"
           docker logs seek-scraper || true
           exit 1
 
