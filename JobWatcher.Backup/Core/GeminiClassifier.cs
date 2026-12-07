@@ -11,7 +11,7 @@ namespace JobWatcher.Backup.Core;
 public sealed class GeminiClassifier(HttpClient http, string apiKey, string model)
 {
     /// <summary>Bump when the profile below changes: the watcher then re-checks every open listing once.</summary>
-    public const int ProfileVersion = 3;
+    public const int ProfileVersion = 5;
 
     private const string Profile = """
         The candidate is a computing science graduate in Sydney, Australia (graduating mid-2027) with a TAFE
@@ -43,7 +43,10 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
         - Physical security / guards, logistics / warehouse, construction, design, commissioning
         - Software developer / software engineer roles (he applies for those separately)
         - Senior / lead / manager / principal roles, or roles needing several years of specific experience with no
-          training; sales; office/admin/finance/HR; roles outside the Sydney area
+          training; sales; office/admin/finance/HR
+        - LOCATION: the job must be in Sydney / Greater Sydney within about 1 hour's drive of Voyager Point (south-west
+          Sydney, near Liverpool). NOT Wollongong / Illawarra, Central Coast, Newcastle, Blue Mountains beyond ~1 hour,
+          regional NSW or other states. National programs or "various locations" that may include Sydney are OK.
         Borderline cases (e.g. IT technician roles saying "1-2 years preferred" or "training provided")
         SHOULD be marked relevant, with the caveat in the reason.
         """;
