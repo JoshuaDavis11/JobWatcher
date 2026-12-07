@@ -11,7 +11,7 @@ namespace JobWatcher.Backup.Core;
 public sealed class GeminiClassifier(HttpClient http, string apiKey, string model)
 {
     /// <summary>Bump when the profile below changes: the watcher then re-checks every open listing once.</summary>
-    public const int ProfileVersion = 2;
+    public const int ProfileVersion = 3;
 
     private const string Profile = """
         The candidate is a computing science graduate in Sydney, Australia (graduating mid-2027) with a TAFE

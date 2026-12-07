@@ -114,6 +114,11 @@ public static class SelfTest
         Check(!Filters.StrictRule(L("Senior Data Center Support Services Technician", "Sydney")).Relevant, "senior dropped");
         Check(!Filters.StrictRule(L("Logistics Specialist, Data Center Operations, SYD InfraOps", "Sydney")).Relevant, "logistics dropped");
         Check(!Filters.StrictRule(L("Software Development Engineer, Data Center Life Cycle (DCLC)", "Sydney")).Relevant, "software dev dropped");
+        Check(Filters.HardExclude(L("NW Deployment Build Lead, Global Network Delivery", "Sydney")).Excluded, "lead title hard-excluded");
+        Check(Filters.HardExclude(L("Senior Data Center Support Services Technician", "North Ryde")).Excluded, "senior title hard-excluded");
+        Check(Filters.HardExclude(L("Data Center Technical Operations Engineer", "Sydney")).Excluded, "tech ops engineer hard-excluded");
+        Check(!Filters.HardExclude(L("Desktop Support Engineer - Sydney", "Sydney")).Excluded, "desktop support not hard-excluded");
+        Check(!Filters.HardExclude(L("Datacenter IT Technician Trainee (6 months)", "Sydney")).Excluded, "DC IT trainee not hard-excluded");
         Check(Filters.TitleSimilarity("Datacenter IT Technician Trainee (6 months)", "Data Center IT Technician Trainee") >= 0.75,
             "spelling variants treated as same title");
     }
