@@ -143,7 +143,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         @"\brisk\b|marketing|support|audit|sales|consult|school[\s-]?based|business\s+analy|" +
         // Anchored so real tech programs survive: "Telecommunications", "Content Platforms", "Solution/Systems Design",
         // "Product Design & Engineering" are not guarded.
-        @"(?<!tele)\bcommunications?\b|\bmedia\b|\bcontent\s+(creat|writ|market|produc|strateg)|" +
+        @"(?<!tele)\bcommunications?\b|\bmedia\b|\bdigital\s+content\b|\bcontent\s+(creat|writ|market|produc|strateg)|" +
         @"\b(graphic|visual|interior|fashion|digital|ux|ui)\s+design\b(?!.*engineer)|" +
         @"\bhr\b|human\s+resources|\bpeople\b|finance|legal|procurement",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
