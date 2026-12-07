@@ -120,6 +120,9 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
                 if (relevant && rules.HardExclude(l) is { Excluded: true } hx) (relevant, reason) = (false, hx.Reason);
                 state.Jobs[l.Key].Relevant = relevant;
                 state.Jobs[l.Key].RelevanceReason = reason;
+                // Audit trail: experience-based rejections are the ones most likely to be wrong, so log them.
+                if (!relevant && System.Text.RegularExpressions.Regex.IsMatch(reason, @"year|yrs|experience|senior|mid", System.Text.RegularExpressions.RegexOptions.IgnoreCase))
+                    Console.WriteLine($"[{feed.Key}] rejected (experience): {l.Title} ({l.Company}) - {reason}");
             }
         }
 

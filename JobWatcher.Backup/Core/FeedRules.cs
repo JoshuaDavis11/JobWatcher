@@ -27,7 +27,7 @@ public interface IFeedRules
 /// <summary>Backup-career feed: IT-side data centre / network / telecoms roles. Wraps the original rules unchanged.</summary>
 public sealed class BackupRules : IFeedRules
 {
-    public int ProfileVersion => 6;   // keep in step with the value already saved in backup-jobs.json
+    public int ProfileVersion => 7;
 
     public string Profile => GeminiClassifier.BackupProfile;
 
@@ -41,7 +41,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 2;
+    public int ProfileVersion => 3;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -74,12 +74,14 @@ public sealed class DevRules(bool internships) : IFeedRules
           NOT RELEVANT: internships and vacation programs (separate feed), senior / lead / staff / principal /
           manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
           IT helpdesk, hardware technicians, data entry, project/product management, pure design).
-          BE STRICT ABOUT LEVEL: a plain title like "Software Engineer", "Backend Engineer" or "Data Engineer" is NOT
-          junior by default. Only mark it relevant if the title or description clearly signals graduate / junior /
-          entry level, OR the description asks for at most about 2 years' experience. If the description asks for
-          3+ years, "proven experience", "seasoned", or gives no experience info for a plain title, mark it NOT
-          relevant. Support / helpdesk / customer support engineer roles are NOT relevant. Data engineering roles
-          count only if clearly graduate/junior. Do not invent seniority info that isn't in the text.
+          EXPERIENCE: graduate and junior ads in Australia often still ask for "1-2 years", "2+ years" or "1-3 years";
+          the candidate has prior professional developer experience, so asks of up to about 3 years ARE relevant.
+          Start the reason with the ask when there is one, e.g. "asks 2+ yrs: ...". NOT relevant: asks of 4+ years,
+          or senior / lead / staff / principal level.
+          A plain title like "Software Engineer" with no experience info at all: relevant only if the description
+          reads as junior-friendly (mentions graduates, juniors, mentoring, "early in your career", training);
+          otherwise NOT relevant. Support / helpdesk / customer support engineer roles are NOT relevant. Do not
+          invent experience requirements that aren't in the text.
           """ + LocationRule;
 
     private static readonly Regex DevWords = new(

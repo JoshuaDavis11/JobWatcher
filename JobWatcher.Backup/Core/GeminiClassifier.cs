@@ -45,8 +45,9 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
         - LOCATION: the job must be in Sydney / Greater Sydney within about 1 hour's drive of Voyager Point (south-west
           Sydney, near Liverpool). NOT Wollongong / Illawarra, Central Coast, Newcastle, Blue Mountains beyond ~1 hour,
           regional NSW or other states. National programs or "various locations" that may include Sydney are OK.
-        Borderline cases (e.g. IT technician roles saying "1-2 years preferred" or "training provided")
-        SHOULD be marked relevant, with the caveat in the reason.
+        EXPERIENCE: entry-level ads often still ask for "1-2 years", "2+ years" or "1-3 years". The candidate has
+        prior professional IT/developer experience, so asks of up to about 3 years ARE relevant; start the reason
+        with the ask, e.g. "asks 2+ yrs: ...". Only 4+ years or senior/lead level is NOT relevant.
         """;
 
     /// <summary>
