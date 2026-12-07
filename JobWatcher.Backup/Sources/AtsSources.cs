@@ -22,6 +22,20 @@ public sealed class SmartRecruitersSource(string name, string companyId, string 
                 var location = string.Join(", ", new[] { SourceHelpers.Str(loc?["city"]), SourceHelpers.Str(loc?["region"]), SourceHelpers.Str(loc?["country"]) }
                     .Where(s => s.Length > 0));
                 var id = SourceHelpers.Str(p?["id"]);
+
+                // The list only has title + experience level; fetch the ad text so the AI can tell
+                // IT roles from facilities roles with similar titles.
+                var summary = SourceHelpers.Str(p?["experienceLevel"]?["label"]);
+                try
+                {
+                    var detail = await SourceHelpers.GetJsonAsync(http, $"https://api.smartrecruiters.com/v1/companies/{companyId}/postings/{id}", ct);
+                    var sections = detail?["jobAd"]?["sections"];
+                    var text = SourceHelpers.Str(sections?["jobDescription"]?["text"]) + " " + SourceHelpers.Str(sections?["qualifications"]?["text"]);
+                    if (text.Trim().Length > 0) summary = SourceHelpers.StripHtml(text, 600);
+                    await SourceHelpers.Pause(ct);
+                }
+                catch (Exception ex) when (ex is not OperationCanceledException) { /* keep the short summary */ }
+
                 results.Add(new JobListing(
                     Source: Name,
                     Id: id,
@@ -30,7 +44,7 @@ public sealed class SmartRecruitersSource(string name, string companyId, string 
                     Location: location,
                     Url: $"https://jobs.smartrecruiters.com/{companyId}/{id}",
                     PostedAt: SourceHelpers.Date(p?["releasedDate"]),
-                    Summary: SourceHelpers.Str(p?["experienceLevel"]?["label"])));
+                    Summary: summary));
             }
             await SourceHelpers.Pause(ct);
             if (content.Count < 100) break;
@@ -109,12 +123,35 @@ public sealed class WorkdaySource(string name, string host, string tenant, strin
                     // Requisition id is the trailing "_JR-123456" part of the path.
                     var id = path.Contains('_') ? path[(path.LastIndexOf('_') + 1)..] : path;
                     if (id.Length == 0 || results.ContainsKey(id)) continue;
+
+                    // Multi-site jobs only say "2 Locations" in search results; fetch the job to get the real sites
+                    // so a Sydney location isn't hidden.
+                    var location = SourceHelpers.Str(p?["locationsText"]);
+                    if (System.Text.RegularExpressions.Regex.IsMatch(location, @"^\d+\s+Locations?$", System.Text.RegularExpressions.RegexOptions.IgnoreCase))
+                    {
+                        try
+                        {
+                            var detail = await SourceHelpers.GetJsonAsync(http, $"https://{host}/wday/cxs/{tenant}/{site}{path}", ct);
+                            var info = detail?["jobPostingInfo"];
+                            var sites = new List<string> { SourceHelpers.Str(info?["location"]) };
+                            sites.AddRange((info?["additionalLocations"]?.AsArray() ?? []).Select(SourceHelpers.Str));
+                            var country = SourceHelpers.Str(info?["country"]?["descriptor"]);
+                            var joined = string.Join(" / ", sites.Where(x => x.Length > 0));
+                            if (joined.Length > 0) location = country.Length > 0 ? $"{joined}, {country}" : joined;
+                            await SourceHelpers.Pause(ct);
+                        }
+                        catch (Exception ex) when (ex is not OperationCanceledException)
+                        {
+                            // Keep "N Locations"; the location filter lets it through to the AI rather than dropping it.
+                        }
+                    }
+
                     results[id] = new JobListing(
                         Source: Name,
                         Id: id,
                         Title: SourceHelpers.Str(p?["title"]),
                         Company: companyName,
-                        Location: SourceHelpers.Str(p?["locationsText"]),
+                        Location: location,
                         Url: $"https://{host}/{site}{path}",
                         Summary: SourceHelpers.Str(p?["postedOn"]));
                 }

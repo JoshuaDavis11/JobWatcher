@@ -94,6 +94,17 @@ public static class SelfTest
         Check(Filters.InSydneyArea(L("t", "Horsley Park, NSW, Australia")), "suburb counts as Sydney");
         Check(Filters.InSydneyArea(L("t", "Australia")), "national 'Australia' program kept");
         Check(!Filters.InSydneyArea(L("t", "Port Melbourne, VIC")), "Melbourne excluded");
+        Check(Filters.InSydneyArea(L("t", "Campbelltown, NSW")), "Campbelltown counts as Sydney");
+        Check(Filters.InSydneyArea(L("t", "Narellan, New South Wales")), "Narellan counts as Sydney");
+        Check(Filters.InSydneyArea(L("t", "3 Locations")), "unresolved multi-site passed to AI");
+        Check(!Filters.InSydneyArea(L("t", "Wollongong, New South Wales, Australia")), "Wollongong excluded");
+        Check(!Filters.InSydneyArea(L("t", "Gosford, NSW")), "Central Coast excluded");
+        Check(Filters.InSydneyArea(L("t", "Auburn, NSW, AU, 2144")), "Sydney postcode kept");
+        Check(Filters.InSydneyArea(L("t", "Oran Park, NSW, AU, 2570")), "Macarthur postcode kept");
+        Check(!Filters.InSydneyArea(L("t", "Hamilton, NSW, AU, 2303")), "Newcastle postcode excluded");
+        Check(Filters.SydneyVerdict(L("t", "Somewhere Unknown, New South Wales")) == LocationVerdict.Unknown, "unknown NSW suburb goes to AI");
+        Check(Filters.InSydneyArea(L("t", "Port Melbourne / Sydney, Australia")), "multi-site including Sydney kept");
+        Check(!Filters.InSydneyArea(L("t", "Port Melbourne / Derrimut, Australia")), "multi-site without Sydney excluded");
         Check(!Filters.InSydneyArea(L("t", "South Grafton, NSW, AU, 2460")), "regional NSW excluded");
         // IT side: kept
         Check(Filters.StrictRule(L("Datacenter IT Technician Trainee (6 months)", "Sydney")).Relevant, "DC IT trainee kept");
