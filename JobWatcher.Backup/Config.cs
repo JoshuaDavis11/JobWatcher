@@ -50,12 +50,13 @@ public static class Config
         new AtsDirectorySource("Greenhouse", "greenhouse", TechCompanies),
         new AtsDirectorySource("Lever", "lever", TechCompanies),
         new AtsDirectorySource("Ashby", "ashby", TechCompanies),
+        new SmartRecruitersSource("Canva", "Canva", "Canva", country: "au"),
     ];
 
     // ---------------- Feeds (Discord channels) ----------------
 
     private static readonly string[] DevSources =
-        ["Adzuna", "Jooble", "AWS Dev", "TfNSW Dev", "Greenhouse", "Lever", "Ashby", "Oracle", "Datacom", "NEXTDC", "Equinix"];
+        ["Adzuna", "Jooble", "AWS Dev", "TfNSW Dev", "Greenhouse", "Lever", "Ashby", "Canva", "Oracle", "Datacom", "NEXTDC", "Equinix"];
 
     public static IReadOnlyList<FeedDefinition> Feeds() =>
     [

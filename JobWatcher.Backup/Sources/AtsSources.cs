@@ -4,7 +4,7 @@ using JobWatcher.Backup.Core;
 namespace JobWatcher.Backup.Sources;
 
 /// <summary>SmartRecruiters public postings API (used by NEXTDC).</summary>
-public sealed class SmartRecruitersSource(string name, string companyId, string companyName) : IJobSource
+public sealed class SmartRecruitersSource(string name, string companyId, string companyName, string? country = null) : IJobSource
 {
     public string Name => name;
 
@@ -14,7 +14,7 @@ public sealed class SmartRecruitersSource(string name, string companyId, string 
         for (var offset = 0; offset < 1000; offset += 100)
         {
             var json = await SourceHelpers.GetJsonAsync(http,
-                $"https://api.smartrecruiters.com/v1/companies/{companyId}/postings?limit=100&offset={offset}", ct);
+                $"https://api.smartrecruiters.com/v1/companies/{companyId}/postings?limit=100&offset={offset}" + (country != null ? $"&country={country}" : ""), ct);
             var content = json?["content"]?.AsArray() ?? [];
             foreach (var p in content)
             {
