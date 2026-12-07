@@ -47,7 +47,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 8;
+    public int ProfileVersion => 9;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -127,7 +127,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         // (No "coder": "Clinical Coder" is a health-records job. No bare "QA" / "quality engineer": also manufacturing.)
         @"software|developer|\bdev\b|programmer|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
         @"\bjava\b|python|typescript|javascript|\breact\b|angular|\bnode\b|mobile|\bios\b|android|devops|\bsre\b|" +
-        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\b|" +
+        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\s+(&\s+\w+\s+)?(engineer|developer)|" +
         @"qa\s+automation|test\s+automation|automation\s+test",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
@@ -138,9 +138,10 @@ public sealed class DevRules(bool internships) : IFeedRules
         @"(?=.*\b(graduates?|grads?|intakes?)\b)(?=.*(\btechnology\b|(?-i:\bIT\b)|\bict\b|\bdigital\b|\btech\s+(graduates?|grads?|intakes?)\b))",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
-    // ...unless the title names a non-software stream.
+    // ...unless the title names a non-software stream ("Digital Communications Graduate" is a PR job).
     private static readonly Regex TechProgramGuard = new(
-        @"\brisk\b|marketing|support|audit|sales|consult|school[\s-]?based|business\s+analy",
+        @"\brisk\b|marketing|support|audit|sales|consult|school[\s-]?based|business\s+analy|" +
+        @"communications?|\bmedia\b|content|design|\bhr\b|human\s+resources|\bpeople\b|finance|legal|procurement",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     // Non-software titles that DevWords lets through. Only excluded when the title has no software word,
