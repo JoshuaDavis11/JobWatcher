@@ -26,11 +26,45 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
         training is provided) SHOULD be marked relevant, with the caveat in the reason.
         """;
 
+    /// <summary>
+    /// Classifies in small batches. A batch that fails (after one retry) is simply left out of the result,
+    /// so only those listings fall back to keyword rules. <paramref name="errors"/> collects the failure messages.
+    /// </summary>
     public async Task<Dictionary<string, (bool Relevant, string Reason)>> ClassifyAsync(
-        IReadOnlyList<JobListing> jobs, CancellationToken ct)
+        IReadOnlyList<JobListing> jobs, List<string> errors, CancellationToken ct)
     {
         var result = new Dictionary<string, (bool, string)>();
-        foreach (var batch in jobs.Chunk(25))
+        foreach (var batch in jobs.Chunk(20))
+        {
+            const int maxAttempts = 4;
+            for (var attempt = 1; attempt <= maxAttempts; attempt++)
+            {
+                try
+                {
+                    using var perCall = CancellationTokenSource.CreateLinkedTokenSource(ct);
+                    perCall.CancelAfter(TimeSpan.FromSeconds(90));
+                    foreach (var kv in await ClassifyBatchAsync(batch, perCall.Token)) result[kv.Key] = kv.Value;
+                    break;
+                }
+                catch (RateLimitedException rl) when (!ct.IsCancellationRequested && attempt < maxAttempts)
+                {
+                    // Free tier is limited per minute: wait as long as Google asks (or 30s), then retry.
+                    await Task.Delay(rl.RetryAfter ?? TimeSpan.FromSeconds(30), ct);
+                }
+                catch (Exception ex) when (!ct.IsCancellationRequested)
+                {
+                    if (attempt == maxAttempts || ex is RateLimitedException) { errors.Add(Truncate(ex.Message, 200)); break; }
+                    await Task.Delay(5000, ct);
+                }
+            }
+            await Task.Delay(5000, ct); // pace requests to stay under free-tier per-minute limits
+        }
+        return result;
+    }
+
+    private async Task<Dictionary<string, (bool, string)>> ClassifyBatchAsync(JobListing[] batch, CancellationToken ct)
+    {
+        var result = new Dictionary<string, (bool, string)>();
         {
             var items = new JsonArray();
             foreach (var j in batch)
@@ -64,6 +98,13 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
 
             using var resp = await http.SendAsync(req, ct);
             var text = await resp.Content.ReadAsStringAsync(ct);
+            if ((int)resp.StatusCode == 429)
+            {
+                // Body usually includes e.g. "retryDelay": "21s"
+                var m = System.Text.RegularExpressions.Regex.Match(text, "\"retryDelay\"\\s*:\\s*\"(\\d+)s\"");
+                throw new RateLimitedException(m.Success ? TimeSpan.FromSeconds(int.Parse(m.Groups[1].Value) + 2) : null,
+                    $"Gemini rate limit (429): {Truncate(text, 200)}");
+            }
             if (!resp.IsSuccessStatusCode)
                 throw new HttpRequestException($"Gemini returned {(int)resp.StatusCode}: {Truncate(text, 300)}");
 
@@ -80,10 +121,14 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
                 var reason = el.TryGetProperty("reason", out var rs) ? rs.GetString() ?? "" : "";
                 result[key] = (relevant, "AI: " + reason);
             }
-            await Task.Delay(1500, ct); // stay well under free-tier per-minute limits
         }
         return result;
     }
 
     private static string Truncate(string s, int n) => s.Length > n ? s[..n] + "…" : s;
+}
+
+public sealed class RateLimitedException(TimeSpan? retryAfter, string message) : Exception(message)
+{
+    public TimeSpan? RetryAfter { get; } = retryAfter;
 }

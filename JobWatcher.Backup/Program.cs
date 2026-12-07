@@ -11,12 +11,13 @@ using JobWatcher.Backup.Sources;
 // Environment variables:
 //   DISCORD_WEBHOOK_URL   Discord channel webhook (if missing, messages are printed instead)
 //   GEMINI_API_KEY        Google AI Studio key for the AI relevance check (optional; falls back to keyword rules)
-//   GEMINI_MODEL          default "gemini-flash-latest"
+//   GEMINI_MODEL          default "gemini-flash-lite-latest"
 //   STATE_PATH            default "state/backup-jobs.json"
 //   DRY_RUN               "true" = print instead of posting, and don't save state
 
 var mode = args.FirstOrDefault()?.ToLowerInvariant() ?? "run";
 if (mode == "selftest") return SelfTest.Run();
+if (mode == "aitest") return await AiDiagnostics.RunAsync();
 
 var statePath = Env("STATE_PATH") ?? "state/backup-jobs.json";
 var dryRun = string.Equals(Env("DRY_RUN"), "true", StringComparison.OrdinalIgnoreCase);
@@ -99,18 +100,25 @@ if (candidates.Count > 0)
 {
     Dictionary<string, (bool Relevant, string Reason)> decisions = new();
     var apiKey = Env("GEMINI_API_KEY");
+    Console.WriteLine($"Candidates needing a relevance decision: {candidates.Count}");
     if (!string.IsNullOrWhiteSpace(apiKey))
     {
+        // Separate client: AI calls can legitimately take longer than the 60s used for job sites.
+        using var aiHttp = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
+        var errors = new List<string>();
         try
         {
-            decisions = await new GeminiClassifier(http, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-latest")
-                .ClassifyAsync(candidates, cts.Token);
+            decisions = await new GeminiClassifier(aiHttp, apiKey, Env("GEMINI_MODEL") ?? "gemini-flash-lite-latest")
+                .ClassifyAsync(candidates, errors, cts.Token);
         }
-        catch (Exception ex)
-        {
-            Console.WriteLine($"AI check failed, using keyword rules: {ex.Message}");
-            aiNote = "AI check unavailable this run; used keyword rules.";
-        }
+        catch (Exception ex) { errors.Add(ex.Message); }
+
+        Console.WriteLine($"AI decided {decisions.Count}/{candidates.Count}" +
+                          (errors.Count > 0 ? $"; {errors.Count} batch(es) failed: {errors[0]}" : ""));
+        if (decisions.Count < candidates.Count)
+            aiNote = decisions.Count == 0
+                ? "AI check unavailable this run; used keyword rules."
+                : $"AI check partly failed; {candidates.Count - decisions.Count} listing(s) used keyword rules.";
     }
     foreach (var l in candidates)
     {
