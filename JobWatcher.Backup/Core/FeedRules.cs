@@ -85,7 +85,8 @@ public sealed class DevRules(bool internships) : IFeedRules
           NOT relevant: asks of more than 3 years, or senior / lead / staff / principal level.
           EVIDENCE IS REQUIRED. When you mark a job relevant, the reason MUST start with one of:
             title: <word>          when the title itself says graduate / junior / entry / associate / intern
-            asks: "<exact quote>"  an exact short quote from the text stating the experience asked, e.g. asks: "1-2 years"
+            asks: "<exact quote>"  an exact short quote stating HOW MUCH experience is asked, e.g. asks: "1-2 years"
+                                   (a quote without an amount, like "professional experience", does not count)
             junior: "<exact quote>" an exact short quote showing it suits juniors, e.g. junior: "graduates welcome"
           Quotes must be copied exactly from the job text. If you cannot find such evidence (e.g. a plain
           "Software Engineer" title with no experience info), mark it NOT relevant. Support / helpdesk / customer
@@ -207,7 +208,9 @@ public sealed class DevRules(bool internships) : IFeedRules
         if (quote.Length == 0 || !text.Contains(quote)) return $"AI evidence not found in the ad (\"{m.Groups[2].Value}\")";
         if (m.Groups[1].Value.Equals("asks", StringComparison.OrdinalIgnoreCase))
         {
-            // The quoted ask must be about 3 years or less.
+            // The quoted ask must state an amount of experience, and it must be about 3 years or less.
+            if (!Regex.IsMatch(quote, @"\d|\b(one|two|three|a|few|couple)\b.{0,12}\b(year|yr)", RegexOptions.IgnoreCase))
+                return $"AI quote doesn't state how much experience (\"{m.Groups[2].Value}\")";
             var years = Regex.Matches(quote, @"\d+").Select(x => int.Parse(x.Value)).Where(n => n is > 0 and < 30).ToList();
             if (years.Count > 0 && years.Min() > 3) return $"asks more than 3 years (\"{m.Groups[2].Value}\")";
         }
