@@ -139,6 +139,7 @@ if (candidates.Count > 0)
     foreach (var l in candidates)
     {
         var (relevant, reason) = decisions.TryGetValue(l.Key, out var d) ? d : Filters.StrictRule(l);
+        if (relevant && Filters.HardExclude(l) is { Excluded: true } hx) (relevant, reason) = (false, hx.Reason);
         state.Jobs[l.Key].Relevant = relevant;
         state.Jobs[l.Key].RelevanceReason = reason;
     }

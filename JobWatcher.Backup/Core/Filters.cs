@@ -81,6 +81,17 @@ public static class Filters
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     /// <summary>
+    /// Hard rules applied AFTER the AI too: senior/lead titles and facilities / other-trade / non-IT titles are
+    /// always rejected, so the AI's "borderline" leniency can't let them through.
+    /// </summary>
+    public static (bool Excluded, string Reason) HardExclude(JobListing job)
+    {
+        if (SeniorWords.IsMatch(job.Title)) return (true, "rule: senior/lead title");
+        if (ExcludedWords.IsMatch(job.Title)) return (true, "rule: facilities / other trade / non-IT title");
+        return (false, "");
+    }
+
+    /// <summary>
     /// Fallback relevance rule used when the AI check is unavailable. Conservative, IT side only:
     /// trainee / apprentice / graduate / junior roles that are clearly IT, network or telecoms, or
     /// IT / network / data centre technician roles. Facilities, other trades, phone helpdesk, software
