@@ -290,6 +290,10 @@ public class DevRulesTests
     [InlineData("Technology Finance Graduate Program")]
     [InlineData("Digital Design Graduate")]
     [InlineData("People & Technology Graduate Program")]
+    [InlineData("UX Design Graduate Program")]
+    [InlineData("Content Creator Graduate - Digital")]
+    [InlineData("Graduate AI Specialist")]
+    [InlineData("AI Graduate")]
     public void NonSoftwareDigitalStreamsNotKeptByTitle(string title)
     {
         var job = Listing(title);
@@ -319,6 +323,37 @@ public class DevRulesTests
     [InlineData("Graduate Ai Engineer", true)]    // case-insensitive
     public void AiAloneIsNotASoftwareWord(string title, bool software) =>
         Assert.Equal(software, DevRules.IsSoftwareTitle(title));
+
+    // --- Review fix: anchored guard words (real tech programs survive) and wider AI engineer pattern ---
+
+    [Theory]
+    [InlineData("Digital & Technology Graduate Program – Product Design & Engineering")]
+    [InlineData("Technology Graduate Program (Systems Design)")]
+    [InlineData("IT Graduate Program – Solution Designer")]
+    [InlineData("Digital Graduate Program - Solution Design")]
+    [InlineData("Telecommunications Technology Graduate")]
+    [InlineData("ICT Graduate - Telecommunications")]
+    [InlineData("Technology Graduate Program - Content Platforms")]
+    public void AnchoredGuardWordsDontBlockTechPrograms(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Solutions Engineer")]
+    [InlineData("Graduate AI Research Engineer")]
+    [InlineData("Junior AI Automation Engineer")]
+    [InlineData("AI and Automation Engineer Graduate")]
+    [InlineData("Junior AI-Engineer")]
+    [InlineData("Graduate Engineer - AI")]
+    [InlineData("Generative AI Engineer Graduate")]
+    [InlineData("Applied AI Engineer Graduate")]
+    public void AiEngineerVariantsKeptByTitle(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
 
     private void AssertKeptByTitle(string title)
     {
