@@ -17,6 +17,7 @@ using JobWatcher.Backup.Sources;
 
 var mode = args.FirstOrDefault()?.ToLowerInvariant() ?? "run";
 if (mode == "selftest") return SelfTest.Run();
+if (mode == "aitest") return await AiDiagnostics.RunAsync();
 
 var statePath = Env("STATE_PATH") ?? "state/backup-jobs.json";
 var dryRun = string.Equals(Env("DRY_RUN"), "true", StringComparison.OrdinalIgnoreCase);

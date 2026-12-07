@@ -22,7 +22,7 @@ on:
       mode:
         description: "run = daily check, digest = weekly summary, selftest = offline tests"
         type: choice
-        options: [run, digest, selftest]
+        options: [run, digest, selftest, aitest]
         default: run
       dry_run:
         description: "Print messages instead of posting, and don't save state"
@@ -83,11 +83,11 @@ jobs:
           STATE_PATH: ${{ github.workspace }}/state-branch/backup-jobs.json
           DRY_RUN: ${{ (github.event_name == 'pull_request' || inputs.dry_run) && 'true' || 'false' }}
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; fi
+          if [ "${{ github.event_name }}" = "pull_request" ]; then dotnet run -c Release -- selftest; dotnet run -c Release -- aitest; fi
           dotnet run -c Release -- ${{ steps.mode.outputs.mode }}
 
       - name: Save state
-        if: ${{ github.event_name != 'pull_request' && steps.mode.outputs.mode != 'selftest' && !inputs.dry_run }}
+        if: ${{ github.event_name != 'pull_request' && steps.mode.outputs.mode != 'selftest' && steps.mode.outputs.mode != 'aitest' && !inputs.dry_run }}
         working-directory: state-branch
         run: |
           if [ ! -f backup-jobs.json ]; then echo "No state file written"; exit 0; fi
