@@ -1,17 +1,16 @@
 <Project>
 
   <!--
-    Strict build settings for JobWatcher.Backup and its tests.
-    JobWatcher/ (the hand-written learning project) is deliberately excluded: leave it alone.
+    Strict build settings for every project in the repo.
   -->
-  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'JobWatcher'">
+  <PropertyGroup>
     <Nullable>enable</Nullable>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <AnalysisLevel>latest-recommended</AnalysisLevel>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
   </PropertyGroup>
 
-  <ItemGroup Condition="'$(MSBuildProjectName)' != 'JobWatcher'">
+  <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" PrivateAssets="all" />
     <AdditionalFiles Include="$(MSBuildThisFileDirectory)BannedSymbols.txt" />
   </ItemGroup>

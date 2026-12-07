@@ -2,7 +2,7 @@
 description: Parallel review of all of JobWatcher.Backup, merged into one ranked list
 ---
 
-Review the whole of JobWatcher.Backup (not just a diff). Do not edit anything, and skip `JobWatcher/`.
+Review the whole of JobWatcher.Backup (not just a diff). Do not edit anything.
 
 1. Launch three `reviewer` agents **in parallel**, each told to review the files themselves instead of a diff, and to report MUST FIX / SHOULD FIX with `file:line`:
    - A: `JobWatcher.Backup/Sources/`

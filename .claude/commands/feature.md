@@ -5,12 +5,12 @@ argument-hint: <what you want built>
 
 Feature request: $ARGUMENTS
 
-Follow these steps in order. Never touch code in `JobWatcher/`.
+Follow these steps in order.
 
 1. **Branch**: if on `master`, create `feature/<short-slug>` from an up-to-date master.
 2. **Plan**: run the `planner` agent with the request. Show me the plan path and summary.
 3. **Wait for my approval.** Stop here and do nothing else until I approve or change the plan.
-4. **Implement** the approved plan in `JobWatcher.Backup/`, following CLAUDE.md (IJobSource, ProfileVersion bump, state branch, DRY_RUN). Keep `dotnet build JobWatcher.Backup.Tests` clean as you go.
+4. **Implement** the approved plan in `JobWatcher.Backup/`, following CLAUDE.md (IJobSource, ProfileVersion bump, state branch, DRY_RUN). Keep `dotnet build` clean as you go.
 5. **Test**: run the `tester` agent. If it reports a production bug, fix the production code yourself (not the test), then run the tester again.
 6. **Review**: run the `reviewer` agent on `git diff master...HEAD`.
 7. **Fix every MUST FIX** item, then run the reviewer again until it reports `No MUST FIX issues.` List SHOULD FIX items for me rather than silently skipping them.

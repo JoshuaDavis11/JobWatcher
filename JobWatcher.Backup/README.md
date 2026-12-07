@@ -1,6 +1,6 @@
 # JobWatcher.Backup
 
-> Now runs **three feeds**, each posting to its own Discord channel (see "Feeds" below). The name stayed
+> Now runs **four feeds**, each posting to its own Discord channel (see "Feeds" below). The name stayed
 > `JobWatcher.Backup` because the backup-careers feed came first.
 
 ## Feeds
@@ -10,6 +10,7 @@
 | Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | AWS, Oracle, TfNSW, NEXTDC, CDC, Datacom, Equinix |
 | Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | Adzuna, Jooble, Greenhouse/Lever/Ashby boards of ~120 tech companies, AWS, TfNSW, Oracle, Datacom, NEXTDC, Equinix |
 | Internships | `DISCORD_WEBHOOK_INTERNSHIPS` | Software / dev internships and vacation programs | same as dev jobs |
+| SEEK | `DISCORD_WEBHOOK_SEEK` | Junior / graduate / associate / entry-level software developer and engineer roles (same rules as dev jobs) | SEEK, via a self-hosted [omkarcloud/seek-scraper](https://github.com/omkarcloud/seek-scraper) |
 
 A feed only runs once its webhook secret is set. Location for the dev feeds: Greater Sydney within ~1 hour of
 Voyager Point, or fully remote in Australia. The same job found via two sources (e.g. Adzuna and the company's
@@ -19,8 +20,11 @@ Optional source keys (feeds work without them, with less coverage):
 - `ADZUNA_APP_ID` / `ADZUNA_APP_KEY`: <https://developer.adzuna.com> (Australian index). Note: as of Dec 2026 new keys only get 25 test calls and real use needs a paid plan, so this is off unless you choose to pay.
 - `JOOBLE_API_KEY`: free on request at <https://jooble.org/api/about>
 
-Small companies that only advertise on SEEK can't be covered legitimately (SEEK's terms prohibit automated
-collection). Use SEEK's own saved-search alerts for those.
+**SEEK:** SEEK's terms prohibit automated collection. The owner chose to accept that for low-volume personal alerts.
+The workflow builds omkarcloud/seek-scraper at a pinned commit and runs it in a Docker container with no secrets,
+then the `SEEK` source searches it (one page per search, once a day). If SEEK blocks it, the source shows up as
+failing in the weekly summary. To run it locally: start the scraper (`python run.py` in its repo) and set
+`SEEK_API_URL=http://localhost:8000`.
 
 ---
 
@@ -36,8 +40,7 @@ Not wanted (filtered out): data centre **facilities** roles (power, cooling, HVA
 software developer and senior roles. The rules live in `Core/GeminiClassifier.cs` (AI) and `Core/Filters.cs`
 (keyword fallback). When you change the AI rules, bump `ProfileVersion` and the next run re-checks every open listing.
 
-It runs on **GitHub Actions** (free), so it doesn't need your PC on. It is separate from the main `JobWatcher`
-worker project and doesn't touch it.
+It runs on **GitHub Actions** (free), so it doesn't need your PC on. 
 
 ## What gets posted
 
@@ -84,4 +87,4 @@ DRY_RUN=true dotnet run -- run             # fetch everything, print instead of 
 Edit `Config.cs`. Supported site types: amazon.jobs, Oracle HCM, SuccessFactors RSS (TfNSW), SmartRecruiters,
 Workable and Workday. Many employers use one of the last three, so adding one is usually a single line.
 
-**SEEK is intentionally not included** because its terms prohibit scraping. Use SEEK's own saved-search email alerts instead.
+SEEK searches are in `Config.cs` (`SeekSearches`).

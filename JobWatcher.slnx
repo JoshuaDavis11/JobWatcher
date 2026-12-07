@@ -1,5 +1,4 @@
 <Solution>
   <Project Path="JobWatcher.Backup.Tests/JobWatcher.Backup.Tests.csproj" />
   <Project Path="JobWatcher.Backup/JobWatcher.Backup.csproj" />
-  <Project Path="JobWatcher/JobWatcher.csproj" />
 </Solution>

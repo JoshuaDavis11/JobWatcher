@@ -51,6 +51,23 @@ public static class Config
         new AtsDirectorySource("Lever", "lever", TechCompanies),
         new AtsDirectorySource("Ashby", "ashby", TechCompanies),
         new SmartRecruitersSource("Canva", "Canva", "Canva", country: "au"),
+
+        // SEEK, via the self-hosted seek-scraper API (skipped unless SEEK_API_URL is set). One page per search, daily.
+        new SeekSource("SEEK", SeekSearches),
+    ];
+
+    private static readonly SeekSearch[] SeekSearches =
+    [
+        .. new[]
+        {
+            "junior software developer", "junior software engineer", "graduate software developer",
+            "graduate software engineer", "associate software engineer", "associate software developer",
+            "entry level software developer", "trainee software developer", "junior developer", "graduate developer",
+            "junior .net developer", "junior full stack developer",
+        }.Select(q => new SeekSearch(q, "All Sydney NSW")),
+        new SeekSearch("junior software developer", RemoteOnly: true),
+        new SeekSearch("graduate software engineer", RemoteOnly: true),
+        new SeekSearch("junior software engineer", RemoteOnly: true),
     ];
 
     // ---------------- Feeds (Discord channels) ----------------
@@ -64,6 +81,8 @@ public static class Config
             ["AWS", "Oracle", "TfNSW", "NEXTDC", "CDC", "Datacom", "Equinix"], new BackupRules()),
         new("dev", "Dev Job Watcher", "DISCORD_WEBHOOK_DEV", "dev-jobs.json", DevSources, new DevRules(internships: false)),
         new("internships", "Internship Watcher", "DISCORD_WEBHOOK_INTERNSHIPS", "internships.json", DevSources, new DevRules(internships: true)),
+        // Same rules as #dev-jobs (Greater Sydney or remote AU, permanent, junior), SEEK listings only.
+        new("seek", "SEEK Job Watcher", "DISCORD_WEBHOOK_SEEK", "seek-jobs.json", ["SEEK"], new DevRules(internships: false)),
     ];
 
     /// <summary>

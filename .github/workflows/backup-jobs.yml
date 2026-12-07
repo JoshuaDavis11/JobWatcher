@@ -2,7 +2,7 @@ name: Job watcher
 
 # Daily check + Sunday summary for each feed, posted to its own Discord channel:
 #   #backup-jobs (IT-side data centre / Sydney Trains telecoms roles), #dev-jobs (grad/junior dev roles),
-#   #internships (dev internships). A feed only runs once its webhook secret is set.
+#   #internships (dev internships), #seek (junior dev roles from SEEK). A feed only runs once its webhook secret is set.
 # Memory of what has already been seen lives on the separate `backup-jobs-state` branch
 # (one JSON file per feed), so the bot never commits to master.
 #
@@ -85,12 +85,40 @@ jobs:
             echo "mode=run" >> "$GITHUB_OUTPUT"
           fi
 
+      # Third-party SEEK scraper (omkarcloud/seek-scraper), pinned to a reviewed commit and run in a Docker container
+      # so it can't read the checkout's git credentials or this job's secrets. Bump SEEK_SCRAPER_SHA only after
+      # reading the new code. If it fails to start, the SEEK source reports as failing (other feeds are unaffected).
+      - name: Start SEEK scraper
+        id: seek
+        # Not on pull requests: keeps SEEK traffic to the daily run (test with a manual dry run instead).
+        if: ${{ steps.mode.outputs.mode == 'run' && github.event_name != 'pull_request' }}
+        continue-on-error: true
+        env:
+          SEEK_SCRAPER_SHA: b8348762f752ff5ca8c0e68e1027413abd87f222
+        run: |
+          # Set first: if anything below fails, SEEK reports as a failing source (not "not configured").
+          echo "url=http://127.0.0.1:8000" >> "$GITHUB_OUTPUT"
+          dir="${{ runner.temp }}/seek-scraper"
+          git init -q "$dir"
+          git -C "$dir" fetch -q --depth=1 https://github.com/omkarcloud/seek-scraper.git "$SEEK_SCRAPER_SHA"
+          git -C "$dir" checkout -q FETCH_HEAD
+          docker build -q -t seek-scraper "$dir"
+          docker run -d --name seek-scraper --cap-drop ALL --security-opt no-new-privileges -p 127.0.0.1:8000:8000 seek-scraper
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then exit 0; fi
+            sleep 2
+          done
+          docker logs seek-scraper || true
+          exit 1
+
       - name: Run watcher
         working-directory: JobWatcher.Backup
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_WEBHOOK_DEV: ${{ secrets.DISCORD_WEBHOOK_DEV }}
           DISCORD_WEBHOOK_INTERNSHIPS: ${{ secrets.DISCORD_WEBHOOK_INTERNSHIPS }}
+          DISCORD_WEBHOOK_SEEK: ${{ secrets.DISCORD_WEBHOOK_SEEK }}
+          SEEK_API_URL: ${{ steps.seek.outputs.url }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
