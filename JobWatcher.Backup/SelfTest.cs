@@ -95,14 +95,25 @@ public static class SelfTest
         Check(Filters.InSydneyArea(L("t", "Australia")), "national 'Australia' program kept");
         Check(!Filters.InSydneyArea(L("t", "Port Melbourne, VIC")), "Melbourne excluded");
         Check(!Filters.InSydneyArea(L("t", "South Grafton, NSW, AU, 2460")), "regional NSW excluded");
-        Check(Filters.StrictRule(L("Datacenter IT Technician Trainee (6 months)", "Sydney")).Relevant, "trainee kept by keyword rule");
-        Check(!Filters.StrictRule(L("Senior Data Center Support Services Technician", "Sydney")).Relevant, "senior excluded by keyword rule");
-        Check(!Filters.StrictRule(L("Data Center Critical Facilities VI (Shift lead)", "Sydney")).Relevant, "level VI excluded");
-        Check(Filters.StrictRule(L("24/7 Data Centre Technician", "Horsley Park")).Relevant, "24/7 DC technician kept");
-        Check(!Filters.StrictRule(L("Logistics Specialist, Data Center Operations, SYD InfraOps", "Sydney")).Relevant, "logistics specialist excluded");
-        Check(!Filters.StrictRule(L("Software Development Engineer, Data Center Life Cycle (DCLC)", "Sydney")).Relevant, "SDE excluded by keyword rule");
-        Check(Filters.StrictRule(L("Data Center Engineering Operations Trainee", "Sydney")).Relevant, "engineering ops trainee kept");
-        Check(Filters.StrictRule(L("Critical Environment Technician (Business Hours)", "Eastern Creek")).Relevant, "critical environment technician kept");
+        // IT side: kept
+        Check(Filters.StrictRule(L("Datacenter IT Technician Trainee (6 months)", "Sydney")).Relevant, "DC IT trainee kept");
+        Check(Filters.StrictRule(L("Data Centre Technician - Trainee Program (Australia)", "Australia")).Relevant, "DC technician trainee program kept");
+        Check(Filters.StrictRule(L("Data Center IT Operations Technician, Data Center Operations", "Sydney")).Relevant, "DC IT ops technician kept");
+        Check(Filters.StrictRule(L("Telecommunications (Operational Technology) Apprentice", "Sydney")).Relevant, "Sydney Trains telecoms apprentice kept");
+        Check(Filters.StrictRule(L("IT Support Technician - Onsite", "Sydney")).Relevant, "on-site IT support kept");
+        Check(Filters.StrictRule(L("Junior Network Technician", "Sydney")).Relevant, "junior network technician kept");
+        // Facilities / other / not wanted: dropped
+        Check(!Filters.StrictRule(L("Data Center Technical Operations Engineer, SYD - East DCEO", "Sydney")).Relevant, "facilities tech ops engineer dropped");
+        Check(!Filters.StrictRule(L("Data Center Engineering Operations Trainee", "Sydney")).Relevant, "facilities trainee dropped");
+        Check(!Filters.StrictRule(L("Critical Environment Technician (Business Hours)", "Eastern Creek")).Relevant, "critical environment technician dropped");
+        Check(!Filters.StrictRule(L("Facility Operations Center Eng, Facility Operations Center (FOC)", "Sydney")).Relevant, "facility ops dropped");
+        Check(!Filters.StrictRule(L("Data Center Security Specialist, Non Traditional Environment (NTE)", "Sydney")).Relevant, "physical security dropped");
+        Check(!Filters.StrictRule(L("Trainee Driver", "Sydney")).Relevant, "train driver trainee dropped");
+        Check(!Filters.StrictRule(L("Signal Electrician Apprentice", "Sydney")).Relevant, "signal electrician dropped");
+        Check(!Filters.StrictRule(L("Service Desk Analyst - Contact Centre", "Sydney")).Relevant, "phone service desk dropped");
+        Check(!Filters.StrictRule(L("Senior Data Center Support Services Technician", "Sydney")).Relevant, "senior dropped");
+        Check(!Filters.StrictRule(L("Logistics Specialist, Data Center Operations, SYD InfraOps", "Sydney")).Relevant, "logistics dropped");
+        Check(!Filters.StrictRule(L("Software Development Engineer, Data Center Life Cycle (DCLC)", "Sydney")).Relevant, "software dev dropped");
         Check(Filters.TitleSimilarity("Datacenter IT Technician Trainee (6 months)", "Data Center IT Technician Trainee") >= 0.75,
             "spelling variants treated as same title");
     }

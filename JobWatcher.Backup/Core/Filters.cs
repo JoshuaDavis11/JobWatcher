@@ -41,43 +41,62 @@ public static class Filters
         @"data\s*cent(er|re)|datacent(er|re)|\bdc\b|technician|\btech\b|trainee|traineeship|apprentic|graduate|\bgrad\b|" +
         @"cadet|junior|entry[\s-]?level|associate|critical\s+(environment|facilit)|telecom|telecommunication|" +
         @"operational\s+technology|\bot\b|technology\s+systems|signal|remote\s+hands|it\s+support|service\s+desk|" +
-        @"help\s*desk|infrastructure|hardware|deployment|break[\s/-]?fix|network\s+(technician|operations)|noc\b|" +
+        @"help\s*desk|desktop\s+support|deskside|field\s+(service|technician)|on-?site|sys\s*admin|systems?\s+administrator|server|" +
+        @"cabling|fibre|fiber|infrastructure|hardware|deployment|break[\s/-]?fix|network\s+(technician|operations)|noc\b|" +
         @"expression\s+of\s+interest|intake",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     public static bool LooksPossiblyRelevant(JobListing job) =>
         RoleWords.IsMatch(job.Title) || RoleWords.IsMatch(job.Summary);
 
-    // Entry-level signals that are enough on their own.
+    // Entry-level signals (must be combined with an IT-side signal).
     private static readonly Regex EntryLevelWords = new(
-        @"trainee|traineeship|apprentic|graduate|\bgrad\b|cadet|junior|entry[\s-]?level|remote\s+hands|expression\s+of\s+interest",
+        @"trainee|traineeship|apprentic|graduate|\bgrad\b|cadet|junior|entry[\s-]?level|expression\s+of\s+interest",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    // IT-side work: servers, networks, hardware, physical IT.
+    private static readonly Regex ItSideWords = new(
+        @"\bit\b|datacent(er|re)\s+it|information\s+technology|server|network|cabling|fibre|fiber|hardware|" +
+        @"remote\s+hands|rack|deployment|break[\s/-]?fix|noc\b|telecom|telecommunication|operational\s+technology|\bot\b|" +
+        @"technology\s+systems|infrastructure|desktop|deskside|sys\s*admin|systems?\s+administrator|" +
+        @"it\s+support|service\s+desk|help\s*desk|data\s*cent(er|re)\s+technician|datacent(er|re)\s+technician",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    // Facilities / other trades / non-IT roles that are never wanted.
+    private static readonly Regex ExcludedWords = new(
+        @"engineering\s+operations|technical\s+operations|critical\s+(environment|facilit)|facilit(y|ies)|\bdceo\b|" +
+        @"hvac|electric|mechanic|cooling|chiller|generator|\bups\b|switchgear|plumb|carpent|signal|driver|guard|" +
+        @"security\s+(officer|specialist)|logistics|warehouse|construction|commissioning|design|" +
+        @"call\s+cent(er|re)|contact\s+cent(er|re)|phone|software|developer",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex SeniorWords = new(
         @"\b(senior|sr\.?|lead|principal|manager|director|head|chief|architect|executive|vp|president|" +
-        @"staff|expert|level\s+[3-9]|iii|iv|v|vi)\b|commissioning|design\s+(manager|engineer)",
+        @"staff|expert|level\s+[3-9]|iii|iv|v|vi)\b",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
-    // Professional / non-technician roles that usually need experience (kept only if they also say trainee/graduate etc).
+    // Professional roles that usually need experience (kept only if they also say trainee/graduate etc).
     private static readonly Regex ExperiencedRoleWords = new(
-        @"\b(engineer|developer|specialist|analyst|consultant|logistics|security|coordinator|planner|officer)\b",
+        @"\b(engineer|specialist|analyst|consultant|coordinator|planner|officer)\b",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     /// <summary>
-    /// Fallback relevance rule used when the AI check is unavailable. Deliberately conservative:
-    /// trainee / apprentice / graduate / junior roles, or technician roles in data centre / IT / telecoms,
-    /// excluding senior titles and experienced professional roles.
+    /// Fallback relevance rule used when the AI check is unavailable. Conservative, IT side only:
+    /// trainee / apprentice / graduate / junior roles that are clearly IT, network or telecoms, or
+    /// IT / network / data centre technician roles. Facilities, other trades, phone helpdesk, software
+    /// and senior roles are excluded.
     /// </summary>
     public static (bool Relevant, string Reason) StrictRule(JobListing job)
     {
         var title = job.Title;
         if (SeniorWords.IsMatch(title)) return (false, "keyword rule: senior/lead title");
-        if (EntryLevelWords.IsMatch(title)) return (true, "keyword rule: trainee / apprentice / graduate / junior title");
+        if (ExcludedWords.IsMatch(title)) return (false, "keyword rule: facilities / other trade / non-IT role");
+        var itSide = ItSideWords.IsMatch(title);
+        if (EntryLevelWords.IsMatch(title) && itSide) return (true, "keyword rule: entry-level IT / network / telecoms role");
         if (ExperiencedRoleWords.IsMatch(title)) return (false, "keyword rule: experienced professional role");
-        if (Regex.IsMatch(title, @"technician", RegexOptions.IgnoreCase) &&
-            Regex.IsMatch(title + " " + job.Summary, @"data|critical|telecom|network|\bit\b|hardware", RegexOptions.IgnoreCase))
-            return (true, "keyword rule: data centre / IT technician role");
-        return (false, "keyword rule: no entry-level match");
+        if (itSide && Regex.IsMatch(title, @"technician|support|remote\s+hands|deployment|administrator", RegexOptions.IgnoreCase))
+            return (true, "keyword rule: IT / network technician or support role");
+        return (false, "keyword rule: no IT-side entry-level match");
     }
 
     /// <summary>Normalised title used to spot reposts (same role, new job id).</summary>

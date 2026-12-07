@@ -10,20 +10,42 @@ namespace JobWatcher.Backup.Core;
 /// </summary>
 public sealed class GeminiClassifier(HttpClient http, string apiKey, string model)
 {
+    /// <summary>Bump when the profile below changes: the watcher then re-checks every open listing once.</summary>
+    public const int ProfileVersion = 2;
+
     private const string Profile = """
         The candidate is a computing science graduate in Sydney, Australia (graduating mid-2027) with a TAFE
         IT diploma and junior .NET developer experience. These are BACKUP career options for him. He wants
-        ENTRY-LEVEL roles he can get without years of specific experience, where the employer trains him:
-        - Data centre technician / trainee / operations / remote hands / critical environment technician roles
-        - IT hardware / infrastructure technician trainee or junior roles at data centres or cloud providers
-        - Apprenticeships or traineeships at Sydney Trains / Transport for NSW, especially Telecommunications,
-          Operational Technology (OT), Technology Systems, signals or electrical, and their intake / expression
-          of interest postings
-        - Graduate programs at data centre operators (software, network or infrastructure streams)
-        NOT relevant: senior/lead/manager/principal roles, roles requiring 3+ years' specific experience,
-        sales, pure office/admin/finance/HR, construction trades unrelated to the above, roles outside NSW.
-        Borderline cases (e.g. "2+ years preferred but not required", mid-level technician roles that say
-        training is provided) SHOULD be marked relevant, with the caveat in the reason.
+        ENTRY-LEVEL or trainee roles on the IT SIDE: setting up and fixing servers, networks and IT equipment,
+        including the hands-on physical work.
+
+        RELEVANT (IT side):
+        - Data centre IT roles: IT technician / IT operations technician / trainee, remote hands, rack and stack,
+          server deployment, hardware break/fix (replacing drives, memory, boards), decommissioning servers
+        - Physical network work: network technician, structured cabling, fibre, patching, NOC technician
+        - Junior infrastructure roles: junior sysadmin, server or infrastructure technician, field / on-site IT
+          technician, desktop or deskside support, IT support or service desk roles where the work is mainly
+          hands-on with equipment (on-site, walk-up, deployments)
+        - Sydney Trains / Transport for NSW Telecommunications, Operational Technology (OT) or Technology Systems
+          apprenticeships and traineeships (radio/comms networks, servers), including intake / expression of
+          interest postings for them
+        - Graduate programs in network or infrastructure streams
+
+        NOT RELEVANT:
+        - FACILITIES roles, even inside data centres and even if they are trainee roles: power, cooling, HVAC,
+          generators, UPS, switchgear, chillers, electrical or mechanical maintenance, fire systems, building
+          management. Titles like "Engineering Operations", "Technical Operations Engineer", "Critical
+          Environment / Critical Facilities Technician", "Facility Operations", "DCEO", "Facilities Technician"
+          are facilities roles unless the description is clearly about servers and networks.
+        - Phone / call-centre based helpdesk or service desk roles (mainly answering calls or chats)
+        - Other trades or apprenticeships: electrical, mechanical, signal fitting/electrician, rail maintenance,
+          drivers, construction
+        - Physical security / guards, logistics / warehouse, construction, design, commissioning
+        - Software developer / software engineer roles (he applies for those separately)
+        - Senior / lead / manager / principal roles, or roles needing several years of specific experience with no
+          training; sales; office/admin/finance/HR; roles outside the Sydney area
+        Borderline cases (e.g. IT technician roles saying "1-2 years preferred" or "training provided")
+        SHOULD be marked relevant, with the caveat in the reason.
         """;
 
     /// <summary>
