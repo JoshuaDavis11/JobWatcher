@@ -167,6 +167,13 @@ public static class SelfTest
         Check(dev.Location(L("DevOps Support Engineer (Western AU)", "Australia")) == LocationVerdict.No, "dev: WA-only remote excluded");
         Check(dev.Location(L("t", "Port Melbourne / Sydney, Australia")) != LocationVerdict.No, "dev: multi-site incl. Sydney kept");
         Check(dev.HardExclude(L("Customer Support Engineer", "Remote - Australia")).Excluded, "dev: support engineer excluded");
+        var plain = new JobListing("X", "1", "Software Engineer", "Co", "Sydney", "u", Summary: "We want 1-2 years of experience with C#.");
+        Check(dev.RejectUnsupportedAi(plain, "AI: asks: \"1-2 years\" fits") == null, "evidence: real quote accepted");
+        Check(dev.RejectUnsupportedAi(plain, "AI: Software engineer role in Sydney") != null, "evidence: no quote rejected");
+        Check(dev.RejectUnsupportedAi(plain, "AI: junior: \"graduates welcome\"") != null, "evidence: invented quote rejected");
+        var five = plain with { Summary = "Requires 5+ years of experience." };
+        Check(dev.RejectUnsupportedAi(five, "AI: asks: \"5+ years\"") != null, "evidence: 5+ years rejected");
+        Check(dev.RejectUnsupportedAi(L("Graduate Software Engineer"), "AI: whatever") == null, "evidence: title counts");
         Check(dev.Tag(new JobListing("X", "1", "Junior C# Developer", "Co", "Sydney", "u")) != null, "dev: .NET tag");
     }
 

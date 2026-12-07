@@ -95,7 +95,7 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
                 items.Add(new JsonObject
                 {
                     ["key"] = j.Key, ["title"] = j.Title, ["company"] = j.Company,
-                    ["location"] = j.Location, ["summary"] = j.Summary.Length > 500 ? j.Summary[..500] : j.Summary
+                    ["location"] = j.Location, ["summary"] = j.Summary.Length > 900 ? j.Summary[..900] : j.Summary
                 });
 
             var prompt = profile + "\n\nFor each job below decide if it is relevant. Respond ONLY with a JSON array of " +

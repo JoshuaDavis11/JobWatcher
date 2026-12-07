@@ -22,6 +22,9 @@ public interface IFeedRules
 
     /// <summary>Optional label shown on the Discord post (e.g. ".NET").</summary>
     string? Tag(JobListing job);
+
+    /// <summary>Checks an AI "relevant" decision against the job text; returns a rejection reason if the evidence doesn't hold up.</summary>
+    string? RejectUnsupportedAi(JobListing job, string reason) => null;
 }
 
 /// <summary>Backup-career feed: IT-side data centre / network / telecoms roles. Wraps the original rules unchanged.</summary>
@@ -41,7 +44,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 3;
+    public int ProfileVersion => 4;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -76,12 +79,14 @@ public sealed class DevRules(bool internships) : IFeedRules
           IT helpdesk, hardware technicians, data entry, project/product management, pure design).
           EXPERIENCE: graduate and junior ads in Australia often still ask for "1-2 years", "2+ years" or "1-3 years";
           the candidate has prior professional developer experience, so asks of up to about 3 years ARE relevant.
-          Start the reason with the ask when there is one, e.g. "asks 2+ yrs: ...". NOT relevant: asks of 4+ years,
-          or senior / lead / staff / principal level.
-          A plain title like "Software Engineer" with no experience info at all: relevant only if the description
-          reads as junior-friendly (mentions graduates, juniors, mentoring, "early in your career", training);
-          otherwise NOT relevant. Support / helpdesk / customer support engineer roles are NOT relevant. Do not
-          invent experience requirements that aren't in the text.
+          NOT relevant: asks of more than 3 years, or senior / lead / staff / principal level.
+          EVIDENCE IS REQUIRED. When you mark a job relevant, the reason MUST start with one of:
+            title: <word>          when the title itself says graduate / junior / entry / associate / intern
+            asks: "<exact quote>"  an exact short quote from the text stating the experience asked, e.g. asks: "1-2 years"
+            junior: "<exact quote>" an exact short quote showing it suits juniors, e.g. junior: "graduates welcome"
+          Quotes must be copied exactly from the job text. If you cannot find such evidence (e.g. a plain
+          "Software Engineer" title with no experience info), mark it NOT relevant. Support / helpdesk / customer
+          support engineer roles are NOT relevant.
           """ + LocationRule;
 
     private static readonly Regex DevWords = new(
@@ -157,4 +162,28 @@ public sealed class DevRules(bool internships) : IFeedRules
 
     public string? Tag(JobListing job) =>
         DotNetWords.IsMatch(job.Title + " " + job.Summary) ? "🟣 .NET / C#" : null;
+
+    private static string Norm(string s) => Regex.Replace(s.ToLowerInvariant(), @"[^a-z0-9+]+", " ").Trim();
+
+    /// <summary>
+    /// The AI must back up "relevant" with evidence that really appears in the job text, so it can't call a plain
+    /// "Software Engineer" junior on a guess.
+    /// </summary>
+    public string? RejectUnsupportedAi(JobListing job, string reason)
+    {
+        if (EntryWords.IsMatch(job.Title) || (internships && InternWords.IsMatch(job.Title))) return null; // title is evidence
+        var r = reason.StartsWith("AI:", StringComparison.Ordinal) ? reason[3..].Trim() : reason.Trim();
+        var m = Regex.Match(r, "^(asks|junior)\\s*:\\s*[\"“”']([^\"“”']{3,120})[\"“”']", RegexOptions.IgnoreCase);
+        if (!m.Success) return "AI gave no evidence of a junior-level role";
+        var quote = Norm(m.Groups[2].Value);
+        var text = Norm(job.Title + " " + job.Summary);
+        if (quote.Length == 0 || !text.Contains(quote)) return $"AI evidence not found in the ad (\"{m.Groups[2].Value}\")";
+        if (m.Groups[1].Value.Equals("asks", StringComparison.OrdinalIgnoreCase))
+        {
+            // The quoted ask must be about 3 years or less.
+            var years = Regex.Matches(quote, @"\d+").Select(x => int.Parse(x.Value)).Where(n => n is > 0 and < 30).ToList();
+            if (years.Count > 0 && years.Min() > 3) return $"asks more than 3 years (\"{m.Groups[2].Value}\")";
+        }
+        return null;
+    }
 }

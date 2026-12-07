@@ -116,8 +116,14 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
             }
             foreach (var l in candidates)
             {
-                var (relevant, reason) = decisions.TryGetValue(l.Key, out var d) ? d : rules.Fallback(l);
+                var fromAi = decisions.TryGetValue(l.Key, out var d);
+                var (relevant, reason) = fromAi ? d : rules.Fallback(l);
                 if (relevant && rules.HardExclude(l) is { Excluded: true } hx) (relevant, reason) = (false, hx.Reason);
+                if (relevant && fromAi && rules.RejectUnsupportedAi(l, reason) is { } why)
+                {
+                    Console.WriteLine($"[{feed.Key}] AI 'relevant' rejected: {l.Title} ({l.Company}) - {why} | AI said: {reason}");
+                    (relevant, reason) = (false, "rule: " + why);
+                }
                 state.Jobs[l.Key].Relevant = relevant;
                 state.Jobs[l.Key].RelevanceReason = reason;
                 // Audit trail: experience-based rejections are the ones most likely to be wrong, so log them.
