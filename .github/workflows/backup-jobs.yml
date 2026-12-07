@@ -17,6 +17,9 @@ on:
   pull_request:
     paths:
       - "JobWatcher.Backup/**"
+      - "JobWatcher.Backup.Tests/**"
+      - "Directory.Build.props"
+      - "BannedSymbols.txt"
       - ".github/workflows/backup-jobs.yml"
   workflow_dispatch:
     inputs:
@@ -61,6 +64,10 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "10.0.x"
+
+      - name: Unit tests (pull requests)
+        if: ${{ github.event_name == 'pull_request' }}
+        run: dotnet test JobWatcher.Backup.Tests -c Release
 
       - name: Pick mode
         id: mode
