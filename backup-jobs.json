@@ -1,7 +1,7 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-07T00:57:52.4010535+00:00",
-  "ClassifierVersion": 3,
+  "LastRun": "2026-12-07T03:02:49.1630191+00:00",
+  "ClassifierVersion": 7,
   "Jobs": {
     "AWS:10602671": {
       "Listing": {
@@ -18,8 +18,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10595239": {
@@ -37,8 +36,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10598406": {
@@ -56,8 +54,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10593229": {
@@ -75,8 +72,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Procurement and supply chain role, not hands-on IT infrastructure or support."
     },
     "AWS:10517795": {
@@ -88,15 +84,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10517795/datacenter-it-technician-trainee-6-months-data-centre-operations-sydney",
         "PostedAt": "2026-08-28T00:00:00+00:00",
-        "Summary": "Are you curious about what keeps the internet running? We are looking for people who want to get hands-on with server and networking technology inside some of the largest data centers in the world. You - We are looking for the right person to train and develop. Formal qualifications are helpful but not mandatory. - Familiarity with IT hardware, networking, or technical support gained through study\u2026",
+        "Summary": "Employment type: full-time. Are you curious about what keeps the internet running? We are looking for people who want to get hands-on with server and networking technology inside some of the largest data centers in the world. Yo \u2026 Are you curious about what keeps the internet running? - Linux knowledge Networking knowledge - Passionate about IT infrastructure and hardware - Previous experience in a customer-facing, operational, or physical technical role - We value diverse career paths including self-taught learning, online courses, bootcamps, apprenticeships, military experience, or transferable skills from other industries Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
         "Key": "AWS:10517795"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Datacenter IT technician trainee role focusing on hands-on server and networking technology.",
+      "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -109,15 +105,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10478773/network-development-engineer-mona",
         "PostedAt": "2026-07-20T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - 2\u002B years of work in large-scale networking environments experience - Experience in automat\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - 2\u002B years of work in large-scale networking environments experience - Experience in automation via Bash/shell scripting and Perl/Python programming Preferred: - Knowledge of network analysis fundamentals and robust troubleshooting - Strong Unix/Linux skills and ability to script in Perl, Python, shell, C or C\u002B\u002B is highly desirable as is a strong understanding of layer 4-7 technologies - Thorough understanding of TCP/IP networking, IP routing, Server Load Balancing, and Network Security architecture and core technologies such as IP, TC\u2026",
         "Key": "AWS:10478773"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Senior network development engineering role requiring extensive IP networking and background experience."
+      "RelevanceReason": "AI: asks 2\u002B yrs: engineering role requiring advanced networking and scripting experience."
     },
     "AWS:10463239": {
       "Listing": {
@@ -134,8 +130,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10406937": {
@@ -147,15 +142,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10406937/network-development-engineer-network-core",
         "PostedAt": "2026-04-29T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of major internet routing protocols experience - 4\u002B years of working in a Linux/Unix environment experience - Experience in automation via Bash/shell scripting and Perl/Python program\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 4\u002B years of major internet routing protocols experience - 4\u002B years of working in a Linux/Unix environment experience - Experience in automation via Bash/shell scripting and Perl/Python programming Preferred: - 3\u002B years of work in large-scale networking environments experience - Experience troubleshooting and documenting findings, or experience dealing effectively with customers during problem resolution and operating efficiently under pressure - Knowledge of network analysis fundamentals and robust troubleshooting Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country thr\u2026",
         "Key": "AWS:10406937"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Senior network development engineer role requiring years of routing and Linux scripting experience."
+      "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
     },
     "AWS:10619746": {
       "Listing": {
@@ -172,8 +167,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619750": {
@@ -191,8 +185,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619751": {
@@ -210,8 +203,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619752": {
@@ -229,8 +221,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619748": {
@@ -248,8 +239,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618651": {
@@ -267,8 +257,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618652": {
@@ -286,8 +275,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618643": {
@@ -305,8 +293,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618650": {
@@ -324,8 +311,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618642": {
@@ -343,8 +329,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618507": {
@@ -362,8 +347,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "rule: facilities / other trade / non-IT title"
     },
     "AWS:10617501": {
@@ -381,8 +365,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10617400": {
@@ -400,8 +383,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "rule: facilities / other trade / non-IT title"
     },
     "AWS:10619494": {
@@ -419,8 +401,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10615178": {
@@ -438,8 +419,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10617394": {
@@ -457,8 +437,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Build lead position requiring multiple years of hardware troubleshooting and network experience."
     },
     "AWS:10613641": {
@@ -476,8 +455,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10614622": {
@@ -495,8 +473,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Build lead position requiring multiple years of hardware troubleshooting and network experience."
     },
     "AWS:10614464": {
@@ -514,8 +491,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10613523": {
@@ -533,8 +509,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facility operations role focusing on mission-critical building infrastructure systems."
     },
     "AWS:10613026": {
@@ -552,8 +527,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Technical infrastructure program manager role, not a hands-on IT equipment position."
     },
     "AWS:10610034": {
@@ -571,8 +545,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612181": {
@@ -590,8 +563,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612186": {
@@ -609,8 +581,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10605575": {
@@ -628,8 +599,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior industrial engineering role requiring 7\u002B years of mission-critical facilities experience."
     },
     "AWS:10606631": {
@@ -647,8 +617,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Engineering commissioning role focused on electrical and mechanical building systems."
     },
     "AWS:10602344": {
@@ -666,8 +635,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10600932": {
@@ -685,8 +653,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10598216": {
@@ -704,8 +671,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Infrastructure program management role requiring extensive senior management experience."
     },
     "AWS:10595119": {
@@ -723,8 +689,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Quantity surveying and cost management role for data center construction projects."
     },
     "AWS:10603963": {
@@ -742,8 +707,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10590853": {
@@ -761,8 +725,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior engineering role focusing on industrial and commercial mission-critical facilities."
     },
     "AWS:10594378": {
@@ -780,8 +743,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10591896": {
@@ -799,8 +761,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: ICT design engineering role focused on industrial and commercial mission-critical facilities."
     },
     "AWS:10592067": {
@@ -818,8 +779,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Procurement and supply chain management role, not hands-on IT technician work."
     },
     "AWS:10599458": {
@@ -837,8 +797,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior systems development engineering role requiring 5\u002B years of advanced experience."
     },
     "AWS:10589442": {
@@ -856,8 +815,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10589439": {
@@ -875,8 +833,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10589404": {
@@ -894,8 +851,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10584888": {
@@ -913,8 +869,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities operations trainee role focusing on building infrastructure, power, and cooling."
     },
     "AWS:10594643": {
@@ -932,8 +887,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Software development engineer role requiring professional software design experience."
     },
     "AWS:10584921": {
@@ -951,8 +905,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities/DCEO role requiring 4\u002B years of critical environment experience."
     },
     "AWS:10585847": {
@@ -970,8 +923,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10578086": {
@@ -989,8 +941,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10578084": {
@@ -1008,8 +959,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10575488": {
@@ -1027,8 +977,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10584625": {
@@ -1046,8 +995,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior engineering role in mission critical facilities, not IT infrastructure."
     },
     "AWS:10576445": {
@@ -1065,8 +1013,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10578386": {
@@ -1084,8 +1031,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Program management role, requires 3\u002B years experience."
     },
     "AWS:10576673": {
@@ -1103,8 +1049,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10567674": {
@@ -1122,8 +1067,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10567672": {
@@ -1141,8 +1085,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10564449": {
@@ -1160,8 +1103,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities operations centre role focused on electrical/mechanical engineering."
     },
     "AWS:10559647": {
@@ -1179,8 +1121,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10555728": {
@@ -1198,8 +1139,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior technical program management role, not an entry-level IT technician position."
     },
     "AWS:10618666": {
@@ -1217,8 +1157,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10541197": {
@@ -1236,8 +1175,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10538343": {
@@ -1255,8 +1193,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10535680": {
@@ -1274,8 +1211,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10544491": {
@@ -1293,8 +1229,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10561073": {
@@ -1312,8 +1247,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531292": {
@@ -1331,8 +1265,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities/DCEO engineering role focused on critical infrastructure maintenance."
     },
     "AWS:10531465": {
@@ -1350,8 +1283,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531464": {
@@ -1369,8 +1301,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531334": {
@@ -1388,8 +1319,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior management role requiring 5\u002B years of project management experience."
     },
     "AWS:10559680": {
@@ -1407,8 +1337,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Environmental audit and management role, not hands-on IT technician work."
     },
     "AWS:10541284": {
@@ -1426,8 +1355,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10554925": {
@@ -1445,8 +1373,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10537358": {
@@ -1458,15 +1385,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10537358/optical-network-development-engineer-dres",
         "PostedAt": "2026-09-11T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Knowledge of network analysis fundamentals and robust troubleshooting - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 1\u002B years of work experience on optic\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Knowledge of network analysis fundamentals and robust troubleshooting - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 1\u002B years of work experience on optical communication systems, networking planning and optimization. - 1\u002B years of work experience on operating and maintaining optical (DWDM) networks Preferred: - Experience with Unix and scripting in Perl, shell, C or C\u002B\u002B - Experience working with customers to diagnose a problem and work towards resolution - Expertise in debugging and troubleshooting hardware; systems design and development - Experience working with ODM and CM suppliers of Optical\u2026",
         "Key": "AWS:10537358"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Requires specialized optical network development and automation experience."
+      "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
     },
     "AWS:10516511": {
       "Listing": {
@@ -1483,8 +1410,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Management role requiring construction and contractor experience."
     },
     "AWS:10537796": {
@@ -1496,15 +1422,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10537796/optical-network-development-engineer-dcne",
         "PostedAt": "2026-09-11T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 4\u002B years\u2019 experience with the rollout and operations of large DWDM networks and Optical network technologies -\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS d \u2026 We support all AWS data Basic qualifications: - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 4\u002B years\u2019 experience with the rollout and operations of large DWDM networks and Optical network technologies - 3\u002B years\u2019 experience with optical planning and modelling tools Preferred: - Knowledge of network design, protocols and troubleshooting - Experience with network, system, or software architecture - Experience in a fast paced, dynamic organization - 3\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - Thorough understanding of deploying and operating high capacity DWDM and Optical network systems Acknowledgement of countr\u2026",
         "Key": "AWS:10537796"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Requires 4\u002B years of experience with large DWDM networks and optical technologies."
+      "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
     },
     "AWS:10531252": {
       "Listing": {
@@ -1521,8 +1447,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities controls design engineering role requiring mission-critical experience."
     },
     "AWS:10511687": {
@@ -1540,8 +1465,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior facilities operations centre role requiring 5\u002B years experience."
     },
     "AWS:10503414": {
@@ -1559,8 +1483,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503217": {
@@ -1572,15 +1495,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10503217/data-center-it-operations-technician-data-center-operations",
         "PostedAt": "2026-08-16T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running.We are looking for experienced - 2\u002B years of computer hardware troubleshooting and repair experience - 2\u002B years of computer networking experience - High school or equivalent diploma - Experience working with Linux operating sys\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running.We are looking for experien \u2026 In other words, we\u2019re the people who keep the cloud running.We are looking for experienced Basic qualifications: - 2\u002B years of computer hardware troubleshooting and repair experience - 2\u002B years of computer networking experience - High school or equivalent diploma - Experience working with Linux operating systems - Valid and active driver\u0027s license - Ability to cover 24/7 shift rotation Preferred: - Experience with cabling infrastructure best practices and methodologies - Experience with TCP/ICP networking fundamentals and application of IP protocols such as: DNS, DHCP, NTP, SMTP, and SNMP - Experience with a ticket-driven workload - Bachelor\u0027s degree in Information Technology, Computer Sc\u2026",
         "Key": "AWS:10503217"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Data Center IT Operations Technician role involving hands-on hardware and network work.",
+      "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -1599,8 +1522,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503416": {
@@ -1618,8 +1540,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503413": {
@@ -1637,8 +1558,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Training specialist role requiring senior mentoring and team lead experience."
     },
     "AWS:10503285": {
@@ -1650,15 +1570,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10503285/data-center-it-operations-technician-data-center-operations",
         "PostedAt": "2026-08-17T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data - 1\u002B years of computer hardware troubleshooting and repair experience - High school or equivalent diploma - Valid and active driver\u0027s license - Able to cover 24/7 shift rotation",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS d \u2026 We support all AWS data Basic qualifications: - 1\u002B years of computer hardware troubleshooting and repair experience - High school or equivalent diploma - Valid and active driver\u0027s license - Able to cover 24/7 shift rotation Preferred: - Knowledge of network design, protocols and Layer 1/2 troubleshooting - Associate\u0027s degree in information technology or computer science - Experience working in a data center environment (racking and stacking gear, cable management, hot/cold aisle containment) - Basic understanding of Linux/Unix - Experience managing work and priorities through a ticketing system Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional\u2026",
         "Key": "AWS:10503285"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Data Center IT Operations Technician role involving hardware troubleshooting and repair.",
+      "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -1677,8 +1597,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10499412": {
@@ -1696,8 +1615,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities/DCEO engineering operations role focused on electrical or mechanical maintenance."
     },
     "AWS:10500411": {
@@ -1715,8 +1633,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities/mechanical engineering role, not IT servers or networks."
     },
     "AWS:10503330": {
@@ -1734,8 +1651,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10510022": {
@@ -1753,8 +1669,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior program management role requiring 3\u002B years of experience."
     },
     "AWS:10563362": {
@@ -1772,8 +1687,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Physical security role, not hands-on IT infrastructure work."
     },
     "AWS:10524961": {
@@ -1785,15 +1699,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10524961/network-development-engineer-data-center-life-cycle-dclc",
         "PostedAt": "2026-09-01T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - Knowledge of network analysis fundamentals and robust troubleshooting - Experience in majo\u2026",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - Knowledge of network analysis fundamentals and robust troubleshooting - Experience in major internet routing protocols, specifically BGP and OSPF - Experience with network operating systems such as Cisco IOS and Junos - Experience working in a Linux/Unix environment Preferred: - Knowledge of IT best practice frameworks (ITIL, COBIT) and operational excellence concepts or methodologies - Knowledge of network hardware and packet forwarding architectures - Experience with Unix and scripting in Perl, shell, C or C\u002B\u002B - Experience working \u2026",
         "Key": "AWS:10524961"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Requires extensive networking experience, not an entry-level role."
+      "RelevanceReason": "AI: Engineering role requiring advanced routing protocols and network operating systems."
     },
     "AWS:10459518": {
       "Listing": {
@@ -1810,8 +1724,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10456871": {
@@ -1829,8 +1742,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Electrical building systems design role for facilities."
     },
     "AWS:10445328": {
@@ -1848,8 +1760,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities controls design engineering role."
     },
     "AWS:10424800": {
@@ -1867,8 +1778,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10399206": {
@@ -1880,15 +1790,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10399206/data-center-it-operations-technician-data-center-operations",
         "PostedAt": "2026-04-22T00:00:00+00:00",
-        "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 1\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 1\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma Preferred: - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
         "Key": "AWS:10399206"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Relevant entry-level data centre IT operations technician role.",
+      "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -1907,8 +1817,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior electrical engineering role requiring 6\u002B years experience."
     },
     "AWS:10418104": {
@@ -1926,8 +1835,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Principal electrical design engineer role, senior and facilities."
     },
     "AWS:10395552": {
@@ -1945,8 +1853,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Facilities engineering operations role requiring 4\u002B years experience."
     },
     "AWS:3207033": {
@@ -1964,8 +1871,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3207098": {
@@ -1983,8 +1889,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior systems development role requiring 5\u002B years experience."
     },
     "AWS:3185758": {
@@ -2002,8 +1907,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3178449": {
@@ -2021,8 +1925,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3174549": {
@@ -2040,8 +1943,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3174551": {
@@ -2059,8 +1961,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3141666": {
@@ -2078,8 +1979,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3132079": {
@@ -2097,8 +1997,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10597282": {
@@ -2116,8 +2015,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10573456": {
@@ -2135,8 +2033,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10525127": {
@@ -2154,8 +2051,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10461954": {
@@ -2173,8 +2069,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10461963": {
@@ -2192,8 +2087,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10455945": {
@@ -2211,8 +2105,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3198054": {
@@ -2230,8 +2123,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612348": {
@@ -2249,8 +2141,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10605560": {
@@ -2268,8 +2159,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10596209": {
@@ -2281,15 +2171,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/10596209/maintenance-technician",
         "PostedAt": "2026-11-04T00:00:00+00:00",
-        "Summary": "Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Casula, Sydney - opening early 2027!As a Maintenance Technician, - Formal Trade Qualifications: Certificate lll in Electrotechnology with current electrical trade license or Cert lll in Engineering OR Mechanical Trade (Fitter/Turner). Alternatively, equivalent tr\u2026",
+        "Summary": "Employment type: full-time. Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Casula, Sydney - opening early 2027!As a Maintenance Technician \u2026 Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Casula, Sydney - opening early 2027!As a Maintenance Technician, Basic qualifications: - Formal Trade Qualifications: Certificate lll in Electrotechnology with current electrical trade license or Cert lll in Engineering OR Mechanical Trade (Fitter/Turner). Alternatively, equivalent trade qualifications formally recognised in Australia. - Experience of planned preventative maintenance systems - Experience fault finding within Material Handling Equipment/Automation systems - Ability to read and understand electrical /mechanical drawings - Experience of con\u2026",
         "Key": "AWS:10596209"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Mechanical/electrical trade maintenance role, not IT."
+      "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
     },
     "AWS:3191240": {
       "Listing": {
@@ -2300,15 +2190,15 @@
         "Location": "Sydney, New South Wales, AUS",
         "Url": "https://www.amazon.jobs/en/jobs/3191240/maintenance-technician",
         "PostedAt": "2026-02-27T00:00:00+00:00",
-        "Summary": "Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Horsley Park, Sydney.As a Maintenance Technician, you\u2019ll keep our - Formal Trade Qualifications: Certificate lll in Electrotechnology with current electrical trade license or Cert lll in Engineering OR Mechanical Trade (Fitter/Turner). Alternatively, equivalent t\u2026",
+        "Summary": "Employment type: full-time. Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Horsley Park, Sydney.As a Maintenance Technician, you\u2019ll keep o \u2026 Amazon is seeking Maintenance Technicians to join our growing Reliability, Maintenance \u0026 Engineering (RME) team at our BRAND NEW site in Horsley Park, Sydney.As a Maintenance Technician, you\u2019ll keep our Basic qualifications: - Formal Trade Qualifications: Certificate lll in Electrotechnology with current electrical trade license or Cert lll in Engineering OR Mechanical Trade (Fitter/Turner). Alternatively, equivalent trade qualifications formally recognised in Australia. - Experience of planned preventative maintenance systems - Experience fault finding within Material Handling Equipment/Automation systems - Ability to read and understand electrical /mechanical drawings - Experience of co\u2026",
         "Key": "AWS:3191240"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Mechanical/electrical trade maintenance role, not IT."
+      "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
     },
     "Oracle:343304": {
       "Listing": {
@@ -2325,8 +2215,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Lead data centre technician role requiring senior experience."
     },
     "Oracle:340026": {
@@ -2344,8 +2233,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:348916": {
@@ -2363,8 +2251,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:348915": {
@@ -2382,8 +2269,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:344322": {
@@ -2400,10 +2286,10 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Entry-level trainee program for data centre technicians.",
+      "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -2422,8 +2308,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Principal scientist role, completely irrelevant."
     },
     "Oracle:349110": {
@@ -2441,8 +2326,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Oracle:349106": {
@@ -2460,8 +2344,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Oracle:345731": {
@@ -2479,8 +2362,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Director facilities development role, senior and facilities."
     },
     "TfNSW:1371061166": {
@@ -2498,8 +2380,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "TfNSW:jobs.transport.nsw.gov.au": {
@@ -2516,8 +2397,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "TfNSW:1368758566": {
@@ -2535,8 +2415,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "TfNSW:1371050166": {
@@ -2554,8 +2433,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Senior project management role, not an entry-level hands-on IT position."
     },
     "TfNSW:948273910": {
@@ -2567,15 +2445,15 @@
         "Location": "Sutherland, NSW, AU, 2232",
         "Url": "https://jobs.transport.nsw.gov.au/job/Sutherland-Register-your-interest-today-School-Crossing-Supervisor-NSW-Statewide-Campaign-NSW-2232/948273910/",
         "PostedAt": "2026-11-17T15:00:00+00:00",
-        "Summary": "About us Transport for NSW keeps our State moving by providing safe, integrated and efficient transport systems. We put our customers at the centre of everything we do \u2013 and we do a lot. We connect people, communities and industry and manage how they use our road, rail and maritime networks and services, and even active modes like walking and cycling. The work we do connects the journeys you take \u2026",
+        "Summary": "About us Transport for NSW keeps our State moving by providing safe, integrated and efficient transport systems. We put our customers at the centre of everything we do \u2013 and we do a lot. We connect pe \u2026 We are a state government organisation made up of more than 28,000 people and we\u0027re in the middle of delivering the largest transport infrastructure program in Australia\u0027s history. #LI-Hybrid",
         "Key": "TfNSW:948273910"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "no matching role words"
+      "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
     },
     "NEXTDC:744000165175709": {
       "Listing": {
@@ -2592,8 +2470,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000165172409": {
@@ -2611,8 +2488,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000165164699": {
@@ -2630,8 +2506,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000164959439": {
@@ -2643,15 +2518,15 @@
         "Location": "Horsley Park, NSW, au",
         "Url": "https://jobs.smartrecruiters.com/NEXTDC/744000164959439",
         "PostedAt": "2026-12-03T06:38:13.12+00:00",
-        "Summary": "Mid-Senior Level",
+        "Summary": "Employment type: Contract. We are currently looking for a Trades or Technical individual to join us in the role of Data Centre Technician working within our facilities team operating on a 24/7 basis. Within this entry-level rol \u2026 Within this entry-level role, we will provide full on-the-job training to bring you up to speed on all aspects of data centre facility management and critical infrastructure, including Cooling, Electrical, Cabling Infrastructure, Building Monitoring, and Fire systems. Based in Horsley Park Sydney, the purpose of this role is to support the Facility Management team with the day-to-day operations of the data centre, by providing high quality \u0026 efficient technical maintenance and customer service. Key Responsibilities include: Delivery of cabling needs, electrical and data, to customer racks and areas Attend to Remote Hands requests Assist with vendor management for maintenance of all core e\u2026",
         "Key": "NEXTDC:744000164959439"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": false,
-      "RelevanceReason": "AI: Mid-senior level data centre role, requires more experience than entry-level."
+      "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
     },
     "NEXTDC:744000164946179": {
       "Listing": {
@@ -2668,8 +2543,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163797120": {
@@ -2687,8 +2561,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163601785": {
@@ -2706,8 +2579,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163104919": {
@@ -2725,8 +2597,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000162695559": {
@@ -2744,8 +2615,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000160543109": {
@@ -2763,8 +2633,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000160125310": {
@@ -2782,8 +2651,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000160124819": {
@@ -2801,8 +2669,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000159746959": {
@@ -2820,8 +2687,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000157981221": {
@@ -2839,8 +2705,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000149263769": {
@@ -2858,8 +2723,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:A8F013ABBC": {
@@ -2877,8 +2741,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:01695A4A31": {
@@ -2896,8 +2759,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Design project manager role, irrelevant to hands-on IT equipment work."
     },
     "CDC:30E01B154A": {
@@ -2915,8 +2777,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B124B7EBC5": {
@@ -2934,8 +2795,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:D864A113B5": {
@@ -2953,8 +2813,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:F22704FCC1": {
@@ -2972,8 +2831,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C0CE6208F9": {
@@ -2991,8 +2849,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:D256D1CF59": {
@@ -3010,8 +2867,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B9D5078003": {
@@ -3029,8 +2885,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5FF5E535C6": {
@@ -3048,8 +2903,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:D6F45F631E": {
@@ -3067,8 +2921,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:96075B9AA5": {
@@ -3086,8 +2939,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:00D19CC149": {
@@ -3105,8 +2957,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:DA657E3219": {
@@ -3124,8 +2975,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Critical environment technician is a facilities and operations role, not IT hardware."
     },
     "CDC:3530EDC7A5": {
@@ -3143,8 +2993,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:9F4DCFAF79": {
@@ -3162,8 +3011,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:358675DA81": {
@@ -3181,8 +3029,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:772216EF26": {
@@ -3200,8 +3047,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: HVAC and electrical facilities service technician, explicitly excluded."
     },
     "CDC:B42D9810BF": {
@@ -3219,8 +3065,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:5C4C61C2D0": {
@@ -3238,8 +3083,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:31DC0DC2A0": {
@@ -3257,8 +3101,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:DF6EF7FEFB": {
@@ -3276,8 +3119,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:6A788D3403": {
@@ -3295,8 +3137,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:9469EF4545": {
@@ -3314,8 +3155,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:6CB505C2E9": {
@@ -3333,8 +3173,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5464BCE8C5": {
@@ -3352,8 +3191,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5C34BF3173": {
@@ -3371,8 +3209,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Customer success manager role, not a hands-on IT or infrastructure position."
     },
     "CDC:C982410A4F": {
@@ -3390,8 +3227,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: HVAC and electrical service technician, strictly a facilities role."
     },
     "CDC:B5545B6997": {
@@ -3409,8 +3245,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:419A0D41F4": {
@@ -3428,8 +3263,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5D80FAD350": {
@@ -3447,8 +3281,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C7E86CA821": {
@@ -3466,8 +3299,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:72A0DAF800": {
@@ -3485,8 +3317,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C22C63F31F": {
@@ -3504,8 +3335,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:EC98ABBFE8": {
@@ -3523,8 +3353,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:CF9047C276": {
@@ -3542,8 +3371,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B7A4A71774": {
@@ -3561,8 +3389,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "CDC:F016EDB337": {
@@ -3580,8 +3407,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:11628F1A69": {
@@ -3599,8 +3425,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:4E21854494": {
@@ -3618,8 +3443,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:185EE769F4": {
@@ -3637,8 +3461,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:39630D6A89": {
@@ -3656,8 +3479,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:AC720A0290": {
@@ -3675,8 +3497,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:4941E05B8F": {
@@ -3694,8 +3515,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:73C0CC240E": {
@@ -3713,8 +3533,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1BF8AF4F3B": {
@@ -3732,8 +3551,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6755A5BF7C": {
@@ -3751,8 +3569,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1644A5A777": {
@@ -3770,8 +3587,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:82841C83E3": {
@@ -3789,8 +3605,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:80A5528935": {
@@ -3808,8 +3623,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:91BAA54DD9": {
@@ -3827,8 +3641,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:462585761D": {
@@ -3846,8 +3659,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:3239477885": {
@@ -3865,8 +3677,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:5CC1C0EC22": {
@@ -3884,8 +3695,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:06F45356A6": {
@@ -3903,8 +3713,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:37F261501F": {
@@ -3922,8 +3731,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:DE39A1E812": {
@@ -3941,8 +3749,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:9441F53512": {
@@ -3960,8 +3767,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6AFA174269": {
@@ -3979,8 +3785,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:D2C9378B3D": {
@@ -3998,8 +3803,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7528FE3703": {
@@ -4017,8 +3821,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:3E354C5994": {
@@ -4036,8 +3839,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:B02F444290": {
@@ -4055,8 +3857,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:D3D46F82DB": {
@@ -4074,8 +3875,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:9F73FA0C3C": {
@@ -4093,8 +3893,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:A9444A41E3": {
@@ -4112,8 +3911,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:3732EB79FF": {
@@ -4131,8 +3929,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:C669CA9AAC": {
@@ -4150,8 +3947,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:60D9E0EE22": {
@@ -4169,8 +3965,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6C4BF86D54": {
@@ -4188,8 +3983,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:2A61678B80": {
@@ -4207,8 +4001,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:C441703551": {
@@ -4226,8 +4019,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:CE93033F73": {
@@ -4245,8 +4037,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:ADE514A7CF": {
@@ -4264,8 +4055,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:37B7E7B8B2": {
@@ -4283,8 +4073,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:21B9D4DCE7": {
@@ -4302,8 +4091,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:4899FE577E": {
@@ -4321,8 +4109,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:AFC07FF3CB": {
@@ -4340,8 +4127,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:5A86DBADE9": {
@@ -4359,8 +4145,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7D27AA01B4": {
@@ -4378,8 +4163,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:352F2FA20E": {
@@ -4397,8 +4181,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:897CB6CC7D": {
@@ -4416,8 +4199,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:D8E7F541BB": {
@@ -4435,8 +4217,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1C6EE2BA7B": {
@@ -4454,8 +4235,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:1200C2068F": {
@@ -4473,8 +4253,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:93538F7309": {
@@ -4492,8 +4271,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:22A0D3CA59": {
@@ -4511,8 +4289,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:094F16B766": {
@@ -4530,8 +4307,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:FFD4AA1854": {
@@ -4549,8 +4325,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:89F34C33A6": {
@@ -4568,8 +4343,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:E378F393FC": {
@@ -4587,8 +4361,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:ECFCF04737": {
@@ -4606,8 +4379,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:2838FEA402": {
@@ -4625,8 +4397,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1E699C6EBB": {
@@ -4644,8 +4415,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:2E24FFAD2C": {
@@ -4663,8 +4433,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:8C09F68497": {
@@ -4682,8 +4451,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:859C12B2F8": {
@@ -4700,10 +4468,10 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
       "MissedRuns": 0,
       "Relevant": true,
-      "RelevanceReason": "AI: Desktop support engineer involves on-site IT hardware and deployment work.",
+      "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-07T00:57:52.4010535+00:00"
     },
@@ -4722,8 +4490,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:86AF8EDF68": {
@@ -4741,8 +4508,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:9783872E0C": {
@@ -4760,8 +4526,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7AE86BC58F": {
@@ -4779,8 +4544,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-161198": {
@@ -4797,8 +4561,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: Shift lead facilities role handling critical infrastructure, not IT servers."
     },
     "Equinix:JR-164745": {
@@ -4815,8 +4578,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "AI: HVAC and mechanical critical facilities engineer role, explicitly excluded."
     },
     "Equinix:JR-163390-1": {
@@ -4833,8 +4595,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-163356": {
@@ -4851,8 +4612,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-165042": {
@@ -4869,8 +4629,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "no matching role words"
     },
     "Equinix:JR-164405-1": {
@@ -4887,8 +4646,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-161357": {
@@ -4905,8 +4663,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164944": {
@@ -4923,8 +4680,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-163174": {
@@ -4941,8 +4697,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164191": {
@@ -4959,8 +4714,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164041": {
@@ -4977,44 +4731,43 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 0,
-      "Relevant": false,
+      "MissedRuns": 1,
       "RelevanceReason": "outside Sydney area"
     }
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-07T00:57:52.4010535+00:00",
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }

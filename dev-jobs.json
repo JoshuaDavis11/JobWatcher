@@ -1,0 +1,768 @@
+{
+  "Version": 1,
+  "LastRun": "2026-12-07T03:02:49.1630191+00:00",
+  "ClassifierVersion": 7,
+  "Jobs": {
+    "AWS Dev:10602671": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10602671",
+        "Title": "Software Development Engineer, Network Fabric Engineering, MONA",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10602671/software-development-engineer-network-fabric-engineering-mona",
+        "PostedAt": "2026-11-11T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Do you like to use network and Unix systems engineering to deliver simple, sustainable, and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next- \u2026 Would you like to play a key role in driving the stability and sustainability of next-generation Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Experience working in a Linux/Unix environment Preferred: - 3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor\u0027s degree in computer science or equivalent - Knowledg\u2026",
+        "Key": "AWS Dev:10602671"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10597286": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10597286",
+        "Title": "Software Development Engineer, AWS Border Network Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10597286/software-development-engineer-aws-border-network-engineering",
+        "PostedAt": "2026-11-05T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Are you passionate about building systems that keep one of the world\u0027s largest networks running? We\u0027re looking for a Software Development Engineer to join a team that builds traffic engineering and fa \u2026 We\u0027re looking for a Software Development Engineer to join a team that builds traffic engineering and fast-reroute Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language Preferred: - 3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor\u0027s degree in computer science or equivalent Acknowledgement of country: In the spirit \u2026",
+        "Key": "AWS Dev:10597286"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10602677": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10602677",
+        "Title": "Software Development Engineer, GCNA-D",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10602677/software-development-engineer-gcna-d",
+        "PostedAt": "2026-11-11T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language Preferred: - 3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor\u0027s degree in computer science or equivalent Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throug\u2026",
+        "Key": "AWS Dev:10602677"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10594643": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10594643",
+        "Title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10594643/software-development-engineer-data-center-life-cycle-dclc",
+        "PostedAt": "2026-11-02T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: -3\u002B years of non-internship professional software development experience -2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience -Experience programming with at least one software programming language Preferred: -3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience -Bachelor\u0027s degree in computer science or equivalent Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout \u2026",
+        "Key": "AWS Dev:10594643"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10553981": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10553981",
+        "Title": "Software Development Engineer, GCNA-D",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10553981/software-development-engineer-gcna-d",
+        "PostedAt": "2026-09-18T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language Preferred: - 3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor\u0027s degree in computer science or equivalent Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throug\u2026",
+        "Key": "AWS Dev:10553981"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10541325": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10541325",
+        "Title": "Software Development Engineer, AWS Border Network Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10541325/software-development-engineer-aws-border-network-engineering",
+        "PostedAt": "2026-09-15T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 4\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments Preferred: - Bachelor\u0027s degree in computer science or equivalent - Knowledge of software engineering best practices across the development life cycle, including agile methodologies, coding standards, code reviews, source ma\u2026",
+        "Key": "AWS Dev:10541325"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00224\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10386857": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10386857",
+        "Title": "Software Engineer",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10386857/software-engineer",
+        "PostedAt": "2026-04-09T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Bachelor\u0027s degree in Computer Science or other technical degree or related experience - 3\u002B years of software development experience - Experience with at least one general-purpose programming language such as Java, Python, C\u002B\u002B, C#, Go, Rust, or TypeScript - Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments Preferred: - Experience building complex software systems that have been successfully delivered to customers - Knowledge of best practices for the full software development life cycle; SQL/NoSQL, scalability and fault-tolerance) Acknowledgement of\u2026",
+        "Key": "AWS Dev:10386857"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of software development experience\u0022"
+    },
+    "AWS Dev:10462014": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10462014",
+        "Title": "Software Development Graduate, AWS, 2027 Sydney",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10462014/software-development-graduate-aws-2027-sydney",
+        "PostedAt": "2026-06-30T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon is looking for passionate Graduate Software Development Engineers (SDEs) to join our team.Amazon/ AWS offers a unique, inclusive work environment where you\u2019ll be able to work on the A to Z of p \u2026 Amazon is looking for passionate Graduate Software Development Engineers (SDEs) to join our team.Amazon/ AWS offers a unique, inclusive work environment where you\u2019ll be able to work on the A to Z of problems, Basic qualifications: - You must be in the final semester/ trimester of a university undergraduate or postgraduate degree , or have completed your university studies within the past 24 months of applying. - Able to commence a role from Jan - June 2027 - Enrolled/Completed a degree in Computer Science, Computer Engineering, Information Technology or relevant tertiary institution - Strong, object-oriented design and coding skills (C/C\u002B\u002B and/or Java preferably on a UNIX or Linux platfor\u2026",
+        "Key": "AWS Dev:10462014"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "title: Graduate",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-07T03:02:49.1630191+00:00"
+    },
+    "AWS Dev:10378826": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10378826",
+        "Title": "Software Development Graduate, AWS, 2026 Sydney",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10378826/software-development-graduate-aws-2026-sydney",
+        "PostedAt": "2026-03-30T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon is looking for passionate Graduate Software Development Engineers (SDEs) to join our team ASAP. Amazon/ AWS offers a unique, inclusive work environment where you\u2019ll be able to work on the A to  \u2026 Amazon is looking for passionate Graduate Software Development Engineers (SDEs) to join our team ASAP. Amazon/ AWS offers a unique, inclusive work environment where you\u2019ll be able to work on the A to Z Basic qualifications: - You must be in the final semester/ trimester of a university undergraduate or postgraduate degree , or have completed your university studies within the past 24 months of applying (June 2024 - Jun 2026) - Able to commence a role from Mar to June 2026. - Enrolled/Completed a degree in Computer Science, Computer Engineering, Information Technology or relevant tertiary institution - Strong, object-oriented design and coding skills (C/C\u002B\u002B and/or Java preferably on a UNIX\u2026",
+        "Key": "AWS Dev:10378826"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "title: Graduate",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-07T03:02:49.1630191+00:00"
+    },
+    "Greenhouse:imc-4760871101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4760871101",
+        "Title": "C\u002B\u002B Software Engineer",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4760871101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "At IMC, technology is not a department; it\u2019s at the heart of everything we do. Developed in-house, our innovative software makes millions of trading decisions daily, and we win by making better and fa \u2026 IMC\u2019s Sydney based C\u002B\u002B Execution development teams work on software that sits directly in the latency-critical loop of our technology stack and touches every part of our organisation. Working through internal client requests. Gathering details, requirements and feedback from a range of internal stakeholders in order to implement creative automation solutions using innovative coding practices. Your Skills and Experience: Strong programming skills in C\u002B\u002B. Experience in latest versions of C\u002B\u002B highly desirable Comfortable in Linux environments Experience gathering business requirements, communicating with key stakeholders and delivering solutions quickly The ability to work on greenfield proj\u2026",
+        "Key": "Greenhouse:imc-4760871101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:imc-5020041101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-5020041101",
+        "Title": "Java Software Engineer",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/5020041101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "At IMC, technology is not a department; it\u2019s at the heart of everything we do. Developed in house, our innovative software makes millions of trading decisions daily, and we win by making better and fa \u2026 The team partners with trading, technology and risk stakeholders in Sydney and around the world to help IMC enter new markets, make smarter decisions and run more reliable, performant systems. Your Core Responsibilities: Design, build and maintain high-performance Java services for instrument definition, position tracking, market risk, execution risk controls and PnL reporting Extend our core platforms so IMC\u0027s trading systems can support new markets, products and exchanges Work directly with traders, risk managers and engineers, locally and globally, to turn their requirements into robust, scalable solutions Improve the reliability, latency and throughput of systems that every IMC tradin\u2026",
+        "Key": "Greenhouse:imc-5020041101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:imc-4908869101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4908869101",
+        "Title": "Machine Learning Engineer",
+        "Company": "IMC Trading",
+        "Location": "Hong Kong, Hong Kong; Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4908869101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "Machine Learning Engineers at IMC play a pivotal role in building the systems that drive training and deployment of large-scale ML models across IMC\u0027s global operations. They collaborate with quantita \u2026 Across both areas: Extend and improve the internals of machine learning frameworks and open-source tools to raise their performance for our workloads. Your Skills and Experience: Core, regardless of focus area: 3\u002B years\u0027 experience in machine learning, with a focus on training or inference systems. Production inference systems: hands-on experience building and hardening real-time, low-latency prediction pipelines in high-performance environments.",
+        "Key": "Greenhouse:imc-4908869101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years\u0027 experience\u0022"
+    },
+    "Greenhouse:imc-4871364101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4871364101",
+        "Title": "Performance Engineer",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4871364101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "As a Performance Engineer at IMC, you will play a pivotal role in analysing, optimising, and tuning our systems\u0027 interaction with exchange systems holistically. Working closely with traders and engine \u2026 Your Skills and Experience: Most of the following will apply \u2014 we don\u0027t expect every candidate to check every box: Comfortable using statistics and data analysis to test hypotheses at scale, not just qualitative or manual investigation. Strong understanding of networking, computer internals, and Linux systems. Proven commercial experience writing and shipping production code \u2014 Python and/or C\u002B\u002B or Java About Us IMC is a research-driven trading firm where quantitative modeling, machine learning, and engineering shape how modern markets are traded.",
+        "Key": "Greenhouse:imc-4871364101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:imc-4697639101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4697639101",
+        "Title": "Site Reliability Engineer - Data Engineering",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4697639101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "Join our dynamic and high-impact Data Engineering team, where you\u0027ll be responsible for our large-scale data collection, storage, access and query platforms. The work includes the safe and reliable op \u2026 You will join a growing team of four in Sydney which is part of the larger APAC Data Team, and will collaborate with counterparts in Chicago, Mumbai and Amsterdam. Your Skills and Experience: 2\u002B years of experience in managing large-scale multi-petabyte data infrastructure in a similar role. Knowledge of Linux system administration and internals, with proven ability to troubleshoot issues in Linux environments. Experience in at least one of the following technologies: Kafka, HDFS, Kubernetes. Experience with data access technologies such as Dremio and Presto.",
+        "Key": "Greenhouse:imc-4697639101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "asks: \u00222\u002B years of experience\u0022",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-07T03:02:49.1630191+00:00"
+    },
+    "Greenhouse:imc-4898651101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4898651101",
+        "Title": "Software Engineer - Development Platform",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4898651101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "At IMC, technology is the driving force behind everything we do. Our in-house developed software executes millions of trading decisions each day, enabling us to outperform the competition by making sm \u2026 We\u0027re looking for an experienced software developer with strong communication skills to join our Development Platform team. Your Skills and Experience: 3\u002B years of software development experience in Python, Java, and/or C\u002B\u002B required. Prior experience with Bazel or other monorepo-build software required. Experience implementing CI/CD pipelines with tools such as Jenkins, TeamCity and GoCD. Experience with containerization technologies and tools such as Docker and Kubernetes.",
+        "Key": "Greenhouse:imc-4898651101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of software development experience\u0022"
+    },
+    "Greenhouse:imc-4930380101": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "imc-4930380101",
+        "Title": "Software Engineer - Machine Learning Frameworks",
+        "Company": "IMC Trading",
+        "Location": "Sydney,  Australia",
+        "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4930380101",
+        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "Summary": "The Machine Learning Frameworks team exists for two reasons: making the research iteration loop as fast and frictionless as possible, and making production run as fast as the hardware allows. Both mat \u2026 ",
+        "Key": "Greenhouse:imc-4930380101"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:jumptrading-6786146": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "jumptrading-6786146",
+        "Title": "HPC Operations Engineer",
+        "Company": "Jump Trading",
+        "Location": "Sydney or Mumbai",
+        "Url": "https://www.jumptrading.com/hr/job?gh_jid=6786146",
+        "PostedAt": "2026-11-20T07:45:50-05:00",
+        "Summary": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cuttin \u2026 Our global High Performance Computing Team is looking to add an HPC Operations Engineer in our Sydney and Mumbai offices. Technologies involved include RDMA fabrics, parallel filesystems, HPC batch schedulers, FUSE filesystems, internal Jump software, multi-vendor hardware, cybersecurity requirements, a challenging and unpredictable client workload, and high user expectations Solve problem reports and questions posed by members of Jump\u0027s research community, escalating as needed and managing the entire problem lifecycle Respond to alerts in a timely fashion Participate in large, coordinated maintenance operations, including during evenings and weekends Work on global projects across a wide\u2026",
+        "Key": "Greenhouse:jumptrading-6786146"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:jumptrading-7946175": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "jumptrading-7946175",
+        "Title": "Leadership and Professional Development Specialist | Talent Development",
+        "Company": "Jump Trading",
+        "Location": "Hong Kong, Singapore, Shanghai or Sydney",
+        "Url": "https://www.jumptrading.com/hr/job?gh_jid=7946175",
+        "PostedAt": "2026-11-20T08:01:07-05:00",
+        "Summary": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cuttin \u2026 What You\u0027ll Do: Be responsible for partnering with the global L\u0026D team to design, drive, and execute Jump\u0027s learning and development strategy and framework - focusing on established employees, new experienced hires, emerging managers, and senior executives Critically assess and evaluate learning opportunities to meet local business needs, cultural norms, and cross-cultural collaboration In conjunction with global efforts, build and implement a comprehensive range of technical and leadership development training across APAC. leadership development may encompass manager effectiveness, communication and project management skills, and interviewer training Cultivate and maintain a network of b\u2026",
+        "Key": "Greenhouse:jumptrading-7946175"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Non-software role (Leadership and Professional Development Specialist)"
+    },
+    "Greenhouse:jumptrading-8155912": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "jumptrading-8155912",
+        "Title": "Site Reliability Engineer | Production Infrastructure | Weekend Warrior",
+        "Company": "Jump Trading",
+        "Location": "Sydney",
+        "Url": "https://www.jumptrading.com/hr/job?gh_jid=8155912",
+        "PostedAt": "2026-11-20T08:27:14-05:00",
+        "Summary": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cuttin \u2026 What You\u0027ll Do: Own the production environment, driving performance, reliability, and operability through continuous improvement Proactively monitor and troubleshoot large-scale trading systems and exchange connectivity Build and maintain DevOps toolkit for the production trading system including configuration management, process management, deployment, monitoring, data collection, and analysis Leverage firm-wide metrics to improve scalability and system performance Collaborate across the technology organization to analyze and troubleshoot complex system problems Work closely with Risk Management and Operational Trading Support teams to coordinate changes and manage incidents Interact dir\u2026",
+        "Key": "Greenhouse:jumptrading-8155912"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:akunacapital-8163512": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "akunacapital-8163512",
+        "Title": "Software Engineer C\u002B\u002B",
+        "Company": "Akuna Capital",
+        "Location": "Sydney, NSW",
+        "Url": "https://www.akunacapital.com/careers/job/8163512/?gh_jid=8163512",
+        "PostedAt": "2026-11-19T12:33:58-05:00",
+        "Summary": "About Akuna Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liquidity as an \u2026 Our Founding Partners first conceptualized Akuna in their hometown of Sydney. Today, Akuna is proud to operate from additional offices in Sydney, Shanghai, Singapore and London. What you\u2019ll do as a Software Engineer (C\u002B\u002B) at Akuna: We are looking for motivated self-starters to join our engineering team in our Sydney office and contribute to our core trading platform. In this role, you will: Design and build mission critical and complex trading systems Plan, design and implement high quality Linux services using modern C\u002B\u002B technologies Build software using Agile methodologies Participate in design sessions and code reviews Work on cross-functional teams to troubleshoot and solve complex pr\u2026",
+        "Key": "Greenhouse:akunacapital-8163512"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Greenhouse:stripe-7975725": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "stripe-7975725",
+        "Title": "Software Engineer, Core Infrastructure",
+        "Company": "Stripe",
+        "Location": "Sydney, Australia",
+        "Url": "https://stripe.com/jobs/search?gh_jid=7975725",
+        "PostedAt": "2026-11-19T12:09:55-05:00",
+        "Summary": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u0027s largest enterprises to the most ambitious startups\u2014use Stripe to accept pay \u2026 Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. Our infrastructure supports businesses worldwide by processing payments, managing marketplaces, assisting entrepreneurs in launching internet businesses, and more. You will also build a great customer experience for internal Stripe teams that build on your software to power all of our products, globally and at scale. Minimum requirements 5\u002B years of professional experience in a software development role Experience building, deploying, and managing infrastructure on a major cloud provider A strong engineering background in building platform services and/or distributed systems at scale, with a\u2026",
+        "Key": "Greenhouse:stripe-7975725"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of professional experience\u0022"
+    },
+    "Greenhouse:datadog-8351509": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "datadog-8351509",
+        "Title": "Technical Escalations Engineer 2 (Web Platform)",
+        "Company": "Datadog",
+        "Location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
+        "Url": "https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509",
+        "PostedAt": "2026-11-07T19:36:15-05:00",
+        "Summary": "As Datadog\u2019s in-house product experts, the Technical Escalation Engineering (TEE) team plays a critical role in driving our global success. We enable our customers, from the world\u2019s most innovative st \u2026 Through deep technical expertise, relentless problem-solving, and exceptional customer engagement, we educate, guide, and troubleshoot, delivering high-impact solutions that shape the customer experience. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. Become the go-to expert for the Web Platform experience at Datadog, owning investigations across authentication, authorization, identity, enterprise administration, and the full visualization stack of our graphing features (e.g. Coordinate investigations that span several product areas at once, keeping every team involved working from the same picture and staying accountable for th\u2026",
+        "Key": "Greenhouse:datadog-8351509"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Support and escalations role, not a software engineering position"
+    },
+    "Greenhouse:datadog-8095826": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "datadog-8095826",
+        "Title": "Technical Escalations Engineer II (Revenue and Cost Management) - APJ",
+        "Company": "Datadog",
+        "Location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
+        "Url": "https://careers.datadoghq.com/detail/8095826/?gh_jid=8095826",
+        "PostedAt": "2026-11-05T12:12:56-05:00",
+        "Summary": "As Datadog\u2019s in-house product experts, the Technical Escalation Engineering (TEE) team plays a critical role in driving our global success. We enable our customers, from the world\u2019s most innovative st \u2026 Through deep technical expertise, relentless problem-solving, and exceptional customer engagement, we educate, guide, and troubleshoot, delivering high-impact solutions that shape the customer experience. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. Build internal guides, tooling, diagnostics, and playbooks \u2014 plus customer-facing content \u2014 that help teams confidently handle billing- and revenue-related questions and forecast, reduce, and monitor observability costs. Experienced working across technical and business boundaries \u2014 equally comfortable with backend telemetry pipelines and customer-facing impact and urgency. Bonus p\u2026",
+        "Key": "Greenhouse:datadog-8095826"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Support and escalations role, not a software engineering position"
+    },
+    "Greenhouse:mongodb-8187896": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "mongodb-8187896",
+        "Title": "Account Development Representative",
+        "Company": "MongoDB",
+        "Location": "Sydney",
+        "Url": "https://www.mongodb.com/careers/job/?gh_jid=8187896",
+        "PostedAt": "2026-12-03T16:49:09-05:00",
+        "Summary": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales. This role is the foundation of our sales organization. You will partner closel \u2026 This is a hybrid role based in Sydney, Australia. What you\u2019ll do Own outbound prospecting within a defined set of strategic accounts, working closely with your aligned Account Executives and Sales stakeholders Research organizations to uncover new initiatives and opportunities where MongoDB can add value Execute thoughtful outbound outreach across phone, email, and social channels to generate qualified pipeline Lead structured discovery conversations to understand business priorities and technical environments Apply MEDDIC qualification principles to ensure high-quality opportunities before advancing them Stay engaged through the early stages of the sales cycle, contributing to strong han\u2026",
+        "Key": "Greenhouse:mongodb-8187896"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Non-software role (Account Development Representative / tech sales)"
+    },
+    "Greenhouse:mongodb-8092317": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "mongodb-8092317",
+        "Title": "Software Engineer 3",
+        "Company": "MongoDB",
+        "Location": "Sydney",
+        "Url": "https://www.mongodb.com/careers/job/?gh_jid=8092317",
+        "PostedAt": "2026-12-03T16:49:09-05:00",
+        "Summary": "We\u2019re looking for a Software Engineer 3 to help bring Voyage\u2019s embedding models - used for semantic search, retrieval, and AI-native experiences; to the platforms and environments where customers alre \u2026 We\u2019re looking for a Software Engineer 3 to help bring Voyage\u2019s embedding models - used for semantic search, retrieval, and AI-native experiences; We are looking to speak to candidates who are based in Sydney for our hybrid working model. What you\u0027ll do Port and tune the model server that runs Voyage embedding and reranking models: improving inference performance, consistency, and runtime behavior across environments Productionize new Voyage models for delivery beyond first-party Atlas, owning the packaging, configuration, and deployment workflows that get them running on AWS, Azure, GCP and more Design correctness, correlation, and performance validation that proves third-party deployment\u2026",
+        "Key": "Greenhouse:mongodb-8092317"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Senior-level role (Software Engineer 3)"
+    },
+    "Greenhouse:mongodb-8250236": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "mongodb-8250236",
+        "Title": "Technical Services Engineer",
+        "Company": "MongoDB",
+        "Location": "Sydney",
+        "Url": "https://www.mongodb.com/careers/job/?gh_jid=8250236",
+        "PostedAt": "2026-12-03T16:49:09-05:00",
+        "Summary": "We are looking to speak to candidates who are based in Sydney for our hybrid working model. Required Experience building and maintaining complex mission-critical production database systems (RDBMS or  \u2026 We are looking to speak to candidates who are based in Sydney for our hybrid working model. Required Experience building and maintaining complex mission-critical production database systems (RDBMS or NoSQL). Experience working with APIs and using it to integrate with 3rd party technologies and software in the areas of security and fraud, big data analytics and AI, healthcare, content management, IoT, database performance monitoring and management; Solid hands-on experience with systems engineering, including Linux performance, memory management, I/O tuning, configuration, security, networking, clusters, and troubleshooting Experience analyzing and troubleshooting issues holistically, from\u2026",
+        "Key": "Greenhouse:mongodb-8250236"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Technical Services Engineer role, not software engineering"
+    },
+    "Greenhouse:mongodb-8194603": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "mongodb-8194603",
+        "Title": "Technical Services Engineer, Infrastructure",
+        "Company": "MongoDB",
+        "Location": "Sydney",
+        "Url": "https://www.mongodb.com/careers/job/?gh_jid=8194603",
+        "PostedAt": "2026-12-03T16:49:09-05:00",
+        "Summary": "MongoDB Technical Services Engineers use their outstanding problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex Mongo \u2026 MongoDB Technical Services Engineers use their outstanding problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB problems. We are looking to speak to candidates who are based in Sydney for our hybrid working model. As they build intelligent, data-driven experiences on our platform, our customers naturally encounter questions and challenges about how our approach to data and databases fits their specific use cases and architectural needs. You\u0027ll contribute to internal projects, including software development of support tools for performance, benchmarking, and diagnostics. Beyond direct customer work, \u2026",
+        "Key": "Greenhouse:mongodb-8194603"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Technical Services Engineer role, not software engineering"
+    },
+    "Greenhouse:okta-8401378": {
+      "Listing": {
+        "Source": "Greenhouse",
+        "Id": "okta-8401378",
+        "Title": "Technical Enablement Business Partner",
+        "Company": "Okta",
+        "Location": "Sydney, New South Wales, Australia",
+        "Url": "https://www.okta.com/company/careers/opportunity/8401378?gh_jid=8401378",
+        "PostedAt": "2026-12-04T11:41:55-05:00",
+        "Summary": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embra \u2026 Deliver monthly and quarterly enablement business reviews (QBRs) to senior GTM leadership showcasing ramp velocity, certification pass rates, POC acceleration, and measurable ROI. What You Bring to the Role 5\u002B years of total professional experience in Sales Engineering (Presales), Technical Enablement, Solutions Architecture, or Developer Relations within enterprise SaaS. Proven track record of designing and delivering technical training curricula, hands-on labs, and certification programs for technical audiences. Strong business acumen and consultative skills, with demonstrated experience partnering directly with front-line technical managers and senior leadership. Exceptional facilitati\u2026",
+        "Key": "Greenhouse:okta-8401378"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of total professional experience\u0022"
+    },
+    "Lever:megaport-49b7579a-729e-44a9-b6c2-e8b95847708d": {
+      "Listing": {
+        "Source": "Lever",
+        "Id": "megaport-49b7579a-729e-44a9-b6c2-e8b95847708d",
+        "Title": "Backend Software Engineer",
+        "Company": "Megaport",
+        "Location": "Australia (remote)",
+        "Url": "https://jobs.lever.co/megaport/49b7579a-729e-44a9-b6c2-e8b95847708d",
+        "PostedAt": "2026-10-29T06:08:08.387+00:00",
+        "Summary": "Employment type: Full-time - Permanent. About Megaport We\u2019re not your typical tech company \u2013 and we don\u2019t want to be. Megaport is the global leader in Network as a Service (NaaS), and has transformed the way businesses connect to the cloud, \u2026 We\u2019re publicly listed on the Australian Stock Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, Oracle, IBM, and more. Headquartered in Brisbane with a crew of over 600 people spread across Asia-Pacific, Europe, and the Americas, our employees enjoy an environment that is collaborative, supportive, and (actually) fun. Your Role You\u2019ve got a few years of building backend services under your belt, and you\u2019re ready to own real features on systems that customers depend on every day. We\u2019re looking for a mid-level Backend Engineer to join our Engineering team and help us ship high-quality software, faster.",
+        "Key": "Lever:megaport-49b7579a-729e-44a9-b6c2-e8b95847708d"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Mid-level role requiring a few years of experience"
+    },
+    "Lever:palantir-909875b4-1940-41bd-b08d-a269c7235100": {
+      "Listing": {
+        "Source": "Lever",
+        "Id": "palantir-909875b4-1940-41bd-b08d-a269c7235100",
+        "Title": "Forward Deployed Software Engineer - AUS Government",
+        "Company": "Palantir",
+        "Location": "Sydney, Australia",
+        "Url": "https://jobs.lever.co/palantir/909875b4-1940-41bd-b08d-a269c7235100",
+        "PostedAt": "2024-09-05T10:44:25.056+00:00",
+        "Summary": "Employment type: Full-time. A World-Changing Company Palantir builds the world\u2019s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners \u2026 ",
+        "Key": "Lever:palantir-909875b4-1940-41bd-b08d-a269c7235100"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Ashby:airwallex-f4952e96-257d-4305-a75e-fd10655912f6": {
+      "Listing": {
+        "Source": "Ashby",
+        "Id": "airwallex-f4952e96-257d-4305-a75e-fd10655912f6",
+        "Title": "Software Engineer, Business Accounts",
+        "Company": "Airwallex",
+        "Location": "AU - Sydney",
+        "Url": "https://jobs.ashbyhq.com/airwallex/f4952e96-257d-4305-a75e-fd10655912f6",
+        "PostedAt": "2026-11-04T01:45:09.699+00:00",
+        "Summary": "Employment type: FullTime. ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, d \u2026 We started in Melbourne in 2015 to build the infrastructure global commerce runs on. HOW YOU\u0027LL MAKE IMPACT You\u0027ll help build backend services that connect Cash, Yield, Lending, and other Airwallex product surfaces into a unified financial experience for businesses. - Partner with Product, Infrastructure, Design, and other engineering teams to turn complex financial requirements into simple customer experiences. You\u0027ll work from our Sydney office on Monday, Thursday, and Friday. WHAT WE\u0027RE LOOKING FOR Essentials - Professional experience building and shipping software, ideally in a backend or full-stack engineering role. - Experience with a backend programming language and an interest in \u2026",
+        "Key": "Ashby:airwallex-f4952e96-257d-4305-a75e-fd10655912f6"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No specific junior or graduate indicator in title or text"
+    },
+    "Ashby:xero-5a81fcc0-a3a5-410e-8f96-22afd2c09116": {
+      "Listing": {
+        "Source": "Ashby",
+        "Id": "xero-5a81fcc0-a3a5-410e-8f96-22afd2c09116",
+        "Title": "Data Engineer - Performance Insights",
+        "Company": "Xero",
+        "Location": "AU: Sydney (45 Clarence St) (remote)",
+        "Url": "https://jobs.ashbyhq.com/xero/5a81fcc0-a3a5-410e-8f96-22afd2c09116",
+        "PostedAt": "2026-11-10T22:41:15.408+00:00",
+        "Summary": "Employment type: FullTime. THE ROLE AND ITS IMPACT As a Data Engineer in our G\u0026A Data \u0026 Analytics team, you will build the data products, pipelines and semantic layers that power decision making across Finance, People Experienc \u2026 THE ROLE AND ITS IMPACT As a Data Engineer in our G\u0026A Data \u0026 Analytics team, you will build the data products, pipelines and semantic layers that power decision making across Finance, People Experience and Legal. THE TEAM AND HOW THEY CONNECT The G\u0026A Data \u0026 Analytics team exists to empower Xeros across Finance, People Experience (PX) and other G\u0026A functions with trusted data, analytics and AI\u2011driven insights that improve performance outcomes. We design, build and maintain data products and analytical capabilities that underpin Xero\u2019s internal decision\u2011making \u2013 from financial performance and workforce health through to operational efficiency and strategic trade\u2011offs. You will have the opti\u2026",
+        "Key": "Ashby:xero-5a81fcc0-a3a5-410e-8f96-22afd2c09116"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Ashby:dovetail-8c4a0056-db04-4f60-a6b7-37d65047ec45": {
+      "Listing": {
+        "Source": "Ashby",
+        "Id": "dovetail-8c4a0056-db04-4f60-a6b7-37d65047ec45",
+        "Title": "IT and Cloud Support Tech",
+        "Company": "Dovetail",
+        "Location": "Sydney (remote)",
+        "Url": "https://jobs.ashbyhq.com/dovetail/8c4a0056-db04-4f60-a6b7-37d65047ec45",
+        "PostedAt": "2026-10-27T03:07:49.152+00:00",
+        "Summary": "Employment type: FullTime. Dovetail is the Customer Intelligence Platform for the entire organization. We unify fragmented feedback from every touchpoint, including sales calls, support tickets, and research, into a single AI-p \u2026 Founded in 2017, we are a team of 100\u002B across our offices in Sydney and San Francisco, working with thousands of teams from Fortune 500 companies to the world\u2019s most innovative startups. You\u0027ll own our internal IT operations: onboarding and offboarding staff, managing devices through MDM, keeping our network and AV running smoothly, and being the go-to person when something breaks. If you\u0027re an IT professional who\u0027s curious about cloud infrastructure and wants to develop those skills while working alongside experienced engineers, this is the role for you. WHAT YOU\u0027LL DO IT operations and support - Manage employee onboarding and offboarding, including device provisioning, account setup, an\u2026",
+        "Key": "Ashby:dovetail-8c4a0056-db04-4f60-a6b7-37d65047ec45"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: IT and Cloud Support role, not a software engineering position"
+    },
+    "Ashby:airtasker-8dbc31ee-7885-4f89-afd7-f8b871dfa8e1": {
+      "Listing": {
+        "Source": "Ashby",
+        "Id": "airtasker-8dbc31ee-7885-4f89-afd7-f8b871dfa8e1",
+        "Title": "Data Platform Engineer",
+        "Company": "Airtasker",
+        "Location": "Sydney (Hybrid)",
+        "Url": "https://jobs.ashbyhq.com/airtasker/8dbc31ee-7885-4f89-afd7-f8b871dfa8e1",
+        "PostedAt": "2026-11-01T23:34:25.435+00:00",
+        "Summary": "Employment type: FullTime. Hey there! Thanks for stopping by. We\u2019re Airtasker, the tech company that connects people who need to get things done with those who have the skills to do it. Our mission is to empower people to reali \u2026 This is a Sydney based role with 2 days per week in the office. - Hands-on experience using dbt in a professional or personal project setting. - Experience using Python for scripting, automation, or data manipulation. BONUS POINTS - Experience working with a modern cloud data warehouse such as Snowflake. - Experience working with business stakeholders or supporting business-facing analytics and reporting. Thriving - Hybrid working: we come together in our Sydney office on Tuesdays and Thursdays, and you choose where you work the rest of the week. - Recharge days: a company-wide Recharge Day each quarter, equivalent to 4 extra days of leave a year. Rewarding - Airtasker credits: $1000 wort\u2026",
+        "Key": "Ashby:airtasker-8dbc31ee-7885-4f89-afd7-f8b871dfa8e1"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or graduate/junior criteria specified in title or text"
+    },
+    "Ashby:zip-3b9b4644-1b15-465a-afe8-00a6fbc1600e": {
+      "Listing": {
+        "Source": "Ashby",
+        "Id": "zip-3b9b4644-1b15-465a-afe8-00a6fbc1600e",
+        "Title": "Technical Solutions Consultant - AUS",
+        "Company": "Zip",
+        "Location": "Sydney",
+        "Url": "https://jobs.ashbyhq.com/zip/3b9b4644-1b15-465a-afe8-00a6fbc1600e",
+        "PostedAt": "2026-11-12T22:51:36.209+00:00",
+        "Summary": "Employment type: FullTime. ABOUT ZIP Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents,  \u2026 - Work with customer stakeholders to build integrations leveraging Zip\u2019s internal iPaaS solution. QUALIFICATIONS - 4\u002B years experience integrating systems with ERP, P2P, Ticketing, CLM, and TPRM systems. - Experience using iPaaS tools to configure integrations required. - Experience with Python/Javascript scripting - Experience working with XML / REST based endpoints and standard authentication protocols. - Past ERP implementation, integration, configuration or administration experience is beneficial but not required. - Strong communication skills - Extreme attention to detail and pride yourself in being incredibly proactive - Experience working with product and engineering teams - A rele\u2026",
+        "Key": "Ashby:zip-3b9b4644-1b15-465a-afe8-00a6fbc1600e"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00224\u002B years experience\u0022"
+    },
+    "Oracle:344322": {
+      "Listing": {
+        "Source": "Oracle",
+        "Id": "344322",
+        "Title": "Data Centre Technician - Trainee Program (Australia)",
+        "Company": "Oracle",
+        "Location": "Australia",
+        "Url": "https://careers.oracle.com/en/sites/jobsearch/job/344322",
+        "PostedAt": "2026-09-02T00:00:00+00:00",
+        "Summary": "Oracle Cloud Infrastructure (OCI) is expanding rapidly, and we are looking for Data Center Technicians to join our Infrastructure Operations team through our Trainee Program. This structured 12 week onboarding and development program is designed to accelerate the growth of early-career technicians by combining hands-on operational experience, technical training, mentorship, and career development.\u2026",
+        "Key": "Oracle:344322"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: title: Trainee Program (hardware / data centre, not software)"
+    },
+    "Datacom:86AF8EDF68": {
+      "Listing": {
+        "Source": "Datacom",
+        "Id": "86AF8EDF68",
+        "Title": "Software Asset Management Consultant (SAM Consultant)",
+        "Company": "Datacom",
+        "Location": "Sydney, New South Wales, Australia",
+        "Url": "https://apply.workable.com/datacom1/j/86AF8EDF68/",
+        "PostedAt": "2026-06-18T00:00:00+00:00",
+        "Summary": "Australian Markets, Managed Operations, Customer Delivery",
+        "Key": "Datacom:86AF8EDF68"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: title: Consultant (non-software role)"
+    }
+  },
+  "Sources": {
+    "AWS Dev": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "TfNSW Dev": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Greenhouse": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Lever": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Ashby": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Canva": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Oracle": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Datacom": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "NEXTDC": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    },
+    "Equinix": {
+      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "ConsecutiveFailures": 0,
+      "FailureAlertSent": false
+    }
+  }
+}
