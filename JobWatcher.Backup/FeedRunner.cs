@@ -122,9 +122,11 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
                                            previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && !was).ToList()
             : [];
         foreach (var t in nowMatching) { t.LastChange = ChangeKind.New; t.LastChangeAt = now; }
-        var droppedCount = reclassifying
-            ? state.Jobs.Values.Count(t => t.Relevant == false && previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && was)
-            : 0;
+        var dropped = reclassifying
+            ? state.Jobs.Values.Where(t => t.Relevant == false && previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && was).ToList()
+            : [];
+        var droppedCount = dropped.Count;
+        foreach (var t in dropped) Console.WriteLine($"[{feed.Key}] dropped: {t.Listing.Title} ({t.Listing.Company}) - {t.RelevanceReason}");
 
         // ---- 5. Post ----
         JsonObject Embed(TrackedJob job, string heading, int colour, string? extra = null) =>
@@ -162,7 +164,12 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
             await discord.PostAsync(
                 $"🔧 **Filters updated.** Re-checked everything that's open: {droppedCount} listing(s) no longer match and were dropped" +
                 (nowMatching.Count > 0 ? $", {nowMatching.Count} now match:" : "."),
-                nowMatching.Select(t => Embed(t, "🆕", DiscordNotifier.Green, "Already open; matches your updated filters.")).ToList(), ct);
+                nowMatching.Select(t => Embed(t, "🆕", DiscordNotifier.Green, "Already open; matches your updated filters."))
+                    .Concat(dropped.Count > 0
+                        ? [DiscordNotifier.TextEmbed("Dropped", string.Join("\n", dropped.Select(t =>
+                            $"• [{t.Listing.Title}]({t.Listing.Url}) — {t.Listing.Company} · _{t.RelevanceReason}_")), DiscordNotifier.Grey)]
+                        : [])
+                    .ToList(), ct);
         }
 
         if (healthAlerts.Count > 0)
