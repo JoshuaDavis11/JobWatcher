@@ -12,6 +12,8 @@ using JobWatcher.Backup.Sources;
 //   DISCORD_WEBHOOK_URL          #backup-jobs webhook
 //   DISCORD_WEBHOOK_DEV          #dev-jobs webhook          (feed is skipped until set)
 //   DISCORD_WEBHOOK_INTERNSHIPS  #internships webhook       (feed is skipped until set)
+//   DISCORD_WEBHOOK_SEEK         #seek webhook              (feed is skipped until set)
+//   SEEK_API_URL                 base URL of a running omkarcloud/seek-scraper (SEEK source is skipped until set)
 //   GEMINI_API_KEY / GEMINI_MODEL   AI relevance check (falls back to keyword rules)
 //   ADZUNA_APP_ID / ADZUNA_APP_KEY  Adzuna API (optional source)
 //   JOOBLE_API_KEY                  Jooble API (optional source)

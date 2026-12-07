@@ -1,0 +1,50 @@
+{
+  "count": 3,
+  "per_page": 100,
+  "current_page": 1,
+  "total_pages": 1,
+  "next": null,
+  "previous": null,
+  "jobs": [
+    {
+      "id": "90000001",
+      "title": "Junior Software Developer",
+      "link": "https://www.seek.com.au/job/90000001",
+      "teaser": "Join our .NET team building internal tools.",
+      "bullet_points": ["Mentoring from senior devs", "Hybrid, Parramatta office"],
+      "listed_at": "2027-02-20T01:00:00Z",
+      "work_types": [{ "value": "full_time", "label": "Full time" }],
+      "work_arrangements": [{ "value": "hybrid", "label": "Hybrid" }],
+      "locations": [{ "label": "Parramatta, Sydney NSW", "country_code": "AU", "areas": ["Parramatta", "Sydney NSW"] }],
+      "company": { "id": "111", "name": "Acme Software", "link": null, "logo": null }
+    },
+    {
+      "id": "90000002",
+      "title": "Graduate Software Engineer",
+      "link": "https://www.seek.com.au/job/90000002",
+      "teaser": "Fully remote graduate role.",
+      "bullet_points": [],
+      "listed_at": "2027-02-19T01:00:00Z",
+      "work_types": [{ "value": "full_time", "label": "Full time" }],
+      "work_arrangements": [{ "value": "remote", "label": "Remote" }],
+      "locations": [{ "label": "Melbourne VIC", "country_code": "AU", "areas": [] }],
+      "company": { "id": "222", "name": "Remote Co", "link": null, "logo": null }
+    },
+    {
+      "id": "90000003",
+      "title": "Associate Software Engineer",
+      "link": "",
+      "teaser": "",
+      "bullet_points": [],
+      "listed_at": null,
+      "work_types": [{ "value": "contract", "label": "Contract/Temp" }],
+      "work_arrangements": [],
+      "locations": [],
+      "company": { "id": "", "name": "Contract Co", "link": null, "logo": null }
+    },
+    {
+      "id": "",
+      "title": "Card without an id is skipped"
+    }
+  ]
+}

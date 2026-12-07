@@ -1,13 +1,12 @@
 # JobWatcher
 
 ## Projects
-- `JobWatcher/`: a worker service the owner is hand-writing to learn C#. **Do not write or edit code here.** Explain, review and suggest only. It is excluded from the strict build settings and may not compile.
-- `JobWatcher.Backup/`: console app run by `.github/workflows/backup-jobs.yml` (daily + Sunday digest). Fetches job sources, filters (keyword rules + Gemini), tracks state and posts to Discord. Three feeds: backup careers, dev jobs, internships.
+- `JobWatcher.Backup/`: console app run by `.github/workflows/backup-jobs.yml` (daily + Sunday digest). Fetches job sources, filters (keyword rules + Gemini), tracks state and posts to Discord. Four feeds: backup careers, dev jobs, internships, SEEK.
 - `JobWatcher.Backup.Tests/`: xUnit tests for Backup. Offline only.
 
 ## Commands (run from repo root)
-- Build: `dotnet build JobWatcher.Backup.Tests` (builds Backup too; warnings are errors)
-- Test: `dotnet test JobWatcher.Backup.Tests`
+- Build: `dotnet build` (whole solution; warnings are errors)
+- Test: `dotnet test`
 - Smoke check used by CI: `dotnet run --project JobWatcher.Backup -- selftest`
 - Dry run (real fetches, prints posts, saves nothing): `DRY_RUN=true dotnet run --project JobWatcher.Backup -- run`
   (PowerShell: `$env:DRY_RUN='true'; dotnet run --project JobWatcher.Backup -- run`)
@@ -21,6 +20,7 @@
 - Banned APIs are in `BannedSymbols.txt` (e.g. `DateTime.Now`, `.Result`). Don't suppress RS0030; fix the code or add a reasoned ban.
 - Keep Backup free of NuGet dependencies (base library only).
 - The SDK is pinned in `global.json` (CI uses it too). Bump it only on its own PR and fix any new analyzer errors there.
+- **SEEK** comes from omkarcloud/seek-scraper, run in Docker by the workflow at a pinned commit (`SEEK_SCRAPER_SHA`). Read the new code before bumping it; never give it secrets. Keep SEEK traffic low (one page per search, daily).
 - Work on a branch and open a PR; never push to master.
 
 ## Workflow
