@@ -36,6 +36,9 @@ public class DevRulesTests
     [Theory]
     [InlineData("Graduate Developer", true)]
     [InlineData("Software Engineer", false)] // plain title needs AI
+    [InlineData("Graduate Electrical Engineer", false)]
+    [InlineData("Mainfreight Graduate Program", false)]
+    [InlineData("Technology Graduate Program", true)]
     public void Fallback(string title, bool relevant) =>
         Assert.Equal(relevant, _dev.Fallback(Listing(title)).Relevant);
 
@@ -87,4 +90,123 @@ public class DevRulesTests
 
     [Fact]
     public void DotNetRolesTagged() => Assert.NotNull(_dev.Tag(Listing("Junior C# Developer")));
+
+    // --- Only software titles skip the AI (ProfileVersion 8) ---
+
+    [Theory]
+    [InlineData("Graduate Engineer - HVAC")]
+    [InlineData("Graduate Electrical Engineer")]
+    [InlineData("Graduate Program - Commercial Graduate")]
+    [InlineData("Project Grace: Business Analyst Graduate Program")]
+    [InlineData("Project Grace: Data Analyst Graduate Program")]
+    [InlineData("Business Intelligence Consultant Graduate Program")]
+    [InlineData("Traineeship: IT Support")]
+    [InlineData("IT Traineeship (School Based)")]
+    public void NonSoftwareGraduateTitlesHardExcluded(string title) =>
+        Assert.True(_dev.HardExclude(Listing(title)).Excluded);
+
+    [Theory]
+    [InlineData("Mainfreight Graduate Program")]
+    [InlineData("Graduate Engineer")]
+    [InlineData("Junior Systems Engineer")]
+    public void GenericGraduateTitlesGoToAi(string title)
+    {
+        Assert.False(_dev.HardExclude(Listing(title)).Excluded);
+        Assert.Null(_dev.Decide(Listing(title)));
+    }
+
+    [Fact]
+    public void GenericTitleIsNotEvidence() =>
+        Assert.NotNull(_dev.RejectUnsupportedAi(Listing("Mainfreight Graduate Program"), "AI: title: Graduate"));
+
+    [Fact]
+    public void GenericTitleWithRealQuoteAccepted() =>
+        Assert.Null(_dev.RejectUnsupportedAi(
+            Listing("Mainfreight Graduate Program", summary: "Join our software development stream. Graduates welcome."),
+            "AI: junior: \"Graduates welcome\""));
+
+    [Theory]
+    [InlineData("Graduate Software Developer")]
+    [InlineData("Junior .NET Developer (AI-Assisted)")]
+    [InlineData("Backend Software Engineer Graduate (TikTok Foundation) 2027 Start")]
+    [InlineData("Site Reliability Engineer Graduate (Technical Infrastructure) 2027 Start")]
+    [InlineData("Junior DevOps Engineer")]
+    [InlineData("Project Grace: Software Development Graduate Program")]
+    [InlineData("Graduate/ Junior Software Engineer")]
+    [InlineData("Graduate AI Engineer")]
+    public void RealSoftwareTitlesStayRelevant(string title) => AssertKeptByTitle(title);
+
+    [Theory]
+    [InlineData("Technology Graduate Program")]
+    [InlineData("Technology Graduate Program 2027")]
+    [InlineData("IT Graduate Program 2027")]
+    [InlineData("Sydney Water Graduate Program 2027 – Digital & Information Technology")]
+    [InlineData("Digital & Technology Graduate Intake")]
+    public void TechnologyGraduateProgramsAlwaysKept(string title)
+    {
+        AssertKeptByTitle(title);
+        Assert.Null(_dev.RejectUnsupportedAi(Listing(title), "AI: title: Graduate"));
+        Assert.True(_dev.Fallback(Listing(title)).Relevant);
+    }
+
+    [Fact]
+    public void GuardedTechProgramNotKeptByTitle()
+    {
+        var job = Listing("Technology Risk Graduate Program");
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
+
+    [Fact]
+    public void DigitalMarketingGraduateNotKept()
+    {
+        var job = Listing("Digital Marketing Graduate");
+        Assert.True(_dev.HardExclude(job).Excluded || _dev.Decide(job)?.Relevant != true);
+    }
+
+    [Fact]
+    public void ItSupportTraineeshipExcluded() =>
+        Assert.True(_dev.HardExclude(Listing("IT Support Traineeship")).Excluded);
+
+    [Fact]
+    public void SoftwareWordOverridesDiscipline()
+    {
+        var job = Listing("Graduate Embedded Software Engineer (Electrical)");
+        Assert.False(_dev.HardExclude(job).Excluded);
+        Assert.True(_dev.Decide(job)?.Relevant);
+    }
+
+    [Fact]
+    public void NonSoftwareInternTitleNotRelevantByTitle()
+    {
+        var job = Listing("Electrical Engineering Intern");
+        Assert.True(_intern.HardExclude(job).Excluded || _intern.Decide(job) is null);
+        Assert.False(_intern.Fallback(job).Relevant);
+    }
+
+    [Fact]
+    public void SoftwareInternTitleRelevantByTitle()
+    {
+        var job = Listing("Software Engineering Intern");
+        Assert.False(_intern.HardExclude(job).Excluded);
+        Assert.True(_intern.Decide(job)?.Relevant);
+        Assert.True(_intern.Fallback(job).Relevant);
+    }
+
+    [Theory]
+    [InlineData("Engineering Intern", "Assist with site inspections and drafting.", false)]
+    [InlineData("Engineering Intern", "", false)] // empty summary: no software signal
+    [InlineData("Engineering Intern", "Build web apps with React and Python.", true)] // software summary counts
+    [InlineData("Summer Internship - Technology", "", false)] // no graduate/intake word, no software word
+    public void InternshipFallbackNeedsSoftwareSignal(string title, string summary, bool relevant) =>
+        Assert.Equal(relevant, _intern.Fallback(Listing(title, summary: summary)).Relevant);
+
+    private void AssertKeptByTitle(string title)
+    {
+        var job = Listing(title);
+        Assert.False(_dev.HardExclude(job).Excluded);
+        Assert.True(_dev.PossiblyRelevant(job));
+        Assert.True(_dev.Decide(job)?.Relevant);
+    }
 }
