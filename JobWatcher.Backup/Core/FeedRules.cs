@@ -124,16 +124,18 @@ public sealed class DevRules(bool internships) : IFeedRules
     // A clear software role in the title. Narrower than DevWords on purpose: no plain "engineer", "development",
     // "IT", "technology", "tech", "platform", "automation" or "test", which also match non-software jobs.
     private static readonly Regex SoftwareWords = new(
-        @"software|developer|\bdev\b|programmer|coder|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
-        @"\bjava\b|python|typescript|javascript|react|angular|\bnode\b|mobile|\bios\b|android|devops|\bsre\b|" +
-        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\b|\bqa\b|" +
-        @"test\s+automation|automation\s+test|quality\s+engineer",
+        // (No "coder": "Clinical Coder" is a health-records job. No bare "QA" / "quality engineer": also manufacturing.)
+        @"software|developer|\bdev\b|programmer|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
+        @"\bjava\b|python|typescript|javascript|\breact\b|angular|\bnode\b|mobile|\bios\b|android|devops|\bsre\b|" +
+        @"site\s+reliability|cloud|platform\s+engineer|data\s+engineer|machine\s+learning|\bml\b|\bai\b|" +
+        @"qa\s+automation|test\s+automation|automation\s+test",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     // Technology graduate programs ("Technology Graduate Program", "Graduate Program – Digital & Information Technology")
     // are always wanted, so they count as a software title...
     private static readonly Regex TechProgramWords = new(
-        @"(?=.*\b(graduate|grad|intake)\b)(?=.*(\btechnology\b|\btech\b|\bit\b|\bict\b|\bdigital\b))",
+        // IT must be upper case ("it" is an ordinary word); "tech" alone often means technician, so only "Tech Graduate(s)".
+        @"(?=.*\b(graduates?|grads?|intakes?)\b)(?=.*(\btechnology\b|(?-i:\bIT\b)|\bict\b|\bdigital\b|\btech\s+(graduates?|grads?|intakes?)\b))",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     // ...unless the title names a non-software stream.
@@ -144,13 +146,14 @@ public sealed class DevRules(bool internships) : IFeedRules
     // Non-software titles that DevWords lets through. Only excluded when the title has no software word,
     // so "Graduate Embedded Software Engineer (Electrical)" is kept.
     private static readonly Regex NonSoftwareTitle = new(
-        @"hvac|electrical|mechatronic|process\s+engineer|control\s+systems?|\bot\b|commercial|" +
+        @"hvac|electrical|mechatronic|process\s+engineer|control\s+systems?|\bot\b|operational\s+technology|commercial|" +
         @"business\s+(analyst|intelligence)|data\s+analyst|it\s+support|desktop\s+support|it\s+traineeship|school[\s-]?based",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     /// <summary>The title names a software role, or a technology graduate program.</summary>
     public static bool IsSoftwareTitle(string title) =>
-        SoftwareWords.IsMatch(title) || (TechProgramWords.IsMatch(title) && !TechProgramGuard.IsMatch(title));
+        SoftwareWords.IsMatch(title) ||
+        (TechProgramWords.IsMatch(title) && !TechProgramGuard.IsMatch(title) && !NonSoftwareTitle.IsMatch(title));
 
     /// <summary>The title alone shows a junior software role (or a software internship): no AI needed.</summary>
     private bool TitleIsEvidence(string title) =>

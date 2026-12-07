@@ -26,6 +26,13 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
     public async Task RunAsync(IReadOnlyDictionary<string, SourceResult> allResults, DateTimeOffset now, CancellationToken ct)
     {
         var rules = feed.Rules;
+
+        // The instant, code-only checks. Returns why a listing is rejected, or null if it needs a relevance decision.
+        string? CheapReject(JobListing l) =>
+            rules.Location(l) == LocationVerdict.No ? "outside commuting area"
+            : !rules.PossiblyRelevant(l) ? "no matching role words"
+            : rules.HardExclude(l) is { Excluded: true } hx ? hx.Reason
+            : null;
         var discord = Discord();
         var (state, isNewState) = StateStore.Load(StatePath);
 
@@ -74,7 +81,14 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
             foreach (var t in state.Jobs.Values)
             {
                 previouslyRelevant[t.Listing.Key] = t.Relevant == true;
-                if (t.Status == JobStatus.Open) t.Relevant = null;
+                // Open listings: the cheap filters decide now, so newly excluded ones show up as "dropped" even if
+                // they aren't fetched again. The rest are re-checked when next seen.
+                if (t.Status == JobStatus.Open)
+                {
+                    var why = CheapReject(t.Listing);
+                    t.Relevant = why is null ? null : false;
+                    if (why is not null) t.RelevanceReason = why;
+                }
                 else (t.Relevant, t.RelevanceReason) = rules.Location(t.Listing) != LocationVerdict.No
                     ? rules.Fallback(t.Listing) : (false, "outside commuting area");
             }
@@ -87,9 +101,7 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
         foreach (var l in unclassified)
         {
             var t = state.Jobs[l.Key];
-            if (rules.Location(l) == LocationVerdict.No) { t.Relevant = false; t.RelevanceReason = "outside commuting area"; }
-            else if (!rules.PossiblyRelevant(l)) { t.Relevant = false; t.RelevanceReason = "no matching role words"; }
-            else if (rules.HardExclude(l) is { Excluded: true } hx) { t.Relevant = false; t.RelevanceReason = hx.Reason; }
+            if (CheapReject(l) is { } why) { t.Relevant = false; t.RelevanceReason = why; }
             else candidates.Add(l);
         }
 
