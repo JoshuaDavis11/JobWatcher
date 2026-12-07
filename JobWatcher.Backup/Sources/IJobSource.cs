@@ -64,6 +64,10 @@ internal static class SourceHelpers
         return result.Length > max ? result[..max] + "…" : result;
     }
 
+    /// <summary>Prefixes the summary with the employment type the API reported (e.g. "Employment type: Contract.").</summary>
+    public static string WithEmploymentType(string? type, string summary) =>
+        string.IsNullOrWhiteSpace(type) ? summary : $"Employment type: {type.Trim()}. {summary}";
+
     /// <summary>Polite pause between requests to the same site.</summary>
     public static Task Pause(CancellationToken ct) => Task.Delay(400, ct);
 }

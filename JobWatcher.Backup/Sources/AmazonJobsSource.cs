@@ -36,9 +36,10 @@ public sealed class AmazonJobsSource(IEnumerable<string> queries, string name = 
                         Location: SourceHelpers.Str(j?["normalized_location"]) is { Length: > 0 } nl ? nl : SourceHelpers.Str(j?["location"]),
                         Url: "https://www.amazon.jobs" + SourceHelpers.Str(j?["job_path"]),
                         PostedAt: SourceHelpers.Date(j?["posted_date"]),
-                        Summary: SourceHelpers.Evidence(SourceHelpers.Str(j?["description_short"]) + " Basic qualifications: " +
+                        Summary: SourceHelpers.WithEmploymentType(SourceHelpers.Str(j?["job_schedule_type"]),
+                                 SourceHelpers.Evidence(SourceHelpers.Str(j?["description_short"]) + " Basic qualifications: " +
                                                          SourceHelpers.Str(j?["basic_qualifications"]) + " Preferred: " +
-                                                         SourceHelpers.Str(j?["preferred_qualifications"])));
+                                                         SourceHelpers.Str(j?["preferred_qualifications"]))));
                 }
                 await SourceHelpers.Pause(ct);
                 if (jobs.Count < 50) break;

@@ -44,7 +44,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 4;
+    public int ProfileVersion => 5;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -74,6 +74,9 @@ public sealed class DevRules(bool internships) : IFeedRules
           automation), including roles asking for 0-2 years' experience, at companies of any size (small and
           medium companies are just as wanted as big ones). Graduate technology programs that include a software
           engineering stream count.
+          PERMANENT FULL-TIME ONLY: contract, contractor, temporary, fixed-term (e.g. "12-month"), maternity/parental
+          cover, casual, part-time or day-rate roles are NOT relevant. If the ad doesn't say, assume permanent
+          full-time (that's normal in Australia). Graduate programs count as full-time.
           NOT RELEVANT: internships and vacation programs (separate feed), senior / lead / staff / principal /
           manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
           IT helpdesk, hardware technicians, data entry, project/product management, pure design).
@@ -117,6 +120,29 @@ public sealed class DevRules(bool internships) : IFeedRules
         @"structural|mechanical|chemical|mining|retail|hospitality|warehouse)\b",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
+    // Not permanent full-time. Checked on the title and on the employment type / ad text.
+    private static readonly Regex ContractTitle = new(
+        @"\bcontract(or)?\b|\btemp(orary)?\b|fixed[\s-]?term|\b\d+\s*(-|–)?\s*months?\b|maternity|parental\s+leave|" +
+        @"\bcasual\b|part[\s-]?time|\bfreelance\b|day\s+rate|daily\s+rate|\bsecondment\b|\bftc\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex ContractEmploymentType = new(
+        @"employment\s+type:\s*(contract|contractor|temporary|temp|part[\s-]?time|casual|fixed[\s-]?term|freelance|seasonal)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex ContractText = new(
+        @"fixed[\s-]?term|\b\d+\s*(-|–)?\s*month\s+(contract|role|position|assignment)|contract\s+(role|position|basis|opportunity)|" +
+        @"initial\s+\d+\s*(-|–)?\s*month|temporary\s+(role|position|opportunity|assignment)|daily\s+rate|day\s+rate|" +
+        @"\bper\s+day\b|maternity\s+(leave\s+)?cover|parental\s+leave\s+cover|casual\s+(role|position)|part[\s-]?time\s+(role|position)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    /// <summary>Why a dev role isn't permanent full-time, or null if nothing says so (assumed permanent).</summary>
+    public static string? NotPermanentReason(JobListing job)
+    {
+        if (ContractTitle.IsMatch(job.Title)) return "contract / temporary / part-time (title)";
+        if (ContractEmploymentType.IsMatch(job.Summary)) return "contract / temporary / part-time (employment type)";
+        if (ContractText.IsMatch(job.Summary)) return "contract / temporary / part-time (ad text)";
+        return null;
+    }
+
     private static readonly Regex DotNetWords = new(@"c#|\.net\b|dotnet|asp\.net|blazor", RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     // Other states / cities named in the title or location (a remote role "for Western AU" isn't open to Sydney).
@@ -157,6 +183,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         if (SeniorWords.IsMatch(job.Title)) return (true, "rule: senior/lead title");
         if (NonSoftwareWords.IsMatch(job.Title)) return (true, "rule: non-software role");
         if (!internships && InternWords.IsMatch(job.Title)) return (true, "rule: internship (goes to #internships)");
+        if (!internships && NotPermanentReason(job) is { } why) return (true, "rule: " + why);
         return (false, "");
     }
 

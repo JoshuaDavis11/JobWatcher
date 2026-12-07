@@ -26,12 +26,13 @@ public sealed class SmartRecruitersSource(string name, string companyId, string 
                 // The list only has title + experience level; fetch the ad text so the AI can tell
                 // IT roles from facilities roles with similar titles.
                 var summary = SourceHelpers.Str(p?["experienceLevel"]?["label"]);
+                var employmentType = SourceHelpers.Str(p?["typeOfEmployment"]?["label"]);
                 try
                 {
                     var detail = await SourceHelpers.GetJsonAsync(http, $"https://api.smartrecruiters.com/v1/companies/{companyId}/postings/{id}", ct);
                     var sections = detail?["jobAd"]?["sections"];
                     var text = SourceHelpers.Str(sections?["jobDescription"]?["text"]) + " " + SourceHelpers.Str(sections?["qualifications"]?["text"]);
-                    if (text.Trim().Length > 0) summary = SourceHelpers.StripHtml(text, 600);
+                    if (text.Trim().Length > 0) summary = SourceHelpers.Evidence(text);
                     await SourceHelpers.Pause(ct);
                 }
                 catch (Exception ex) when (ex is not OperationCanceledException) { /* keep the short summary */ }
@@ -44,7 +45,7 @@ public sealed class SmartRecruitersSource(string name, string companyId, string 
                     Location: location,
                     Url: $"https://jobs.smartrecruiters.com/{companyId}/{id}",
                     PostedAt: SourceHelpers.Date(p?["releasedDate"]),
-                    Summary: summary));
+                    Summary: SourceHelpers.WithEmploymentType(employmentType, summary)));
             }
             await SourceHelpers.Pause(ct);
             if (content.Count < 100) break;

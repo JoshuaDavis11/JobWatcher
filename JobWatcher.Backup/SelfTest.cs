@@ -174,6 +174,13 @@ public static class SelfTest
         var five = plain with { Summary = "Requires 5+ years of experience." };
         Check(dev.RejectUnsupportedAi(five, "AI: asks: \"5+ years\"") != null, "evidence: 5+ years rejected");
         Check(dev.RejectUnsupportedAi(L("Graduate Software Engineer"), "AI: whatever") == null, "evidence: title counts");
+        Check(dev.HardExclude(L("Cloud DevOps (Temporary Opportunity up to 11 months)")).Excluded, "perm-only: temporary title excluded");
+        Check(dev.HardExclude(L("Software Engineer - 12 Month Contract")).Excluded, "perm-only: 12 month contract excluded");
+        Check(dev.HardExclude(new JobListing("X","1","Software Engineer","Co","Sydney","u", Summary: "Employment type: Contract. Build APIs.")).Excluded, "perm-only: ATS contract type excluded");
+        Check(dev.HardExclude(new JobListing("X","1","Developer","Co","Sydney","u", Summary: "This is a fixed-term role until June.")).Excluded, "perm-only: fixed-term text excluded");
+        Check(!dev.HardExclude(new JobListing("X","1","Junior Developer","Co","Sydney","u", Summary: "Employment type: Full-time. Work on smart contracts.")).Excluded, "perm-only: full-time kept, 'smart contracts' ok");
+        Check(!dev.HardExclude(L("Junior Developer")).Excluded, "perm-only: unstated assumed permanent");
+        Check(!intern.HardExclude(L("Software Engineering Intern - 12 weeks")).Excluded, "internships can be fixed-term");
         Check(dev.Tag(new JobListing("X", "1", "Junior C# Developer", "Co", "Sydney", "u")) != null, "dev: .NET tag");
     }
 

@@ -157,9 +157,10 @@ public sealed class AtsDirectorySource(string name, string ats, IEnumerable<(str
                     var workplace = SourceHelpers.Str(j?["workplaceType"]);
                     if (workplace.Equals("remote", StringComparison.OrdinalIgnoreCase)) loc += " (remote)";
                     var created = long.TryParse(SourceHelpers.Str(j?["createdAt"]), out var ms) ? DateTimeOffset.FromUnixTimeMilliseconds(ms) : (DateTimeOffset?)null;
+                    var commitment = SourceHelpers.Str(j?["categories"]?["commitment"]);
                     yield return new JobListing(Name, $"{slug}-{SourceHelpers.Str(j?["id"])}", SourceHelpers.Str(j?["text"]), company,
                         loc, SourceHelpers.Str(j?["hostedUrl"]), created,
-                        Summary: SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"])));
+                        Summary: SourceHelpers.WithEmploymentType(commitment, SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"]))));
                 }
                 break;
             case "ashby":
@@ -169,7 +170,8 @@ public sealed class AtsDirectorySource(string name, string ats, IEnumerable<(str
                     if (SourceHelpers.Str(j?["isRemote"]) == "true") loc += " (remote)";
                     yield return new JobListing(Name, $"{slug}-{SourceHelpers.Str(j?["id"])}", SourceHelpers.Str(j?["title"]), company,
                         loc, SourceHelpers.Str(j?["jobUrl"]), SourceHelpers.Date(j?["publishedAt"]),
-                        Summary: SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"])));
+                        Summary: SourceHelpers.WithEmploymentType(SourceHelpers.Str(j?["employmentType"]),
+                            SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"]))));
                 }
                 break;
         }
