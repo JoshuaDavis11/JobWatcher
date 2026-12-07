@@ -93,6 +93,18 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
             else candidates.Add(l);
         }
 
+        // Clear-cut cases are decided by code so results don't change from run to run; only the rest go to the AI.
+        foreach (var l in candidates.ToList())
+        {
+            if (rules.Decide(l) is not { } dec) continue;
+            // A "yes" still needs the AI when the location is uncertain (e.g. remote: is it open to Australia?).
+            if (dec.Relevant && rules.Location(l) != LocationVerdict.Yes) continue;
+            state.Jobs[l.Key].Relevant = dec.Relevant;
+            state.Jobs[l.Key].RelevanceReason = dec.Reason;
+            candidates.Remove(l);
+            if (!dec.Relevant) Console.WriteLine($"[{feed.Key}] rejected (experience): {l.Title} ({l.Company}) - {dec.Reason}");
+        }
+
         var aiNote = "";
         if (candidates.Count > 0)
         {

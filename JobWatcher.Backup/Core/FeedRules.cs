@@ -25,6 +25,9 @@ public interface IFeedRules
 
     /// <summary>Checks an AI "relevant" decision against the job text; returns a rejection reason if the evidence doesn't hold up.</summary>
     string? RejectUnsupportedAi(JobListing job, string reason) => null;
+
+    /// <summary>Clear-cut cases decided by code (consistent run to run); null = ask the AI.</summary>
+    (bool Relevant, string Reason)? Decide(JobListing job) => null;
 }
 
 /// <summary>Backup-career feed: IT-side data centre / network / telecoms roles. Wraps the original rules unchanged.</summary>
@@ -44,7 +47,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 5;
+    public int ProfileVersion => 6;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -190,6 +193,25 @@ public sealed class DevRules(bool internships) : IFeedRules
 
     public string? Tag(JobListing job) =>
         DotNetWords.IsMatch(job.Title + " " + job.Summary) ? "🟣 .NET / C#" : null;
+
+    // "2+ years of experience", "1-2 years' commercial experience", "at least 3 years experience", "3 yrs exp"
+    private static readonly Regex ExperienceAsk = new(
+        @"(?<min>\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*(?<max>\d{1,2})\s*\+?\s*)?(?:years?|yrs)['’]?\s+(?:of\s+)?(?:[\w/.+#-]+\s+){0,5}?(?:experience|exp\b)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    public (bool Relevant, string Reason)? Decide(JobListing job)
+    {
+        if (EntryWords.IsMatch(job.Title) || (internships && InternWords.IsMatch(job.Title)))
+            return (true, "title: " + (EntryWords.Match(job.Title) is { Success: true } e ? e.Value : InternWords.Match(job.Title).Value));
+        if (internships) return null;
+        var asks = ExperienceAsk.Matches(job.Summary).Select(x => (Min: int.Parse(x.Groups["min"].Value), Text: x.Value))
+            .Where(x => x.Min is > 0 and <= 15).ToList();
+        if (asks.Count == 0) return null;
+        var lowest = asks.MinBy(x => x.Min);
+        return lowest.Min <= 3
+            ? (true, $"asks: \"{lowest.Text.Trim()}\"")
+            : (false, $"asks more than 3 years: \"{lowest.Text.Trim()}\"");
+    }
 
     private static string Norm(string s) => Regex.Replace(s.ToLowerInvariant(), @"[^a-z0-9+]+", " ").Trim();
 

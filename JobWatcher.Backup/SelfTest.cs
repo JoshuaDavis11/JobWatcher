@@ -183,6 +183,13 @@ public static class SelfTest
         Check(!dev.HardExclude(new JobListing("X","1","Junior Developer","Co","Sydney","u", Summary: "Employment type: Full-time. Work on smart contracts.")).Excluded, "perm-only: full-time kept, 'smart contracts' ok");
         Check(!dev.HardExclude(L("Junior Developer")).Excluded, "perm-only: unstated assumed permanent");
         Check(!intern.HardExclude(L("Software Engineering Intern - 12 weeks")).Excluded, "internships can be fixed-term");
+        JobListing S(string title, string summary) => new("X", "1", title, "Co", "Sydney", "u", Summary: summary);
+        Check(dev.Decide(S("Site Reliability Engineer", "You have 2+ years of experience with Linux."))?.Relevant == true, "decide: 2+ years in");
+        Check(dev.Decide(S("Software Engineer", "Requires 1-2 years' commercial experience in C#."))?.Relevant == true, "decide: 1-2 years in");
+        Check(dev.Decide(S("Software Engineer", "5+ years of professional software development experience."))?.Relevant == false, "decide: 5+ years out");
+        Check(dev.Decide(S("Software Engineer", "We've been in business for 10 years. Great culture.")) == null, "decide: company age ignored");
+        Check(dev.Decide(S("Graduate Developer", "anything"))?.Relevant == true, "decide: graduate title in");
+        Check(dev.Decide(S("Backend Engineer", "Build APIs in Go.")) == null, "decide: unclear goes to AI");
         Check(dev.Tag(new JobListing("X", "1", "Junior C# Developer", "Co", "Sydney", "u")) != null, "dev: .NET tag");
     }
 
