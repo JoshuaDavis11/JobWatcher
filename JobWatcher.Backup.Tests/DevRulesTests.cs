@@ -272,6 +272,54 @@ public class DevRulesTests
         Assert.True(_dev.HardExclude(job).Excluded);
     }
 
+    // --- ProfileVersion 9: "AI" only in AI engineer/developer; more guard words (real SEEK dry-run titles) ---
+
+    [Fact]
+    public void AiBusinessAnalystHardExcluded()
+    {
+        const string title = "AI Business Analyst & Data Associate";
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.True(_dev.HardExclude(job).Excluded); // business analyst rule, no software word to override it
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+    }
+
+    [Theory]
+    [InlineData("Digital Communications Graduate")]
+    [InlineData("Digital Media Graduate Program")]
+    [InlineData("Technology Finance Graduate Program")]
+    [InlineData("Digital Design Graduate")]
+    [InlineData("People & Technology Graduate Program")]
+    public void NonSoftwareDigitalStreamsNotKeptByTitle(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Engineer")]
+    [InlineData("AI & Automation Engineer Associate")]
+    [InlineData("Junior AI Developer")]
+    [InlineData("Sydney Water Graduate Program 2027 – Digital & Information Technology")]
+    [InlineData("ICT Graduate")]
+    [InlineData("Digital & Technology Graduate Intake")]
+    public void SoftwareAndTechProgramTitlesStillKept(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Specialist", false)]
+    [InlineData("AI Graduate", false)]
+    [InlineData("Graduate AI/ML Engineer", true)] // still kept: "ml" is a software word
+    [InlineData("Graduate Ai Engineer", true)]    // case-insensitive
+    public void AiAloneIsNotASoftwareWord(string title, bool software) =>
+        Assert.Equal(software, DevRules.IsSoftwareTitle(title));
+
     private void AssertKeptByTitle(string title)
     {
         var job = Listing(title);
