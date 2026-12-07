@@ -57,6 +57,9 @@ public sealed class WatcherState
     public int Version { get; set; } = 1;
     public DateTimeOffset? LastRun { get; set; }
     public DateTimeOffset? LastDigest { get; set; }
+
+    /// <summary>GeminiClassifier.ProfileVersion used for the saved relevance decisions.</summary>
+    public int ClassifierVersion { get; set; } = 1;
     public Dictionary<string, TrackedJob> Jobs { get; set; } = new();
     public Dictionary<string, SourceHealth> Sources { get; set; } = new();
 }

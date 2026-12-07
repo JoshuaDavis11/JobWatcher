@@ -81,6 +81,22 @@ foreach (var r in results)
     }
 }
 
+// 0. If the relevance rules changed since the saved decisions, re-check every open listing once.
+//    Listings that only now match get posted (as "now matches your filters"); ones that stop matching drop out quietly.
+var previouslyRelevant = new Dictionary<string, bool>();
+var reclassifying = !isNewState && state.ClassifierVersion != GeminiClassifier.ProfileVersion;
+if (reclassifying)
+{
+    Console.WriteLine($"Relevance rules changed (v{state.ClassifierVersion} -> v{GeminiClassifier.ProfileVersion}); re-checking open listings.");
+    foreach (var t in state.Jobs.Values)
+    {
+        previouslyRelevant[t.Listing.Key] = t.Relevant == true;
+        if (t.Status == JobStatus.Open) t.Relevant = null;
+        else (t.Relevant, t.RelevanceReason) = Filters.StrictRule(t.Listing) is var r && Filters.InSydneyArea(t.Listing) ? (r.Relevant, r.Reason) : (false, "outside Sydney area");
+    }
+}
+state.ClassifierVersion = GeminiClassifier.ProfileVersion;
+
 // 1. Record what we saw; get listings that still need a relevance decision.
 var unclassified = Tracker.RecordSightings(state, results, now);
 
@@ -131,6 +147,16 @@ if (candidates.Count > 0)
 // 4. Diff against memory.
 var (changes, newlyClosed) = Tracker.Apply(state, results, now, firstRun: isNewState);
 
+// Listings that were already open but only match after a rules change.
+var nowMatching = reclassifying
+    ? state.Jobs.Values.Where(t => t.Status == JobStatus.Open && t.Relevant == true && t.FirstSeen != now &&
+                                   previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && !was).ToList()
+    : [];
+foreach (var t in nowMatching) { t.LastChange = ChangeKind.New; t.LastChangeAt = now; }
+var droppedCount = reclassifying
+    ? state.Jobs.Values.Count(t => t.Relevant == false && previouslyRelevant.TryGetValue(t.Listing.Key, out var was) && was)
+    : 0;
+
 // 5. Post to Discord.
 var embeds = new List<JsonObject>();
 foreach (var c in changes.OrderBy(c => c.Kind))
@@ -158,6 +184,15 @@ else if (embeds.Count > 0)
 {
     await discord.PostAsync($"**{embeds.Count}** new backup-career listing(s)" + (aiNote.Length > 0 ? $" · _{aiNote}_" : ""),
         embeds, cts.Token);
+}
+
+if (reclassifying && (nowMatching.Count > 0 || droppedCount > 0))
+{
+    await discord.PostAsync(
+        $"🔧 **Filters updated.** Re-checked everything that's open: {droppedCount} listing(s) no longer match and were dropped" +
+        (nowMatching.Count > 0 ? $", {nowMatching.Count} now match:" : "."),
+        nowMatching.Select(t => DiscordNotifier.JobEmbed(t, "🆕", DiscordNotifier.Green, "Already open; matches your updated filters.")).ToList(),
+        cts.Token);
 }
 
 if (healthAlerts.Count > 0)

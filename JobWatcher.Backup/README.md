@@ -2,8 +2,14 @@
 
 A small console app that watches employers' careers sites for **backup-career** roles and posts them to Discord:
 
-- Data centre trainee / technician / entry-level roles in Sydney (AWS, Oracle, NEXTDC, Equinix, CDC, Datacom)
-- Sydney Trains / Transport for NSW apprenticeships and traineeships (e.g. the Telecommunications / OT apprenticeship)
+- **IT-side** entry-level / trainee roles in Sydney: data centre IT technicians, remote hands, server and network setup,
+  cabling, junior infrastructure, and hands-on (not phone-based) IT support (AWS, Oracle, NEXTDC, Equinix, CDC, Datacom)
+- Sydney Trains / Transport for NSW Telecommunications / OT apprenticeships and traineeships
+
+Not wanted (filtered out): data centre **facilities** roles (power, cooling, HVAC, electrical, mechanical; e.g.
+"Engineering Operations", "Critical Environment"), other trades, phone helpdesks, physical security, logistics,
+software developer and senior roles. The rules live in `Core/GeminiClassifier.cs` (AI) and `Core/Filters.cs`
+(keyword fallback). When you change the AI rules, bump `ProfileVersion` and the next run re-checks every open listing.
 
 It runs on **GitHub Actions** (free), so it doesn't need your PC on. It is separate from the main `JobWatcher`
 worker project and doesn't touch it.
