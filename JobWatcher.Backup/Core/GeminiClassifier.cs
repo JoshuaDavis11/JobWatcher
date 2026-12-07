@@ -8,12 +8,10 @@ namespace JobWatcher.Backup.Core;
 /// This is what handles odd wording ("DC Ops Associate", "Remote Hands Tech", ...).
 /// If the API key is missing or the call fails, callers fall back to Filters.StrictRule.
 /// </summary>
-public sealed class GeminiClassifier(HttpClient http, string apiKey, string model)
+public sealed class GeminiClassifier(HttpClient http, string apiKey, string model, string profile)
 {
-    /// <summary>Bump when the profile below changes: the watcher then re-checks every open listing once.</summary>
-    public const int ProfileVersion = 6;
-
-    private const string Profile = """
+    /// <summary>AI instructions for the backup-career feed (version lives in BackupRules.ProfileVersion).</summary>
+    public const string BackupProfile = """
         The candidate is a computing science graduate in Sydney, Australia (graduating mid-2027) with a TAFE
         IT diploma and junior .NET developer experience. These are BACKUP career options for him. He wants
         ENTRY-LEVEL or trainee roles on the IT SIDE: setting up and fixing servers, networks and IT equipment,
@@ -47,8 +45,9 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
         - LOCATION: the job must be in Sydney / Greater Sydney within about 1 hour's drive of Voyager Point (south-west
           Sydney, near Liverpool). NOT Wollongong / Illawarra, Central Coast, Newcastle, Blue Mountains beyond ~1 hour,
           regional NSW or other states. National programs or "various locations" that may include Sydney are OK.
-        Borderline cases (e.g. IT technician roles saying "1-2 years preferred" or "training provided")
-        SHOULD be marked relevant, with the caveat in the reason.
+        EXPERIENCE: entry-level ads often still ask for "1-2 years", "2+ years" or "1-3 years". The candidate has
+        prior professional IT/developer experience, so asks of up to about 3 years ARE relevant; start the reason
+        with the ask, e.g. "asks 2+ yrs: ...". Only 4+ years or senior/lead level is NOT relevant.
         """;
 
     /// <summary>
@@ -96,10 +95,10 @@ public sealed class GeminiClassifier(HttpClient http, string apiKey, string mode
                 items.Add(new JsonObject
                 {
                     ["key"] = j.Key, ["title"] = j.Title, ["company"] = j.Company,
-                    ["location"] = j.Location, ["summary"] = j.Summary.Length > 500 ? j.Summary[..500] : j.Summary
+                    ["location"] = j.Location, ["summary"] = j.Summary.Length > 900 ? j.Summary[..900] : j.Summary
                 });
 
-            var prompt = Profile + "\n\nFor each job below decide if it is relevant. Respond ONLY with a JSON array of " +
+            var prompt = profile + "\n\nFor each job below decide if it is relevant. Respond ONLY with a JSON array of " +
                          "objects {\"key\": string, \"relevant\": boolean, \"reason\": string (max 15 words)}, one per job.\n\nJobs:\n" +
                          items.ToJsonString();
 

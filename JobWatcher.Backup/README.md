@@ -1,5 +1,30 @@
 # JobWatcher.Backup
 
+> Now runs **three feeds**, each posting to its own Discord channel (see "Feeds" below). The name stayed
+> `JobWatcher.Backup` because the backup-careers feed came first.
+
+## Feeds
+
+| Feed | Channel secret | What it posts | Sources |
+|---|---|---|---|
+| Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | AWS, Oracle, TfNSW, NEXTDC, CDC, Datacom, Equinix |
+| Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | Adzuna, Jooble, Greenhouse/Lever/Ashby boards of ~120 tech companies, AWS, TfNSW, Oracle, Datacom, NEXTDC, Equinix |
+| Internships | `DISCORD_WEBHOOK_INTERNSHIPS` | Software / dev internships and vacation programs | same as dev jobs |
+
+A feed only runs once its webhook secret is set. Location for the dev feeds: Greater Sydney within ~1 hour of
+Voyager Point, or fully remote in Australia. The same job found via two sources (e.g. Adzuna and the company's
+board) is posted once.
+
+Optional source keys (feeds work without them, with less coverage):
+- `ADZUNA_APP_ID` / `ADZUNA_APP_KEY`: <https://developer.adzuna.com> (Australian index). Note: as of Dec 2026 new keys only get 25 test calls and real use needs a paid plan, so this is off unless you choose to pay.
+- `JOOBLE_API_KEY`: free on request at <https://jooble.org/api/about>
+
+Small companies that only advertise on SEEK can't be covered legitimately (SEEK's terms prohibit automated
+collection). Use SEEK's own saved-search alerts for those.
+
+---
+
+
 A small console app that watches employers' careers sites for **backup-career** roles and posts them to Discord:
 
 - **IT-side** entry-level / trainee roles in Sydney: data centre IT technicians, remote hands, server and network setup,

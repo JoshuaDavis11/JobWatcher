@@ -7,7 +7,7 @@ namespace JobWatcher.Backup;
 /// <summary>Weekly Sunday summary so nothing gets missed.</summary>
 public static class Digest
 {
-    public static async Task PostAsync(WatcherState state, DiscordNotifier discord, DateTimeOffset now, TimeZoneInfo tz, CancellationToken ct)
+    public static async Task PostAsync(WatcherState state, DiscordNotifier discord, string feedName, DateTimeOffset now, TimeZoneInfo tz, CancellationToken ct)
     {
         var weekAgo = now.AddDays(-7);
         var relevant = state.Jobs.Values.Where(j => j.Relevant == true).ToList();
@@ -34,7 +34,7 @@ public static class Digest
                 string.Join("\n", broken.Select(b => $"**{b.Key}**: failing for {b.Value.ConsecutiveFailures} run(s)")), DiscordNotifier.Red));
 
         var local = TimeZoneInfo.ConvertTime(now, tz);
-        await discord.PostAsync($"📋 **Weekly backup-jobs summary** · week ending {local:ddd d MMM yyyy}", embeds, ct);
+        await discord.PostAsync($"📋 **Weekly summary: {feedName}** · week ending {local:ddd d MMM yyyy}", embeds, ct);
     }
 
     private static JsonObject Section(string title, List<TrackedJob> jobs, int colour, TimeZoneInfo tz, bool showClose = false)

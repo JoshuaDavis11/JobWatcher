@@ -8,9 +8,9 @@ namespace JobWatcher.Backup.Sources;
 /// Catches apprenticeship and traineeship intakes, e.g. the Sydney Trains
 /// Telecommunications (OT) apprenticeship.
 /// </summary>
-public sealed class TransportNswSource(IEnumerable<string> keywords) : IJobSource
+public sealed class TransportNswSource(IEnumerable<string> keywords, string name = "TfNSW") : IJobSource
 {
-    public string Name => "TfNSW";
+    public string Name => name;
 
     public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
     {
@@ -49,7 +49,7 @@ public sealed class TransportNswSource(IEnumerable<string> keywords) : IJobSourc
                     Url: link,
                     PostedAt: SourceHelpers.Date(item.Element("pubDate")?.Value),
                     ClosesAt: ClosingDate(description),
-                    Summary: SourceHelpers.StripHtml(description));
+                    Summary: SourceHelpers.Evidence(description));
             }
             await SourceHelpers.Pause(ct);
         }

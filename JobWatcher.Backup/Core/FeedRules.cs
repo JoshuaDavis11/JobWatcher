@@ -1,0 +1,248 @@
+using System.Text.RegularExpressions;
+
+namespace JobWatcher.Backup.Core;
+
+/// <summary>Everything that differs between feeds' relevance decisions.</summary>
+public interface IFeedRules
+{
+    /// <summary>Bump when Profile or rules change: the next run re-checks every open listing once.</summary>
+    int ProfileVersion { get; }
+
+    /// <summary>Instructions for the AI relevance check.</summary>
+    string Profile { get; }
+
+    LocationVerdict Location(JobListing job);
+    bool PossiblyRelevant(JobListing job);
+
+    /// <summary>Used when the AI check is unavailable.</summary>
+    (bool Relevant, string Reason) Fallback(JobListing job);
+
+    /// <summary>Applied after the AI too; always wins.</summary>
+    (bool Excluded, string Reason) HardExclude(JobListing job);
+
+    /// <summary>Optional label shown on the Discord post (e.g. ".NET").</summary>
+    string? Tag(JobListing job);
+
+    /// <summary>Checks an AI "relevant" decision against the job text; returns a rejection reason if the evidence doesn't hold up.</summary>
+    string? RejectUnsupportedAi(JobListing job, string reason) => null;
+
+    /// <summary>Clear-cut cases decided by code (consistent run to run); null = ask the AI.</summary>
+    (bool Relevant, string Reason)? Decide(JobListing job) => null;
+}
+
+/// <summary>Backup-career feed: IT-side data centre / network / telecoms roles. Wraps the original rules unchanged.</summary>
+public sealed class BackupRules : IFeedRules
+{
+    public int ProfileVersion => 7;
+
+    public string Profile => GeminiClassifier.BackupProfile;
+
+    public LocationVerdict Location(JobListing job) => Filters.SydneyVerdict(job);
+    public bool PossiblyRelevant(JobListing job) => Filters.LooksPossiblyRelevant(job);
+    public (bool Relevant, string Reason) Fallback(JobListing job) => Filters.StrictRule(job);
+    public (bool Excluded, string Reason) HardExclude(JobListing job) => Filters.HardExclude(job);
+    public string? Tag(JobListing job) => null;
+}
+
+/// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
+public sealed class DevRules(bool internships) : IFeedRules
+{
+    public int ProfileVersion => 7;
+
+    private const string Candidate = """
+        The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
+        IT diploma and junior developer experience: C#/.NET (ASP.NET Core), SQL, JavaScript/TypeScript, and Zoho
+        internal tooling.
+        """;
+
+    private const string LocationRule = """
+        LOCATION: the job must be in Greater Sydney within about 1 hour's drive of Voyager Point (south-west Sydney,
+        near Liverpool), OR fully remote and open to people living in Australia. NOT Wollongong / Illawarra, Central
+        Coast, Newcastle, regional NSW, other states (unless fully remote) or overseas.
+        """;
+
+    public string Profile => internships
+        ? Candidate + """
+
+          RELEVANT: software engineering / developer internships, vacation or summer programs, industry placements
+          and similar student programs in software, web, mobile, cloud/DevOps or general technology streams that
+          include programming. Any company size.
+          NOT RELEVANT: graduate (full-time) roles and regular jobs (separate feed), non-software internships
+          (marketing, finance, HR, sales, design-only, mechanical/civil/electrical engineering), senior roles.
+          """ + LocationRule
+        : Candidate + """
+
+          RELEVANT: graduate programs and junior / entry-level / associate software developer or engineer roles in
+          any stack (backend, frontend, full stack, web, mobile, .NET, Java, Python, Node, cloud/DevOps, QA/test
+          automation), including roles asking for 0-2 years' experience, at companies of any size (small and
+          medium companies are just as wanted as big ones). Graduate technology programs that include a software
+          engineering stream count.
+          PERMANENT FULL-TIME ONLY: contract, contractor, temporary, fixed-term (e.g. "12-month"), maternity/parental
+          cover, casual, part-time or day-rate roles are NOT relevant. If the ad doesn't say, assume permanent
+          full-time (that's normal in Australia). Graduate programs count as full-time.
+          NOT RELEVANT: internships and vacation programs (separate feed), senior / lead / staff / principal /
+          manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
+          IT helpdesk, hardware technicians, data entry, project/product management, pure design).
+          EXPERIENCE: graduate and junior ads in Australia often still ask for "1-2 years", "2+ years" or "1-3 years";
+          those ARE relevant (asks of up to 2 years, including "2+ years" and ranges starting at 1 or 2).
+          NOT relevant: asks of 3+ years, "a few years", or senior / lead / staff / principal level.
+          EVIDENCE IS REQUIRED. When you mark a job relevant, the reason MUST start with one of:
+            title: <word>          when the title itself says graduate / junior / entry / associate / intern
+            asks: "<exact quote>"  an exact short quote stating HOW MUCH experience is asked, e.g. asks: "1-2 years"
+                                   (a quote without an amount, like "professional experience", does not count)
+            junior: "<exact quote>" an exact short quote showing it suits juniors, e.g. junior: "graduates welcome"
+          Quotes must be copied exactly from the job text. If you cannot find such evidence (e.g. a plain
+          "Software Engineer" title with no experience info), mark it NOT relevant. Support / helpdesk / customer
+          support engineer roles are NOT relevant.
+          """ + LocationRule;
+
+    private static readonly Regex DevWords = new(
+        @"develop|engineer|software|programmer|coder|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
+        @"\bjava\b|python|typescript|javascript|react|angular|\bnode\b|mobile|\bios\b|android|devops|cloud|platform|" +
+        @"\bsre\b|automation|\bqa\b|test|technology|\bit\b|graduate program|tech",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex InternWords = new(
+        @"\bintern\b|internship|vacation|summer\s+(program|intern|associate)|work\s+experience|industry\s+placement|" +
+        @"placement\s+program|winter\s+(program|intern)|clerkship|co-?op\b|student\s+program|penultimate",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex EntryWords = new(
+        @"junior|\bjnr\b|graduate|\bgrad\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex SeniorWords = new(
+        @"\b(senior|snr\.?|sr\.?|lead|principal|staff|manager|director|head|chief|architect|expert|vp|president|" +
+        @"level\s+[3-9]|iii|iv)\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex NonSoftwareWords = new(
+        @"\b(hardware\s+engineer|support\s+(engineer|specialist|analyst)|customer\s+support|help\s*desk|service\s+desk|technical\s+support|" +
+        @"sales|account\s+(manager|executive)|recruit|marketing|finance|accountant|payroll|legal|lawyer|" +
+        @"customer\s+(success|service)|business\s+development|nurse|teacher|driver|electrician|mechanic|civil|" +
+        @"structural|mechanical|chemical|mining|retail|hospitality|warehouse)\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    // Not permanent full-time. Checked on the title and on the employment type / ad text.
+    private static readonly Regex ContractTitle = new(
+        @"\bcontract(or)?\b|\btemp(orary)?\b|fixed[\s-]?term|\b\d+\s*(-|–)?\s*months?\b|maternity|parental\s+leave|" +
+        @"\bcasual\b|part[\s-]?time|\bfreelance\b|day\s+rate|daily\s+rate|\bsecondment\b|\bftc\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex ContractEmploymentType = new(
+        @"employment\s+type:\s*(contract|contractor|temporary|temp|part[\s-]?time|casual|fixed[\s-]?term|freelance|seasonal)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex ContractText = new(
+        @"fixed[\s-]?term|\b\d+\s*(-|–)?\s*month\s+(contract|role|position|assignment)|contract\s+(role|position|basis|opportunity)|" +
+        @"initial\s+\d+\s*(-|–)?\s*month|temporary\s+(role|position|opportunity|assignment)|daily\s+rate|day\s+rate|" +
+        @"\bper\s+day\b|maternity\s+(leave\s+)?cover|parental\s+leave\s+cover|casual\s+(role|position)|part[\s-]?time\s+(role|position)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    /// <summary>Why a dev role isn't permanent full-time, or null if nothing says so (assumed permanent).</summary>
+    public static string? NotPermanentReason(JobListing job)
+    {
+        if (ContractTitle.IsMatch(job.Title)) return "contract / temporary / part-time (title)";
+        if (ContractEmploymentType.IsMatch(job.Summary)) return "contract / temporary / part-time (employment type)";
+        if (ContractText.IsMatch(job.Summary)) return "contract / temporary / part-time (ad text)";
+        return null;
+    }
+
+    private static readonly Regex DotNetWords = new(@"c#|\.net\b|dotnet|asp\.net|blazor", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    // Other states / cities named in the title or location (a remote role "for Western AU" isn't open to Sydney).
+    private static readonly Regex OtherState = new(
+        @"western\s+au(stralia)?|\bperth\b|\bvictoria\b|\bmelbourne\b|\bvic\b|queensland|brisbane|\bqld\b|" +
+        @"south\s+australia|adelaide|tasmania|hobart|northern\s+territory|darwin|canberra|new\s+zealand|auckland|wellington",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    public LocationVerdict Location(JobListing job)
+    {
+        var loc = job.Location.ToLowerInvariant();
+        var text = (job.Title + " " + job.Location).ToLowerInvariant();
+        if (OtherState.IsMatch(text) && !Regex.IsMatch(text, @"sydney|\bnsw\b|new south wales")) return LocationVerdict.No;
+        var verdict = Filters.SydneyVerdict(job);
+        if (Regex.IsMatch(text, @"\bremote\b|work from home|\bwfh\b|anywhere"))
+        {
+            // Remote only counts if it's open to Australia; "US - Remote", "Canada-Remote" etc. are out.
+            if (verdict == LocationVerdict.Yes) return LocationVerdict.Yes;
+            return Regex.IsMatch(text, @"australia|\baus?\b|\banz\b|\bapac\b|asia[\s-]?pacific|\bnsw\b|sydney")
+                ? LocationVerdict.Unknown   // AI double-checks
+                : LocationVerdict.No;
+        }
+        if (verdict == LocationVerdict.Yes && Regex.IsMatch(loc.Trim(), @"^(au|aus|australia)$")) return LocationVerdict.Unknown;
+        return verdict;
+    }
+
+    public bool PossiblyRelevant(JobListing job)
+    {
+        var isIntern = InternWords.IsMatch(job.Title);
+        if (internships != isIntern) return false;            // internships go to one feed, jobs to the other
+        return DevWords.IsMatch(job.Title) || (internships && DevWords.IsMatch(job.Summary));
+    }
+
+    public (bool Relevant, string Reason) Fallback(JobListing job)
+    {
+        if (HardExclude(job) is { Excluded: true } hx) return (false, hx.Reason);
+        if (internships) return (true, "keyword rule: tech internship");
+        return EntryWords.IsMatch(job.Title)
+            ? (true, "keyword rule: graduate / junior dev title")
+            : (false, "keyword rule: no graduate/junior signal in title");
+    }
+
+    public (bool Excluded, string Reason) HardExclude(JobListing job)
+    {
+        if (SeniorWords.IsMatch(job.Title)) return (true, "rule: senior/lead title");
+        if (NonSoftwareWords.IsMatch(job.Title)) return (true, "rule: non-software role");
+        if (!internships && InternWords.IsMatch(job.Title)) return (true, "rule: internship (goes to #internships)");
+        if (!internships && NotPermanentReason(job) is { } why) return (true, "rule: " + why);
+        return (false, "");
+    }
+
+    public string? Tag(JobListing job) =>
+        DotNetWords.IsMatch(job.Title + " " + job.Summary) ? "🟣 .NET / C#" : null;
+
+    // "2+ years of experience", "1-2 years' commercial experience", "at least 3 years experience", "3 yrs exp"
+    private static readonly Regex ExperienceAsk = new(
+        @"(?<min>\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*(?<max>\d{1,2})\s*\+?\s*)?(?:years?|yrs)['’]?\s+(?:of\s+)?(?:[\w/.+#-]+\s+){0,5}?(?:experience|exp\b)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    public (bool Relevant, string Reason)? Decide(JobListing job)
+    {
+        if (EntryWords.IsMatch(job.Title) || (internships && InternWords.IsMatch(job.Title)))
+            return (true, "title: " + (EntryWords.Match(job.Title) is { Success: true } e ? e.Value : InternWords.Match(job.Title).Value));
+        if (internships) return null;
+        var asks = ExperienceAsk.Matches(job.Summary).Select(x => (Min: int.Parse(x.Groups["min"].Value), Text: x.Value))
+            .Where(x => x.Min is > 0 and <= 15).ToList();
+        if (asks.Count == 0) return null;
+        var lowest = asks.MinBy(x => x.Min);
+        return lowest.Min <= 2
+            ? (true, $"asks: \"{lowest.Text.Trim()}\"")
+            : (false, $"asks 3+ years: \"{lowest.Text.Trim()}\"");
+    }
+
+    private static string Norm(string s) => Regex.Replace(s.ToLowerInvariant(), @"[^a-z0-9+]+", " ").Trim();
+
+    /// <summary>
+    /// The AI must back up "relevant" with evidence that really appears in the job text, so it can't call a plain
+    /// "Software Engineer" junior on a guess.
+    /// </summary>
+    public string? RejectUnsupportedAi(JobListing job, string reason)
+    {
+        if (EntryWords.IsMatch(job.Title) || (internships && InternWords.IsMatch(job.Title))) return null; // title is evidence
+        var r = reason.StartsWith("AI:", StringComparison.Ordinal) ? reason[3..].Trim() : reason.Trim();
+        var m = Regex.Match(r, "^(asks|junior)\\s*:\\s*[\"“”']([^\"“”']{3,120})[\"“”']", RegexOptions.IgnoreCase);
+        if (!m.Success) return "AI gave no evidence of a junior-level role";
+        var quote = Norm(m.Groups[2].Value);
+        var text = Norm(job.Title + " " + job.Summary);
+        if (quote.Length == 0 || !text.Contains(quote)) return $"AI evidence not found in the ad (\"{m.Groups[2].Value}\")";
+        if (m.Groups[1].Value.Equals("asks", StringComparison.OrdinalIgnoreCase))
+        {
+            // The quoted ask must state an amount of experience, and it must be about 3 years or less.
+            if (!Regex.IsMatch(quote, @"\d|\b(one|two|a|couple)\b.{0,12}\b(year|yr)", RegexOptions.IgnoreCase))
+                return $"AI quote doesn't state how much experience (\"{m.Groups[2].Value}\")";
+            var years = Regex.Matches(quote, @"\d+").Select(x => int.Parse(x.Value)).Where(n => n is > 0 and < 30).ToList();
+            if (years.Count > 0 && years.Min() > 2) return $"asks 3+ years (\"{m.Groups[2].Value}\")";
+        }
+        return null;
+    }
+}

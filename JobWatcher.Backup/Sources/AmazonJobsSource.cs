@@ -7,9 +7,9 @@ namespace JobWatcher.Backup.Sources;
 /// Runs several broad queries because AWS words titles inconsistently
 /// ("Datacenter" vs "Data Center" vs "Data Centre").
 /// </summary>
-public sealed class AmazonJobsSource(IEnumerable<string> queries) : IJobSource
+public sealed class AmazonJobsSource(IEnumerable<string> queries, string name = "AWS") : IJobSource
 {
-    public string Name => "AWS";
+    public string Name => name;
 
     public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
     {
@@ -36,8 +36,10 @@ public sealed class AmazonJobsSource(IEnumerable<string> queries) : IJobSource
                         Location: SourceHelpers.Str(j?["normalized_location"]) is { Length: > 0 } nl ? nl : SourceHelpers.Str(j?["location"]),
                         Url: "https://www.amazon.jobs" + SourceHelpers.Str(j?["job_path"]),
                         PostedAt: SourceHelpers.Date(j?["posted_date"]),
-                        Summary: SourceHelpers.StripHtml(SourceHelpers.Str(j?["description_short"]) + " " +
-                                                         SourceHelpers.Str(j?["basic_qualifications"])));
+                        Summary: SourceHelpers.WithEmploymentType(SourceHelpers.Str(j?["job_schedule_type"]),
+                                 SourceHelpers.Evidence(SourceHelpers.Str(j?["description_short"]) + " Basic qualifications: " +
+                                                         SourceHelpers.Str(j?["basic_qualifications"]) + " Preferred: " +
+                                                         SourceHelpers.Str(j?["preferred_qualifications"]))));
                 }
                 await SourceHelpers.Pause(ct);
                 if (jobs.Count < 50) break;
