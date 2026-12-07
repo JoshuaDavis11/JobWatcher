@@ -187,6 +187,11 @@ public static class SelfTest
         Check(dev.Decide(S("Site Reliability Engineer", "You have 2+ years of experience with Linux."))?.Relevant == true, "decide: 2+ years in");
         Check(dev.Decide(S("Software Engineer", "Requires 1-2 years' commercial experience in C#."))?.Relevant == true, "decide: 1-2 years in");
         Check(dev.Decide(S("Software Engineer", "5+ years of professional software development experience."))?.Relevant == false, "decide: 5+ years out");
+        Check(dev.Decide(S("Software Engineer", "3+ years of software development experience."))?.Relevant == false, "decide: 3+ years out");
+        Check(dev.Decide(S("Software Engineer", "1-3 years of experience with React."))?.Relevant == true, "decide: 1-3 years in");
+        Check(dev.Location(L("t", "US - Remote")) == LocationVerdict.No, "remote US excluded");
+        Check(dev.Location(L("t", "Toronto, Vancouver, Canada-Remote")) == LocationVerdict.No, "remote Canada excluded");
+        Check(dev.Location(L("t", "Remote - Australia")) == LocationVerdict.Unknown, "remote AU to AI");
         Check(dev.Decide(S("Software Engineer", "We've been in business for 10 years. Great culture.")) == null, "decide: company age ignored");
         Check(dev.Decide(S("Graduate Developer", "anything"))?.Relevant == true, "decide: graduate title in");
         Check(dev.Decide(S("Backend Engineer", "Build APIs in Go.")) == null, "decide: unclear goes to AI");

@@ -47,7 +47,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 6;
+    public int ProfileVersion => 7;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -84,8 +84,8 @@ public sealed class DevRules(bool internships) : IFeedRules
           manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
           IT helpdesk, hardware technicians, data entry, project/product management, pure design).
           EXPERIENCE: graduate and junior ads in Australia often still ask for "1-2 years", "2+ years" or "1-3 years";
-          the candidate has prior professional developer experience, so asks of up to about 3 years ARE relevant.
-          NOT relevant: asks of more than 3 years, or senior / lead / staff / principal level.
+          those ARE relevant (asks of up to 2 years, including "2+ years" and ranges starting at 1 or 2).
+          NOT relevant: asks of 3+ years, "a few years", or senior / lead / staff / principal level.
           EVIDENCE IS REQUIRED. When you mark a job relevant, the reason MUST start with one of:
             title: <word>          when the title itself says graduate / junior / entry / associate / intern
             asks: "<exact quote>"  an exact short quote stating HOW MUCH experience is asked, e.g. asks: "1-2 years"
@@ -118,7 +118,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex NonSoftwareWords = new(
-        @"\b(support\s+(engineer|specialist|analyst)|customer\s+support|help\s*desk|service\s+desk|technical\s+support|" +
+        @"\b(hardware\s+engineer|support\s+(engineer|specialist|analyst)|customer\s+support|help\s*desk|service\s+desk|technical\s+support|" +
         @"sales|account\s+(manager|executive)|recruit|marketing|finance|accountant|payroll|legal|lawyer|" +
         @"customer\s+(success|service)|business\s+development|nurse|teacher|driver|electrician|mechanic|civil|" +
         @"structural|mechanical|chemical|mining|retail|hospitality|warehouse)\b",
@@ -161,7 +161,14 @@ public sealed class DevRules(bool internships) : IFeedRules
         var text = (job.Title + " " + job.Location).ToLowerInvariant();
         if (OtherState.IsMatch(text) && !Regex.IsMatch(text, @"sydney|\bnsw\b|new south wales")) return LocationVerdict.No;
         var verdict = Filters.SydneyVerdict(job);
-        if (Regex.IsMatch(text, @"\bremote\b|work from home|\bwfh\b|anywhere")) return LocationVerdict.Unknown; // AI checks it's AU-remote
+        if (Regex.IsMatch(text, @"\bremote\b|work from home|\bwfh\b|anywhere"))
+        {
+            // Remote only counts if it's open to Australia; "US - Remote", "Canada-Remote" etc. are out.
+            if (verdict == LocationVerdict.Yes) return LocationVerdict.Yes;
+            return Regex.IsMatch(text, @"australia|\baus?\b|\banz\b|\bapac\b|asia[\s-]?pacific|\bnsw\b|sydney")
+                ? LocationVerdict.Unknown   // AI double-checks
+                : LocationVerdict.No;
+        }
         if (verdict == LocationVerdict.Yes && Regex.IsMatch(loc.Trim(), @"^(au|aus|australia)$")) return LocationVerdict.Unknown;
         return verdict;
     }
@@ -208,9 +215,9 @@ public sealed class DevRules(bool internships) : IFeedRules
             .Where(x => x.Min is > 0 and <= 15).ToList();
         if (asks.Count == 0) return null;
         var lowest = asks.MinBy(x => x.Min);
-        return lowest.Min <= 3
+        return lowest.Min <= 2
             ? (true, $"asks: \"{lowest.Text.Trim()}\"")
-            : (false, $"asks more than 3 years: \"{lowest.Text.Trim()}\"");
+            : (false, $"asks 3+ years: \"{lowest.Text.Trim()}\"");
     }
 
     private static string Norm(string s) => Regex.Replace(s.ToLowerInvariant(), @"[^a-z0-9+]+", " ").Trim();
@@ -231,10 +238,10 @@ public sealed class DevRules(bool internships) : IFeedRules
         if (m.Groups[1].Value.Equals("asks", StringComparison.OrdinalIgnoreCase))
         {
             // The quoted ask must state an amount of experience, and it must be about 3 years or less.
-            if (!Regex.IsMatch(quote, @"\d|\b(one|two|three|a|few|couple)\b.{0,12}\b(year|yr)", RegexOptions.IgnoreCase))
+            if (!Regex.IsMatch(quote, @"\d|\b(one|two|a|couple)\b.{0,12}\b(year|yr)", RegexOptions.IgnoreCase))
                 return $"AI quote doesn't state how much experience (\"{m.Groups[2].Value}\")";
             var years = Regex.Matches(quote, @"\d+").Select(x => int.Parse(x.Value)).Where(n => n is > 0 and < 30).ToList();
-            if (years.Count > 0 && years.Min() > 3) return $"asks more than 3 years (\"{m.Groups[2].Value}\")";
+            if (years.Count > 0 && years.Min() > 2) return $"asks 3+ years (\"{m.Groups[2].Value}\")";
         }
         return null;
     }
