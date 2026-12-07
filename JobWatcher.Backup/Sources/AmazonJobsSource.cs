@@ -7,9 +7,9 @@ namespace JobWatcher.Backup.Sources;
 /// Runs several broad queries because AWS words titles inconsistently
 /// ("Datacenter" vs "Data Center" vs "Data Centre").
 /// </summary>
-public sealed class AmazonJobsSource(IEnumerable<string> queries) : IJobSource
+public sealed class AmazonJobsSource(IEnumerable<string> queries, string name = "AWS") : IJobSource
 {
-    public string Name => "AWS";
+    public string Name => name;
 
     public async Task<IReadOnlyList<JobListing>> FetchAsync(HttpClient http, CancellationToken ct)
     {

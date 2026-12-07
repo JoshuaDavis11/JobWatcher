@@ -3,7 +3,7 @@ using System.Text.Json.Nodes;
 namespace JobWatcher.Backup.Core;
 
 /// <summary>Posts messages to a Discord channel webhook (embeds, chunked to Discord's limits).</summary>
-public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dryRun)
+public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dryRun, string username = "Backup Job Watcher")
 {
     private const int MaxEmbedsPerMessage = 10;
     private const int MaxCharsPerMessage = 5500; // Discord limit is 6000 across all embeds
@@ -30,7 +30,7 @@ public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dr
         {
             var payload = new JsonObject
             {
-                ["username"] = "Backup Job Watcher",
+                ["username"] = username,
                 ["allowed_mentions"] = new JsonObject { ["parse"] = new JsonArray() },
                 ["embeds"] = new JsonArray(batches[i].Select(e => (JsonNode)e.DeepClone()).ToArray())
             };
@@ -38,7 +38,7 @@ public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dr
 
             if (dryRun || string.IsNullOrWhiteSpace(webhookUrl))
             {
-                Console.WriteLine("---- [dry run] Discord message ----");
+                Console.WriteLine($"---- [dry run] {username} message ----");
                 if (i == 0 && content != null) Console.WriteLine(content);
                 foreach (var e in batches[i])
                     Console.WriteLine($"  [{e["title"]}] {e["url"]}\n    {e["description"]?.ToString().Replace("\n", "\n    ")}");
@@ -62,10 +62,11 @@ public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dr
         }
     }
 
-    public static JsonObject JobEmbed(TrackedJob job, string heading, int colour, string? extra = null)
+    public static JsonObject JobEmbed(TrackedJob job, string heading, int colour, string? extra = null, string? tag = null)
     {
         var l = job.Listing;
         var lines = new List<string> { $"**{l.Company}** · {l.Location}" };
+        if (tag != null) lines.Add(tag);
         if (l.PostedAt is { } p) lines.Add($"Posted {p:d MMM yyyy}");
         if (l.ClosesAt is { } c) lines.Add($"⏰ Closes **{c:d MMM yyyy}**");
         if (!string.IsNullOrWhiteSpace(job.RelevanceReason)) lines.Add($"_{job.RelevanceReason}_");
@@ -77,7 +78,7 @@ public sealed class DiscordNotifier(HttpClient http, string? webhookUrl, bool dr
             ["url"] = l.Url,
             ["description"] = Truncate(string.Join("\n", lines), 1000),
             ["color"] = colour,
-            ["footer"] = new JsonObject { ["text"] = $"{l.Source} · id {l.Id}" }
+            ["footer"] = new JsonObject { ["text"] = l.Source == "Adzuna" ? $"Jobs by Adzuna · id {l.Id}" : $"{l.Source} · id {l.Id}" }
         };
     }
 

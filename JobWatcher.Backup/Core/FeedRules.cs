@@ -1,0 +1,146 @@
+using System.Text.RegularExpressions;
+
+namespace JobWatcher.Backup.Core;
+
+/// <summary>Everything that differs between feeds' relevance decisions.</summary>
+public interface IFeedRules
+{
+    /// <summary>Bump when Profile or rules change: the next run re-checks every open listing once.</summary>
+    int ProfileVersion { get; }
+
+    /// <summary>Instructions for the AI relevance check.</summary>
+    string Profile { get; }
+
+    LocationVerdict Location(JobListing job);
+    bool PossiblyRelevant(JobListing job);
+
+    /// <summary>Used when the AI check is unavailable.</summary>
+    (bool Relevant, string Reason) Fallback(JobListing job);
+
+    /// <summary>Applied after the AI too; always wins.</summary>
+    (bool Excluded, string Reason) HardExclude(JobListing job);
+
+    /// <summary>Optional label shown on the Discord post (e.g. ".NET").</summary>
+    string? Tag(JobListing job);
+}
+
+/// <summary>Backup-career feed: IT-side data centre / network / telecoms roles. Wraps the original rules unchanged.</summary>
+public sealed class BackupRules : IFeedRules
+{
+    public int ProfileVersion => 6;   // keep in step with the value already saved in backup-jobs.json
+
+    public string Profile => GeminiClassifier.BackupProfile;
+
+    public LocationVerdict Location(JobListing job) => Filters.SydneyVerdict(job);
+    public bool PossiblyRelevant(JobListing job) => Filters.LooksPossiblyRelevant(job);
+    public (bool Relevant, string Reason) Fallback(JobListing job) => Filters.StrictRule(job);
+    public (bool Excluded, string Reason) HardExclude(JobListing job) => Filters.HardExclude(job);
+    public string? Tag(JobListing job) => null;
+}
+
+/// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
+public sealed class DevRules(bool internships) : IFeedRules
+{
+    public int ProfileVersion => 1;
+
+    private const string Candidate = """
+        The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
+        IT diploma and junior developer experience: C#/.NET (ASP.NET Core), SQL, JavaScript/TypeScript, and Zoho
+        internal tooling.
+        """;
+
+    private const string LocationRule = """
+        LOCATION: the job must be in Greater Sydney within about 1 hour's drive of Voyager Point (south-west Sydney,
+        near Liverpool), OR fully remote and open to people living in Australia. NOT Wollongong / Illawarra, Central
+        Coast, Newcastle, regional NSW, other states (unless fully remote) or overseas.
+        """;
+
+    public string Profile => internships
+        ? Candidate + """
+
+          RELEVANT: software engineering / developer internships, vacation or summer programs, industry placements
+          and similar student programs in software, web, mobile, cloud/DevOps or general technology streams that
+          include programming. Any company size.
+          NOT RELEVANT: graduate (full-time) roles and regular jobs (separate feed), non-software internships
+          (marketing, finance, HR, sales, design-only, mechanical/civil/electrical engineering), senior roles.
+          """ + LocationRule
+        : Candidate + """
+
+          RELEVANT: graduate programs and junior / entry-level / associate software developer or engineer roles in
+          any stack (backend, frontend, full stack, web, mobile, .NET, Java, Python, Node, cloud/DevOps, QA/test
+          automation), including roles asking for 0-2 years' experience, at companies of any size (small and
+          medium companies are just as wanted as big ones). Graduate technology programs that include a software
+          engineering stream count.
+          NOT RELEVANT: internships and vacation programs (separate feed), senior / lead / staff / principal /
+          manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
+          IT helpdesk, hardware technicians, data entry, project/product management, pure design).
+          Borderline cases (e.g. "1-3 years" or mid-level roles that say juniors are welcome) SHOULD be marked
+          relevant with the caveat in the reason.
+          """ + LocationRule;
+
+    private static readonly Regex DevWords = new(
+        @"develop|engineer|software|programmer|coder|full[\s-]?stack|front[\s-]?end|back[\s-]?end|\bweb\b|\.net|c#|" +
+        @"\bjava\b|python|typescript|javascript|react|angular|\bnode\b|mobile|\bios\b|android|devops|cloud|platform|" +
+        @"\bsre\b|automation|\bqa\b|test|technology|\bit\b|graduate program|tech",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex InternWords = new(
+        @"\bintern\b|internship|vacation|summer\s+(program|intern|associate)|work\s+experience|industry\s+placement|" +
+        @"placement\s+program|winter\s+(program|intern)|clerkship|co-?op\b|student\s+program|penultimate",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex EntryWords = new(
+        @"junior|\bjnr\b|graduate|\bgrad\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex SeniorWords = new(
+        @"\b(senior|snr\.?|sr\.?|lead|principal|staff|manager|director|head|chief|architect|expert|vp|president|" +
+        @"level\s+[3-9]|iii|iv)\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex NonSoftwareWords = new(
+        @"\b(sales|account\s+(manager|executive)|recruit|marketing|finance|accountant|payroll|legal|lawyer|" +
+        @"customer\s+(success|service)|business\s+development|nurse|teacher|driver|electrician|mechanic|civil|" +
+        @"structural|mechanical|chemical|mining|retail|hospitality|warehouse)\b",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static readonly Regex DotNetWords = new(@"c#|\.net\b|dotnet|asp\.net|blazor", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    public LocationVerdict Location(JobListing job)
+    {
+        var loc = job.Location.ToLowerInvariant();
+        var text = (job.Title + " " + job.Location).ToLowerInvariant();
+        var verdict = Filters.SydneyVerdict(job);
+        if (Regex.IsMatch(text, @"\bremote\b|work from home|\bwfh\b|anywhere")) return LocationVerdict.Unknown; // AI checks it's AU-remote
+        if (verdict == LocationVerdict.Yes && Regex.IsMatch(loc.Trim(), @"^(au|aus|australia)$")) return LocationVerdict.Unknown;
+        return verdict;
+    }
+
+    public bool PossiblyRelevant(JobListing job)
+    {
+        var isIntern = InternWords.IsMatch(job.Title);
+        if (internships != isIntern) return false;            // internships go to one feed, jobs to the other
+        return DevWords.IsMatch(job.Title) || (internships && DevWords.IsMatch(job.Summary));
+    }
+
+    public (bool Relevant, string Reason) Fallback(JobListing job)
+    {
+        if (HardExclude(job) is { Excluded: true } hx) return (false, hx.Reason);
+        if (internships) return (true, "keyword rule: tech internship");
+        return EntryWords.IsMatch(job.Title)
+            ? (true, "keyword rule: graduate / junior dev title")
+            : (false, "keyword rule: no graduate/junior signal in title");
+    }
+
+    public (bool Excluded, string Reason) HardExclude(JobListing job)
+    {
+        if (SeniorWords.IsMatch(job.Title)) return (true, "rule: senior/lead title");
+        if (NonSoftwareWords.IsMatch(job.Title)) return (true, "rule: non-software role");
+        if (!internships && InternWords.IsMatch(job.Title)) return (true, "rule: internship (goes to #internships)");
+        return (false, "");
+    }
+
+    public string? Tag(JobListing job) =>
+        DotNetWords.IsMatch(job.Title + " " + job.Summary) ? "🟣 .NET / C#" : null;
+}

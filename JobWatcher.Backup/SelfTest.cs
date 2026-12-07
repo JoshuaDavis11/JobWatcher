@@ -14,6 +14,8 @@ public static class SelfTest
         TestFailedSourceNeverCloses();
         TestFirstRunIsSilent();
         TestFilters();
+        TestCrossSourceDuplicates();
+        TestDevRules();
 
         Console.WriteLine(_failures == 0 ? "All self-tests passed." : $"{_failures} self-test(s) FAILED.");
         return _failures == 0 ? 0 : 1;
@@ -132,6 +134,37 @@ public static class SelfTest
         Check(!Filters.HardExclude(L("Datacenter IT Technician Trainee (6 months)", "Sydney")).Excluded, "DC IT trainee not hard-excluded");
         Check(Filters.TitleSimilarity("Datacenter IT Technician Trainee (6 months)", "Data Center IT Technician Trainee") >= 0.75,
             "spelling variants treated as same title");
+    }
+
+    private static void TestCrossSourceDuplicates()
+    {
+        var s = new WatcherState();
+        var board = new JobListing("Greenhouse", "atl-1", "Graduate Software Engineer", "Atlassian", "Sydney", "u1");
+        var agg = new JobListing("Adzuna", "99", "Graduate Software Engineer", "Atlassian Pty Ltd", "Sydney, NSW", "u2");
+        var now = Day0;
+        Tracker.RecordSightings(s, [new SourceResult("Greenhouse", true, [board]), new SourceResult("Adzuna", true, [agg])], now);
+        foreach (var t in s.Jobs.Values) t.Relevant = true;
+        var c = Tracker.Apply(s, [new SourceResult("Greenhouse", true, [board]), new SourceResult("Adzuna", true, [agg])], now, false).Changes;
+        Check(c.Count == 1 && c[0].Job.Listing.Source == "Greenhouse", "same job from board + Adzuna posted once (board wins)");
+        Check(Tracker.SameCompany("Atlassian", "Atlassian Pty Ltd") && !Tracker.SameCompany("Canva", "Atlassian"), "company names compared loosely");
+    }
+
+    private static void TestDevRules()
+    {
+        var dev = new DevRules(internships: false);
+        var intern = new DevRules(internships: true);
+        JobListing L(string title, string loc = "Sydney NSW") => new("X", "1", title, "Co", loc, "u");
+        Check(dev.PossiblyRelevant(L("Junior Software Developer")), "dev: junior developer is a candidate");
+        Check(!dev.PossiblyRelevant(L("Software Engineering Intern")), "dev: internships go elsewhere");
+        Check(intern.PossiblyRelevant(L("Software Engineering Intern")), "intern: SE intern is a candidate");
+        Check(!intern.PossiblyRelevant(L("Graduate Software Engineer")), "intern: grad roles go elsewhere");
+        Check(dev.HardExclude(L("Senior Software Engineer")).Excluded, "dev: senior excluded");
+        Check(dev.HardExclude(L("Snr. Developer")).Excluded, "dev: snr. excluded");
+        Check(dev.Fallback(L("Graduate Developer")).Relevant, "dev fallback: graduate kept");
+        Check(!dev.Fallback(L("Software Engineer")).Relevant, "dev fallback: plain title needs AI");
+        Check(dev.Location(L("t", "Remote, Australia")) == LocationVerdict.Unknown, "dev: remote AU goes to AI");
+        Check(dev.Location(L("t", "Wollongong, NSW")) == LocationVerdict.No, "dev: Wollongong excluded");
+        Check(dev.Tag(new JobListing("X", "1", "Junior C# Developer", "Co", "Sydney", "u")) != null, "dev: .NET tag");
     }
 
     private static void Check(bool ok, string name)

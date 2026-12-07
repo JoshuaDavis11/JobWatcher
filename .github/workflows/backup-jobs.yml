@@ -1,9 +1,10 @@
-name: Backup job watcher
+name: Job watcher
 
-# Daily check + Sunday summary for backup-career listings (data centre trainee roles,
-# Sydney Trains / TfNSW apprenticeships). Posts to Discord. Memory of what has
-# already been seen lives on the separate `backup-jobs-state` branch, so the bot
-# never commits to master.
+# Daily check + Sunday summary for each feed, posted to its own Discord channel:
+#   #backup-jobs (IT-side data centre / Sydney Trains telecoms roles), #dev-jobs (grad/junior dev roles),
+#   #internships (dev internships). A feed only runs once its webhook secret is set.
+# Memory of what has already been seen lives on the separate `backup-jobs-state` branch
+# (one JSON file per feed), so the bot never commits to master.
 #
 # Note: GitHub only runs `schedule` triggers from the DEFAULT branch, so this file
 # must be merged into master to run automatically. Times are UTC.
@@ -39,7 +40,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - name: Check out code
         uses: actions/checkout@v4
@@ -78,6 +79,11 @@ jobs:
         working-directory: JobWatcher.Backup
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_DEV: ${{ secrets.DISCORD_WEBHOOK_DEV }}
+          DISCORD_WEBHOOK_INTERNSHIPS: ${{ secrets.DISCORD_WEBHOOK_INTERNSHIPS }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           STATE_PATH: ${{ github.workspace }}/state-branch/backup-jobs.json
@@ -90,8 +96,8 @@ jobs:
         if: ${{ github.event_name != 'pull_request' && steps.mode.outputs.mode != 'selftest' && steps.mode.outputs.mode != 'aitest' && !inputs.dry_run }}
         working-directory: state-branch
         run: |
-          if [ ! -f backup-jobs.json ]; then echo "No state file written"; exit 0; fi
-          git add backup-jobs.json
+          if ! ls *.json >/dev/null 2>&1; then echo "No state files written"; exit 0; fi
+          git add *.json
           if git diff --cached --quiet; then echo "State unchanged"; exit 0; fi
-          git commit -m "Update backup job watcher state [skip ci]"
+          git commit -m "Update job watcher state [skip ci]"
           git push origin backup-jobs-state
