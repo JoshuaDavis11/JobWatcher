@@ -49,7 +49,7 @@ public sealed class TransportNswSource(IEnumerable<string> keywords, string name
                     Url: link,
                     PostedAt: SourceHelpers.Date(item.Element("pubDate")?.Value),
                     ClosesAt: ClosingDate(description),
-                    Summary: SourceHelpers.StripHtml(description));
+                    Summary: SourceHelpers.Evidence(description));
             }
             await SourceHelpers.Pause(ct);
         }

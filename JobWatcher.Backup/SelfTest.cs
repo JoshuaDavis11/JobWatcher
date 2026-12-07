@@ -164,6 +164,9 @@ public static class SelfTest
         Check(!dev.Fallback(L("Software Engineer")).Relevant, "dev fallback: plain title needs AI");
         Check(dev.Location(L("t", "Remote, Australia")) == LocationVerdict.Unknown, "dev: remote AU goes to AI");
         Check(dev.Location(L("t", "Wollongong, NSW")) == LocationVerdict.No, "dev: Wollongong excluded");
+        Check(dev.Location(L("DevOps Support Engineer (Western AU)", "Australia")) == LocationVerdict.No, "dev: WA-only remote excluded");
+        Check(dev.Location(L("t", "Port Melbourne / Sydney, Australia")) != LocationVerdict.No, "dev: multi-site incl. Sydney kept");
+        Check(dev.HardExclude(L("Customer Support Engineer", "Remote - Australia")).Excluded, "dev: support engineer excluded");
         Check(dev.Tag(new JobListing("X", "1", "Junior C# Developer", "Co", "Sydney", "u")) != null, "dev: .NET tag");
     }
 

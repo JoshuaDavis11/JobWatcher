@@ -41,7 +41,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 1;
+    public int ProfileVersion => 2;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -74,8 +74,12 @@ public sealed class DevRules(bool internships) : IFeedRules
           NOT RELEVANT: internships and vacation programs (separate feed), senior / lead / staff / principal /
           manager / architect roles, roles requiring 3+ years' experience, non-software roles (sales, recruiting,
           IT helpdesk, hardware technicians, data entry, project/product management, pure design).
-          Borderline cases (e.g. "1-3 years" or mid-level roles that say juniors are welcome) SHOULD be marked
-          relevant with the caveat in the reason.
+          BE STRICT ABOUT LEVEL: a plain title like "Software Engineer", "Backend Engineer" or "Data Engineer" is NOT
+          junior by default. Only mark it relevant if the title or description clearly signals graduate / junior /
+          entry level, OR the description asks for at most about 2 years' experience. If the description asks for
+          3+ years, "proven experience", "seasoned", or gives no experience info for a plain title, mark it NOT
+          relevant. Support / helpdesk / customer support engineer roles are NOT relevant. Data engineering roles
+          count only if clearly graduate/junior. Do not invent seniority info that isn't in the text.
           """ + LocationRule;
 
     private static readonly Regex DevWords = new(
@@ -100,17 +104,25 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex NonSoftwareWords = new(
-        @"\b(sales|account\s+(manager|executive)|recruit|marketing|finance|accountant|payroll|legal|lawyer|" +
+        @"\b(support\s+(engineer|specialist|analyst)|customer\s+support|help\s*desk|service\s+desk|technical\s+support|" +
+        @"sales|account\s+(manager|executive)|recruit|marketing|finance|accountant|payroll|legal|lawyer|" +
         @"customer\s+(success|service)|business\s+development|nurse|teacher|driver|electrician|mechanic|civil|" +
         @"structural|mechanical|chemical|mining|retail|hospitality|warehouse)\b",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex DotNetWords = new(@"c#|\.net\b|dotnet|asp\.net|blazor", RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
+    // Other states / cities named in the title or location (a remote role "for Western AU" isn't open to Sydney).
+    private static readonly Regex OtherState = new(
+        @"western\s+au(stralia)?|\bperth\b|\bvictoria\b|\bmelbourne\b|\bvic\b|queensland|brisbane|\bqld\b|" +
+        @"south\s+australia|adelaide|tasmania|hobart|northern\s+territory|darwin|canberra|new\s+zealand|auckland|wellington",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
     public LocationVerdict Location(JobListing job)
     {
         var loc = job.Location.ToLowerInvariant();
         var text = (job.Title + " " + job.Location).ToLowerInvariant();
+        if (OtherState.IsMatch(text) && !Regex.IsMatch(text, @"sydney|\bnsw\b|new south wales")) return LocationVerdict.No;
         var verdict = Filters.SydneyVerdict(job);
         if (Regex.IsMatch(text, @"\bremote\b|work from home|\bwfh\b|anywhere")) return LocationVerdict.Unknown; // AI checks it's AU-remote
         if (verdict == LocationVerdict.Yes && Regex.IsMatch(loc.Trim(), @"^(au|aus|australia)$")) return LocationVerdict.Unknown;

@@ -147,7 +147,7 @@ public sealed class AtsDirectorySource(string name, string ats, IEnumerable<(str
                     var content = System.Net.WebUtility.HtmlDecode(SourceHelpers.Str(j?["content"]));
                     yield return new JobListing(Name, $"{slug}-{SourceHelpers.Str(j?["id"])}", SourceHelpers.Str(j?["title"]), company,
                         SourceHelpers.Str(j?["location"]?["name"]), SourceHelpers.Str(j?["absolute_url"]),
-                        SourceHelpers.Date(j?["updated_at"]), Summary: SourceHelpers.StripHtml(content, 500));
+                        SourceHelpers.Date(j?["updated_at"]), Summary: SourceHelpers.Evidence(content));
                 }
                 break;
             case "lever":
@@ -159,7 +159,7 @@ public sealed class AtsDirectorySource(string name, string ats, IEnumerable<(str
                     var created = long.TryParse(SourceHelpers.Str(j?["createdAt"]), out var ms) ? DateTimeOffset.FromUnixTimeMilliseconds(ms) : (DateTimeOffset?)null;
                     yield return new JobListing(Name, $"{slug}-{SourceHelpers.Str(j?["id"])}", SourceHelpers.Str(j?["text"]), company,
                         loc, SourceHelpers.Str(j?["hostedUrl"]), created,
-                        Summary: SourceHelpers.StripHtml(SourceHelpers.Str(j?["descriptionPlain"]), 500));
+                        Summary: SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"])));
                 }
                 break;
             case "ashby":
@@ -169,7 +169,7 @@ public sealed class AtsDirectorySource(string name, string ats, IEnumerable<(str
                     if (SourceHelpers.Str(j?["isRemote"]) == "true") loc += " (remote)";
                     yield return new JobListing(Name, $"{slug}-{SourceHelpers.Str(j?["id"])}", SourceHelpers.Str(j?["title"]), company,
                         loc, SourceHelpers.Str(j?["jobUrl"]), SourceHelpers.Date(j?["publishedAt"]),
-                        Summary: SourceHelpers.StripHtml(SourceHelpers.Str(j?["descriptionPlain"]), 500));
+                        Summary: SourceHelpers.Evidence(SourceHelpers.Str(j?["descriptionPlain"])));
                 }
                 break;
         }

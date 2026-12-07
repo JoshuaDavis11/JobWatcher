@@ -47,6 +47,23 @@ internal static class SourceHelpers
         return text.Length > max ? text[..max] + "…" : text;
     }
 
+    /// <summary>
+    /// Short summary for the AI: the start of the ad plus every sentence that mentions experience, seniority,
+    /// graduates/juniors or location, so requirements like "5+ years" aren't cut off.
+    /// </summary>
+    public static string Evidence(string html, int max = 900)
+    {
+        var text = StripHtml(html, 20000);
+        if (text.Length <= max) return text;
+        var sentences = System.Text.RegularExpressions.Regex.Split(text, @"(?<=[.!?•;])\s+");
+        var key = sentences.Where(x => System.Text.RegularExpressions.Regex.IsMatch(x,
+            @"\byears?\b|\byrs\b|experience|senior|junior|graduate|entry|intern|mid[\s-]?level|seasoned|proven|" +
+            @"remote|hybrid|located|based in|australia|sydney|perth|melbourne|brisbane",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase)).ToList();
+        var result = text[..Math.Min(200, text.Length)] + " … " + string.Join(" ", key);
+        return result.Length > max ? result[..max] + "…" : result;
+    }
+
     /// <summary>Polite pause between requests to the same site.</summary>
     public static Task Pause(CancellationToken ct) => Task.Delay(400, ct);
 }

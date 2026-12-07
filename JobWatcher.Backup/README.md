@@ -16,7 +16,7 @@ Voyager Point, or fully remote in Australia. The same job found via two sources 
 board) is posted once.
 
 Optional source keys (feeds work without them, with less coverage):
-- `ADZUNA_APP_ID` / `ADZUNA_APP_KEY`: free at <https://developer.adzuna.com> (Australian index; main source for small/medium companies)
+- `ADZUNA_APP_ID` / `ADZUNA_APP_KEY`: <https://developer.adzuna.com> (Australian index). Note: as of Dec 2026 new keys only get 25 test calls and real use needs a paid plan, so this is off unless you choose to pay.
 - `JOOBLE_API_KEY`: free on request at <https://jooble.org/api/about>
 
 Small companies that only advertise on SEEK can't be covered legitimately (SEEK's terms prohibit automated
