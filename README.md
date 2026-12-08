@@ -23,6 +23,11 @@ Each feed posts to its own Discord channel and only runs once its webhook secret
 - **When the rules change:** open listings are re-checked once, and anything that no longer fits is listed in a
   "Filters updated" post.
 
+**Why the odd times?** On purpose. GitHub's scheduler is busiest exactly on the hour, which is when scheduled runs
+are most often delayed or dropped, so the runs sit at :17 and :13 instead. The schedule is in UTC, so in winter
+(AEST) both runs happen an hour earlier (~7:17am and ~5:13pm). Times are set in the `cron:` lines of
+[`backup-jobs.yml`](.github/workflows/backup-jobs.yml).
+
 ## How it works
 
 1. **Fetch:** each source is searched once (careers APIs like Workday, Greenhouse, Lever, Ashby, amazon.jobs,
