@@ -47,7 +47,7 @@ public sealed class BackupRules : IFeedRules
 /// <summary>Software developer feeds: graduate/junior dev roles, or dev internships.</summary>
 public sealed class DevRules(bool internships) : IFeedRules
 {
-    public int ProfileVersion => 9;
+    public int ProfileVersion => 10;
 
     private const string Candidate = """
         The candidate is a computing science student in Sydney, Australia, graduating mid-2027 (UTS), with a TAFE
@@ -92,11 +92,11 @@ public sealed class DevRules(bool internships) : IFeedRules
           those ARE relevant (asks of up to 2 years, including "2+ years" and ranges starting at 1 or 2).
           NOT relevant: asks of 3+ years, "a few years", or senior / lead / staff / principal level.
           EVIDENCE IS REQUIRED. When you mark a job relevant, the reason MUST start with one of:
-            title: <word>          when the title itself says graduate / junior / entry / associate / intern AND
-                                   names a software role (developer, software engineer, DevOps...) or a
-                                   technology / IT / digital graduate program. A generic title like
-                                   "Graduate Engineer" or "Graduate Program" is NOT enough: quote the ad
-                                   showing it is a software role (junior: "<quote>").
+            title: <word>          when the title itself says graduate / junior / entry / associate / intern
+                                   (this proves the level only). You still decide whether it is a software
+                                   role: a generic title like "Graduate Engineer" or "Graduate Program" is only
+                                   relevant if the ad shows a software / technology / IT stream; otherwise mark
+                                   it NOT relevant.
             asks: "<exact quote>"  an exact short quote stating HOW MUCH experience is asked, e.g. asks: "1-2 years"
                                    (a quote without an amount, like "professional experience", does not count)
             junior: "<exact quote>" an exact short quote showing it suits juniors, e.g. junior: "graduates welcome"
@@ -117,7 +117,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex EntryWords = new(
-        @"junior|\bjnr\b|graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"junior|\bjnr\b|(?<!(under|post)[\s-]?)graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
         @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
@@ -279,13 +279,23 @@ public sealed class DevRules(bool internships) : IFeedRules
     private static string Norm(string s) => Regex.Replace(s.ToLowerInvariant(), @"[^a-z0-9+]+", " ").Trim();
 
     /// <summary>
-    /// The AI must back up "relevant" with evidence that really appears in the job text, so it can't call a plain
-    /// "Software Engineer" junior on a guess.
+    /// The AI must back up "relevant" with evidence that the role is JUNIOR, so it can't call a plain
+    /// "Software Engineer" junior on a guess. This only checks the level: whether the job is a software role is the
+    /// AI's judgement. Clearly non-software titles (HVAC, BA, electrical...) are hard-excluded before the AI sees
+    /// them; lookalikes such as "Graduate Lab Tech" or "Mainfreight Graduate Program" rely on the AI saying no.
     /// </summary>
     public string? RejectUnsupportedAi(JobListing job, string reason)
     {
         if (TitleIsEvidence(job.Title)) return null; // title is evidence
+        // Internship feed: every listing here already has an internship word in its title (PossiblyRelevant), so the
+        // level is proven and there's nothing to quote. The intern AI isn't asked for evidence at all.
+        if (internships && InternWords.IsMatch(job.Title)) return null;
         var r = reason.StartsWith("AI:", StringComparison.Ordinal) ? reason[3..].Trim() : reason.Trim();
+        // "title: Graduate" is enough when the title really has an entry-level word: the title proves the level,
+        // and the AI has judged it a software role (e.g. "2027 Graduate Program – Information Systems").
+        if (Regex.IsMatch(r, @"^title\s*:", RegexOptions.IgnoreCase) &&
+            (EntryWords.IsMatch(job.Title) || (internships && InternWords.IsMatch(job.Title))))
+            return null;
         var m = Regex.Match(r, "^(asks|junior)\\s*:\\s*[\"“”']([^\"“”']{3,120})[\"“”']", RegexOptions.IgnoreCase);
         if (!m.Success) return "AI gave no evidence of a junior-level role";
         var quote = Norm(m.Groups[2].Value);
