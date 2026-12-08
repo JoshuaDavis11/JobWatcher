@@ -281,7 +281,8 @@ public sealed class DevRules(bool internships) : IFeedRules
     /// <summary>
     /// The AI must back up "relevant" with evidence that the role is JUNIOR, so it can't call a plain
     /// "Software Engineer" junior on a guess. This only checks the level: whether the job is a software role is the
-    /// AI's judgement (non-software titles are already hard-excluded before the AI sees them).
+    /// AI's judgement. Clearly non-software titles (HVAC, BA, electrical...) are hard-excluded before the AI sees
+    /// them; lookalikes such as "Graduate Lab Tech" or "Mainfreight Graduate Program" rely on the AI saying no.
     /// </summary>
     public string? RejectUnsupportedAi(JobListing job, string reason)
     {

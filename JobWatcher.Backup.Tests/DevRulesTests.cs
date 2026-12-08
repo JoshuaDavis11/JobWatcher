@@ -115,9 +115,14 @@ public class DevRulesTests
         Assert.Null(_dev.Decide(Listing(title)));
     }
 
+    // ProfileVersion 10: "title:" proves the level only; the AI judges whether a generic program is software.
     [Fact]
-    public void GenericTitleIsNotEvidence() =>
-        Assert.NotNull(_dev.RejectUnsupportedAi(Listing("Mainfreight Graduate Program"), "AI: title: Graduate"));
+    public void GenericTitleProvesLevelOnly()
+    {
+        var job = Listing("Mainfreight Graduate Program");
+        Assert.Null(_dev.Decide(job)); // the code shortcut doesn't keep it
+        Assert.Null(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
 
     [Fact]
     public void GenericTitleWithRealQuoteAccepted() =>
@@ -155,7 +160,7 @@ public class DevRulesTests
         var job = Listing("Technology Risk Graduate Program");
         Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
         Assert.False(_dev.Fallback(job).Relevant);
-        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+        Assert.Null(_dev.RejectUnsupportedAi(job, "AI: title: Graduate")); // v10: level proven, the AI decides
     }
 
     [Fact]
@@ -232,7 +237,7 @@ public class DevRulesTests
         Assert.False(DevRules.IsSoftwareTitle(title));
         Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
         Assert.False(_dev.Fallback(job).Relevant);
-        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+        Assert.Null(_dev.RejectUnsupportedAi(job, "AI: title: Graduate")); // v10: level proven, the AI decides
     }
 
     [Theory]
@@ -301,7 +306,7 @@ public class DevRulesTests
         Assert.False(DevRules.IsSoftwareTitle(title));
         Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
         Assert.False(_dev.Fallback(job).Relevant);
-        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+        Assert.Null(_dev.RejectUnsupportedAi(job, "AI: title: Graduate")); // v10: level proven, the AI decides
     }
 
     [Theory]
@@ -355,6 +360,78 @@ public class DevRulesTests
         Assert.True(DevRules.IsSoftwareTitle(title));
         AssertKeptByTitle(title);
     }
+
+    // --- ProfileVersion 10: "title:" evidence proves the level only; the AI judges whether it's software ---
+
+    [Theory]
+    [InlineData("2027 Graduate Program – Information Systems")]
+    [InlineData("Cyber Security Graduate")]
+    [InlineData("Graduate Program – Computing")]
+    [InlineData("Graduate Solutions Engineer")]
+    public void TitleEvidenceAcceptedWhenTitleHasEntryWord(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.False(_dev.HardExclude(job).Excluded);
+        Assert.Null(_dev.Decide(job)); // the code doesn't keep it: the AI decides
+        Assert.Null(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
+
+    [Theory]
+    [InlineData("Software Engineer", "AI: title: Software Engineer")]
+    [InlineData("Backend Engineer", "AI: title: Backend Engineer")]
+    [InlineData("Software Engineer", "AI: Title: Graduate")]   // the AI claims a word the title doesn't have
+    [InlineData("Technology Summer Internship", "AI: title: Internship")] // intern words only count in the intern feed
+    public void TitleEvidenceRejectedWithoutEntryWord(string title, string reason) =>
+        Assert.NotNull(_dev.RejectUnsupportedAi(Listing(title), reason));
+
+    [Theory]
+    [InlineData("AI: title: Graduate")]
+    [InlineData("AI: Title: Graduate")]  // case-insensitive
+    [InlineData("AI: TITLE: Graduate")]
+    [InlineData("AI: title:Graduate")]   // no space
+    [InlineData("AI: title : Graduate")] // space before the colon
+    [InlineData("title: Graduate")]      // no "AI:" prefix
+    public void TitleEvidenceReasonVariantsAccepted(string reason) =>
+        Assert.Null(_dev.RejectUnsupportedAi(Listing("2027 Graduate Program – Information Systems"), reason));
+
+    [Theory]
+    [InlineData("")]                                   // empty reason
+    [InlineData("AI: ")]                               // prefix only
+    [InlineData("AI: titled Graduate Program")]        // no colon: not a title: reason
+    [InlineData("AI: Graduate Program in Sydney")]     // no evidence prefix at all
+    [InlineData("AI: the title: Graduate")]            // title: must start the reason
+    public void MalformedTitleReasonRejected(string reason) =>
+        Assert.NotNull(_dev.RejectUnsupportedAi(Listing("2027 Graduate Program – Information Systems"), reason));
+
+    [Theory]
+    [InlineData("Junior Systems Engineer")]
+    [InlineData("Associate Consultant")]
+    [InlineData("Trainee Analyst")]
+    [InlineData("Entry Level Engineer")]
+    [InlineData("Engineer 1")]
+    public void OtherEntryWordsProveLevel(string title) =>
+        Assert.Null(_dev.RejectUnsupportedAi(Listing(title), "AI: title: entry"));
+
+    [Fact]
+    public void InternFeedAcceptsTitleEvidenceForInternWords()
+    {
+        var job = Listing("Technology Summer Internship");
+        Assert.False(DevRules.IsSoftwareTitle(job.Title));
+        Assert.Null(_intern.Decide(job));
+        Assert.Null(_intern.RejectUnsupportedAi(job, "AI: title: Internship"));
+    }
+
+    [Fact]
+    public void InternFeedStillRejectsTitleEvidenceWithoutLevelWord() =>
+        Assert.NotNull(_intern.RejectUnsupportedAi(Listing("Software Engineer"), "AI: title: Internship"));
+
+    [Fact]
+    public void QuoteChecksUnchangedForEntryTitles() =>
+        // A graduate title doesn't rescue an invented quote: only "title:" reasons use the title.
+        Assert.NotNull(_dev.RejectUnsupportedAi(
+            Listing("Mainfreight Graduate Program", summary: "Join our logistics team."),
+            "AI: junior: \"graduates welcome\""));
 
     private void AssertKeptByTitle(string title)
     {
