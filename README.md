@@ -30,6 +30,25 @@ are most often delayed or dropped, so the runs sit at :17 and :13 instead. The s
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/architecture-dark.svg">
+  <img alt="JobWatcher architecture: GitHub Actions runs the app, which fetches every source once, runs one FeedRunner per feed, and uses Gemini, the state branch and Discord" src="docs/diagrams/architecture-light.svg" width="680">
+</picture>
+
+### A job's path through a feed
+
+Every listing goes down the left side. The boxes on the right are where it can drop out.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/job-path-dark.svg">
+  <img alt="A job's path through a feed: fetched, cheap filters, tracker, code shortcut, Gemini, safety checks, diff against memory, posted. Exits on the right." src="docs/diagrams/job-path-light.svg" width="680">
+</picture>
+
+A worked example (*Graduate Software Engineer – Canva*) and the reason behind each exit are in the
+[detailed README](JobWatcher.Backup/README.md#a-jobs-path-through-a-feed).
+
+In short:
+
 1. **Fetch:** each source is searched once (careers APIs like Workday, Greenhouse, Lever, Ashby, amazon.jobs,
    Oracle, TfNSW, plus SEEK via a self-hosted [seek-scraper](https://github.com/omkarcloud/seek-scraper) in Docker).
 2. **Filter:** location and keyword rules drop the obvious misses, then Google Gemini judges the rest.
