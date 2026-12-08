@@ -14,7 +14,7 @@
 ## Rules that need judgement
 - **New sources implement `IJobSource`** (`Sources/`) and are registered in `Config.cs`. `Name` goes into state keys: never rename one in use.
 - **Bump `ProfileVersion`** in `Core/FeedRules.cs` whenever AI instructions or relevance rules change (`GeminiClassifier.cs`, `FeedRules.cs`, `Filters.cs`); that triggers a re-check of open listings.
-- **Keep the Mermaid diagrams current**: architecture in `README.md`, a job's path in `JobWatcher.Backup/README.md`. Update them when a pipeline step, feed or service changes.
+- **Keep the diagrams current** (`docs/diagrams/*.svg`, light + dark versions of each: architecture in `README.md`, a job's path in `JobWatcher.Backup/README.md`). Update them when a pipeline step, feed or service changes.
 - **State lives on the `backup-jobs-state` branch**, written only by the workflow. Never commit state JSON to master or edit that branch by hand.
 - **Never post to real Discord webhooks when testing.** Use `DRY_RUN=true`. Don't put webhook URLs or API keys in code, tests or logs.
 - **Tests never make live HTTP calls.** Use `Fixtures/*.json` with `FixtureHandler`. Add new cases to the test project, not `SelfTest.cs`.

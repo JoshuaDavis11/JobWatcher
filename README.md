@@ -30,23 +30,10 @@ are most often delayed or dropped, so the runs sit at :17 and :13 instead. The s
 
 ## How it works
 
-```mermaid
-flowchart TD
-    GA["GitHub Actions<br/>daily run, Sunday digest"] --> FETCH["Fetch each source once<br/>Program.cs, Config.cs"]
-    SRC["Job sources<br/>careers APIs, job boards"] --> FETCH
-    SEEK["SEEK scraper<br/>Docker, no secrets"] --> FETCH
-    FETCH --> FEEDS
-    subgraph FEEDS["One FeedRunner per feed (FeedRunner.cs + FeedRules.cs)"]
-        direction LR
-        F1[backup]
-        F2[dev]
-        F3[internships]
-        F4[seek]
-    end
-    FEEDS <--> AI["Gemini AI<br/>relevant, and why"]
-    FEEDS <--> STATE["backup-jobs-state branch<br/>one JSON file per feed"]
-    FEEDS --> DISCORD["Discord<br/>one channel per feed"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/architecture-dark.svg">
+  <img alt="JobWatcher architecture: GitHub Actions runs the app, which fetches every source once, runs one FeedRunner per feed, and uses Gemini, the state branch and Discord" src="docs/diagrams/architecture-light.svg" width="680">
+</picture>
 
 How a single job moves through a feed, and every place it can drop out, is shown in the
 [detailed README](JobWatcher.Backup/README.md#a-jobs-path-through-a-feed).

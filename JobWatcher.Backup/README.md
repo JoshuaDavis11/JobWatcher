@@ -65,25 +65,10 @@ It runs on **GitHub Actions** (free), so it doesn't need your PC on.
 Every listing goes down the left side. The boxes on the right are where it can drop out, and why.
 Code: `FeedRunner.RunAsync` (order of steps) and `Core/FeedRules.cs` (the rules for each feed).
 
-```mermaid
-flowchart TD
-    S1["1. Fetched<br/>from a careers site or board"] --> S2["2. Cheap filters<br/>location, role words, seniority"]
-    S2 --> S3["3. Tracker<br/>already decided before?"]
-    S3 --> S4["4. Code shortcut<br/>clear-cut title decided by code"]
-    S4 --> S5["5. Gemini AI<br/>relevant? keyword rules if down"]
-    S5 --> S6["6. Safety checks<br/>senior title? level proven?"]
-    S6 --> S7["7. Diff against memory<br/>new, reopened or reposted?"]
-    S7 --> S8["8. Posted to Discord<br/>state saved to the branch"]
-
-    S2 -. fails .-> X1["Dropped, not saved<br/>rechecked every run"]
-    S3 -. yes .-> X2["Reuses the old decision"]
-    S4 -. clear yes / no .-> X3["No AI call needed"]
-    X2 -.-> S7
-    X3 -.-> S7
-    S5 -. AI says no .-> X4["Saved as not relevant<br/>never posted"]
-    S6 -. fails .-> X4
-    S7 -. no change .-> X5["No post today"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../docs/diagrams/job-path-dark.svg">
+  <img alt="A job's path through a feed: fetched, cheap filters, tracker, code shortcut, Gemini, safety checks, diff against memory, posted. Exits on the right." src="../docs/diagrams/job-path-light.svg" width="680">
+</picture>
 
 Example: *Graduate Software Engineer – Canva, Sydney* in the dev feed.
 
