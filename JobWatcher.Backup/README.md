@@ -60,6 +60,48 @@ It runs on **GitHub Actions** (free), so it doesn't need your PC on.
 4. **Memory**: every listing's status is remembered on the `backup-jobs-state` branch, so you're never told about the same open job twice.
    A listing only counts as closed after it's been missing for **2 runs in a row**, and a site that fails to load can never mark its jobs closed.
 
+## A job's path through a feed
+
+Every listing goes down the left side. The boxes on the right are where it can drop out, and why.
+Code: `FeedRunner.RunAsync` (order of steps) and `Core/FeedRules.cs` (the rules for each feed).
+
+```mermaid
+flowchart TD
+    S1["1. Fetched<br/>from a careers site or board"] --> S2["2. Cheap filters<br/>location, role words, seniority"]
+    S2 --> S3["3. Tracker<br/>already decided before?"]
+    S3 --> S4["4. Code shortcut<br/>clear-cut title decided by code"]
+    S4 --> S5["5. Gemini AI<br/>relevant? keyword rules if down"]
+    S5 --> S6["6. Safety checks<br/>senior title? level proven?"]
+    S6 --> S7["7. Diff against memory<br/>new, reopened or reposted?"]
+    S7 --> S8["8. Posted to Discord<br/>state saved to the branch"]
+
+    S2 -. fails .-> X1["Dropped, not saved<br/>rechecked every run"]
+    S3 -. yes .-> X2["Reuses the old decision"]
+    S4 -. clear yes / no .-> X3["No AI call needed"]
+    X2 -.-> S7
+    X3 -.-> S7
+    S5 -. AI says no .-> X4["Saved as not relevant<br/>never posted"]
+    S6 -. fails .-> X4
+    S7 -. no change .-> X5["No post today"]
+```
+
+Example: *Graduate Software Engineer – Canva, Sydney* in the dev feed.
+
+1. **Fetched** from Canva's SmartRecruiters board.
+2. **Cheap filters** pass: Sydney, "software engineer", no senior or facilities words. *Senior Developer – Melbourne*
+   would be dropped here and never saved, so a rule change takes effect on the very next run.
+3. **Tracker:** first sighting, so it needs a decision. A job seen yesterday reuses yesterday's decision (no repeat AI call).
+4. **Code shortcut:** the title has a software word *and* a level word, so code marks it relevant and skips the AI.
+   A vaguer title like *Graduate Program – Information Systems* goes on to Gemini.
+5. **Gemini** reads the ad and answers "relevant, because…". If it's unavailable, stricter keyword rules decide.
+6. **Safety checks** only re-check a "yes": senior titles are still blocked (*Graduate Manager*), and the title or ad
+   must prove the level. Whether it's a software role is the AI's call.
+7. **Diff:** new, reopened (back after closing) or reposted (new id, same role)? Already posted and still open = no post.
+8. **Posted** to `#dev-jobs` and saved to `dev-jobs.json` on the state branch. Missing for 2 runs in a row = closed.
+
+Why the exits work this way: cheap rejections aren't saved (instant to redo, keeps memory small). AI decisions are
+saved because they're slow and use API quota. Memory survives between runs, so nothing is posted twice.
+
 ## Setup (one-off)
 
 1. **Discord webhook**: in your server, create a `#backup-jobs` channel → Edit Channel → Integrations → Webhooks → New Webhook → Copy URL.
