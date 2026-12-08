@@ -406,7 +406,7 @@ public class DevRulesTests
 
     [Theory]
     [InlineData("Junior Systems Engineer")]
-    [InlineData("Associate Consultant")]
+    [InlineData("Associate Consultant")] // level proven; whether it's software relies on the AI saying no
     [InlineData("Trainee Analyst")]
     [InlineData("Entry Level Engineer")]
     [InlineData("Engineer 1")]
@@ -432,6 +432,107 @@ public class DevRulesTests
         Assert.NotNull(_dev.RejectUnsupportedAi(
             Listing("Mainfreight Graduate Program", summary: "Join our logistics team."),
             "AI: junior: \"graduates welcome\""));
+
+    // --- Intern feed: AI "relevant" answers skip the evidence check (the intern AI isn't asked for evidence) ---
+
+    [Theory]
+    [InlineData("Technology Summer Internship", "AI: Software internship stream in Sydney")]
+    [InlineData("Summer Intern 2027", "AI: Software internship stream in Sydney")]
+    [InlineData("Technology Summer Internship", "AI: looks like a good fit")]
+    [InlineData("Summer Vacation Program - Technology", "AI: programming stream")]
+    [InlineData("Industry Placement - IT", "AI: placement in the dev team")]
+    [InlineData("Technology Summer Internship", "")]    // empty reason
+    [InlineData("Summer Intern 2027", "AI: ")]          // prefix only
+    public void InternFeedAcceptsFreeTextReasonForInternTitles(string title, string reason)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title)); // not evidence by title: the new intern-word line accepts it
+        Assert.Null(_intern.RejectUnsupportedAi(job, reason));
+    }
+
+    [Fact]
+    public void InternFeedStillRejectsFreeTextWithoutInternWord() =>
+        Assert.NotNull(_intern.RejectUnsupportedAi(Listing("Software Engineer"), "AI: Software internship stream in Sydney"));
+
+    [Theory]
+    [InlineData("Technology Summer Internship", "AI: Software internship stream in Sydney")] // intern words don't count here
+    [InlineData("Software Engineer", "AI: looks junior")]
+    [InlineData("Software Engineer", "AI: Software engineer role in Sydney")]
+    [InlineData("Graduate Program", "AI: technology stream in Sydney")] // entry word, but no title:/asks:/junior: prefix
+    [InlineData("Postgraduate Program", "AI: software stream")]
+    public void JobsFeedRejectsFreeTextReason(string title, string reason) =>
+        Assert.NotNull(_dev.RejectUnsupportedAi(Listing(title), reason));
+
+    // --- "graduate" no longer matches inside undergraduate / postgraduate ---
+
+    [Theory]
+    [InlineData("Postgraduate Research Program - Information Systems")]
+    [InlineData("Undergraduate Software Developer")]
+    [InlineData("UNDERGRADUATE Software Developer")] // case-insensitive lookbehind
+    [InlineData("Postgraduate Developer")]
+    [InlineData("Post-graduate Developer")]
+    [InlineData("Post Graduate Software Engineer")]
+    [InlineData("Under-graduate Software Developer")]
+    public void UnderAndPostgraduateDontProveLevel(string title)
+    {
+        var job = Listing(title);
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: graduate"));
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Postgraduate"));
+    }
+
+    [Theory]
+    [InlineData("Graduate Software Developer")]
+    [InlineData("Software Developer - Graduate")]
+    [InlineData("Graduate Program – Information Systems")]
+    public void PlainGraduateStillProvesLevel(string title) =>
+        Assert.Null(_dev.RejectUnsupportedAi(Listing(title), "AI: title: graduate"));
+
+    [Fact]
+    public void UndergraduateWithRealQuoteStillAccepted() =>
+        Assert.Null(_dev.RejectUnsupportedAi(
+            Listing("Undergraduate Software Developer", summary: "Requires 1-2 years of experience with C#."),
+            "AI: asks: \"1-2 years\""));
+
+    // --- End to end: senior titles with an entry word are hard-excluded before the evidence check ---
+
+    [Theory]
+    [InlineData("Associate Director - Technology", "AI: title: Associate")]
+    [InlineData("Graduate Manager", "AI: title: Graduate")]
+    public void SeniorTitlesWithEntryWordHardExcludedBeforeEvidence(string title, string reason)
+    {
+        var job = Listing(title);
+        Assert.True(_dev.HardExclude(job).Excluded);
+        Assert.Equal("rule: senior/lead title", _dev.HardExclude(job).Reason);
+        // The evidence check alone would accept these (the entry word proves the level), so the hard exclude,
+        // which FeedRunner applies first, is what keeps them out.
+        Assert.Null(_dev.RejectUnsupportedAi(job, reason));
+        Assert.False(Classify(_dev, job, (true, reason)).Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+    }
+
+    // Mirrors the per-listing order in FeedRunner: AI answer (or Fallback), then HardExclude, then RejectUnsupportedAi.
+    private static (bool Relevant, string Reason) Classify(DevRules rules, JobListing job, (bool, string)? ai)
+    {
+        var (relevant, reason) = ai ?? rules.Fallback(job);
+        if (relevant && rules.HardExclude(job) is { Excluded: true } hx) (relevant, reason) = (false, hx.Reason);
+        if (relevant && ai is not null && rules.RejectUnsupportedAi(job, reason) is { } why) (relevant, reason) = (false, "rule: " + why);
+        return (relevant, reason);
+    }
+
+    [Theory]
+    [InlineData("Technology Summer Internship", "AI: Software internship stream in Sydney", true)]
+    [InlineData("Senior Software Engineering Intern", "AI: Software internship", false)] // hard-excluded first
+    public void InternFeedEndToEnd(string title, string reason, bool relevant) =>
+        Assert.Equal(relevant, Classify(_intern, Listing(title), (true, reason)).Relevant);
+
+    [Theory]
+    [InlineData("Undergraduate Software Developer", "AI: title: graduate", false)]
+    [InlineData("Graduate Software Developer", "AI: title: graduate", true)]
+    [InlineData("Software Engineer", "AI: looks junior", false)]
+    public void JobsFeedEndToEnd(string title, string reason, bool relevant) =>
+        Assert.Equal(relevant, Classify(_dev, Listing(title), (true, reason)).Relevant);
 
     private void AssertKeptByTitle(string title)
     {

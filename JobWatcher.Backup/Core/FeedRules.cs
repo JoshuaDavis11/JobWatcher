@@ -117,7 +117,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex EntryWords = new(
-        @"junior|\bjnr\b|(?<!under|post)graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"junior|\bjnr\b|(?<!(under|post)[\s-]?)graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
         @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
