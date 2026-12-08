@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-07T03:02:49.1630191+00:00",
+  "LastRun": "2026-12-08T00:26:31.6560261+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
     "AWS:10602671": {
@@ -15,10 +15,11 @@
         "Summary": "Do you like to use network and Unix systems engineering to deliver simple, sustainable, and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next-generation - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing \u2026",
         "Key": "AWS:10602671"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10595239": {
@@ -33,10 +34,11 @@
         "Summary": "Amazon Web Services (AWS) Security is looking for an experienced APAC Senior Trade Compliance Manager to support our business on a broad range of import and export compliance matters. You will interact - 7\u002B years of direct experience with customs and trade compliance in APAC Region - 5\u002B years\u2019 direct experience handling imports and/or exports Customs clearance operations and escalations in APAC Re\u2026",
         "Key": "AWS:10595239"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10598406": {
@@ -51,10 +53,11 @@
         "Summary": "We are seeking an experienced Security Program Manager to lead the deployment and integration of physical security systems across AWS datacenters. In this senior role, you will leverage your prior people - Bachelor\u0027s degree in computer science, technology, design - Experience working cross functionally with tech teams - 7\u002B years of program or project experience, focusing on data center physical se\u2026",
         "Key": "AWS:10598406"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10593229": {
@@ -69,10 +72,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 5\u002B years of relevant strategic sourcing including vendor negotiations, global contract management, process improvement, operational and financial analysis experience - Bachelor\u0027s degree in Sup\u2026",
         "Key": "AWS:10593229"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Procurement and supply chain role, not hands-on IT infrastructure or support."
     },
     "AWS:10517795": {
@@ -89,7 +93,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
@@ -110,7 +114,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 2\u002B yrs: engineering role requiring advanced networking and scripting experience."
@@ -127,10 +131,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - 7\u002B Years of work experience in design and construction management experience. - Experience in program management in mission critical facilities. - Experience in reading and interpreting constru\u2026",
         "Key": "AWS:10463239"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10406937": {
@@ -147,7 +152,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
@@ -164,10 +169,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10619746"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619750": {
@@ -182,10 +188,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10619750"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619751": {
@@ -200,10 +207,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10619751"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619752": {
@@ -218,10 +226,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10619752"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10619748": {
@@ -236,10 +245,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 2\u002B years of relevant work experience - Experience in relevant work - Can bend or twist the body into unusual positions while working - Can use hands to manipulate small wires and objects - Can\u2026",
         "Key": "AWS:10619748"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618651": {
@@ -254,10 +264,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of previous management experience - Experience in a data center or other critical environment - Experience managing and developing high performance teams - Experience in program man\u2026",
         "Key": "AWS:10618651"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618652": {
@@ -272,10 +283,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of previous management experience - Experience managing and developing high performance teams - Experience in program management, tech program management, or related fields - Experi\u2026",
         "Key": "AWS:10618652"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618643": {
@@ -290,10 +302,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of previous management experience - Experience in a data center or other critical environment - Experience managing and developing high performance teams - Experience in program man\u2026",
         "Key": "AWS:10618643"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618650": {
@@ -308,10 +321,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of previous management experience - Experience managing and developing high performance teams - Experience in program management, tech program management, or related fields - Experi\u2026",
         "Key": "AWS:10618650"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618642": {
@@ -326,10 +340,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of previous management experience - Experience managing and developing high performance teams - Experience in program management, tech program management, or related fields - Experi\u2026",
         "Key": "AWS:10618642"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10618507": {
@@ -344,10 +359,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery and operation of all AWS global infrastructure. In other words, we\u0027re the people who keep the cloud running. We support all AWS data centres - High school or equivalent diploma",
         "Key": "AWS:10618507"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "rule: facilities / other trade / non-IT title"
     },
     "AWS:10617501": {
@@ -362,10 +378,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 2\u002B years of relevant work experience - Can bend or twist the body into unusual positions while working - Experience in relevant work - Can use hands to manipulate small wires and objects - Can\u2026",
         "Key": "AWS:10617501"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10617400": {
@@ -380,10 +397,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - High school or equivalent diploma",
         "Key": "AWS:10617400"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "rule: facilities / other trade / non-IT title"
     },
     "AWS:10619494": {
@@ -398,10 +416,11 @@
         "Summary": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? We are looking for skilled Data Center Technicians with a passion for technology to help - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma",
         "Key": "AWS:10619494"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10615178": {
@@ -416,10 +435,11 @@
         "Summary": "At AWS, we are working to be the most customer-centric company on earth. To get there, we need exceptionally bright, talented, and driven people. If you would like to help us build, this is your chance - 1\u002B years of computer networking experience - 1\u002B years of Linux operating systems experience - Bachelor\u0027s degree in Information Technology, Computer Science, or a related field - Experience in comp\u2026",
         "Key": "AWS:10615178"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10617394": {
@@ -434,10 +454,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma - Knowledge of fiber optic and copper cabli\u2026",
         "Key": "AWS:10617394"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Build lead position requiring multiple years of hardware troubleshooting and network experience."
     },
     "AWS:10613641": {
@@ -452,10 +473,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 2\u002B years of relevant work experience - Can bend or twist the body into unusual positions while working - Can use hands to manipulate small wires and objects - Can walk on job sites in uneven t\u2026",
         "Key": "AWS:10613641"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10614622": {
@@ -470,10 +492,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma - Knowledge of fiber optic and copper cabli\u2026",
         "Key": "AWS:10614622"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Build lead position requiring multiple years of hardware troubleshooting and network experience."
     },
     "AWS:10614464": {
@@ -488,10 +511,11 @@
         "Summary": "Amazon Web Services (AWS) provides a highly reliable, scalable, and low-cost cloud platform that powers thousands of businesses in over 190 countries. AWS\u2019 Infrastructure Supply Chain \u0026 Procurement (ISCaP) - 5\u002B years of relevant strategic sourcing including vendor negotiations, global contract management, process improvement, operational and financial analysis experience - Bachelor\u0027s degree in Sup\u2026",
         "Key": "AWS:10614464"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10613523": {
@@ -506,10 +530,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Knowledge of mission critical systems (data centers, hospitals, power plants, military facilities, etc.)",
         "Key": "AWS:10613523"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facility operations role focusing on mission-critical building infrastructure systems."
     },
     "AWS:10613026": {
@@ -524,10 +549,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software) - Experience with varying scenarios of infrastructure builds - \u2026",
         "Key": "AWS:10613026"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Technical infrastructure program manager role, not a hands-on IT equipment position."
     },
     "AWS:10610034": {
@@ -542,10 +568,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Experience in logistics - Experience using computers and Microsoft Office (Outlook, Word, Excel) - Can lift loads of up to 49 pounds and carry them for short distances",
         "Key": "AWS:10610034"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612181": {
@@ -560,10 +587,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - Experience working with scripting languages like Python, Java, Perl, PHP, Ruby, Bash, Shell, or equivalent - Knowledge of systems engineering fundamentals (networking, storage, operating systems) -\u2026",
         "Key": "AWS:10612181"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612186": {
@@ -578,10 +606,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - Experience working with scripting languages like Python, Java, Perl, PHP, Ruby, Bash, Shell, or equivalent - Knowledge of systems engineering fundamentals (networking, storage, operating systems) -\u2026",
         "Key": "AWS:10612186"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10605575": {
@@ -596,10 +625,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 7\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of \u2026",
         "Key": "AWS:10605575"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior industrial engineering role requiring 7\u002B years of mission-critical facilities experience."
     },
     "AWS:10606631": {
@@ -614,10 +644,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud growing. We support all AWS data centers \u2022 Bachelor\u2019s degree in Mechanical/Electrical Engineering or relevant discipline. \u2022 3\u002B years\u2019 experience in any one of the following areas: Commissioning; Electrical Design; Construction Project \u2026",
         "Key": "AWS:10606631"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Engineering commissioning role focused on electrical and mechanical building systems."
     },
     "AWS:10602344": {
@@ -632,10 +663,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of \u2026",
         "Key": "AWS:10602344"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10600932": {
@@ -650,10 +682,11 @@
         "Summary": "Would you like to work for Amazon Web Services (AWS), helping Victorian Public Sector agencies deliver transformative outcomes for government and community?Would you like to lead a team dedicated to helping - 10\u002B years of public sector experience - Experience with government procurement and contracting process - Experience building, managing and coaching a team in a high-growth environment - Relev\u2026",
         "Key": "AWS:10600932"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10598216": {
@@ -668,10 +701,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of technical infrastructure management experience - Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software) - \u2026",
         "Key": "AWS:10598216"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Infrastructure program management role requiring extensive senior management experience."
     },
     "AWS:10595119": {
@@ -686,10 +720,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 7\u002B years of quantity surveying, cost planning, cost management and cost control experience on large, complex projects, including estimating, budgeting and cost control - Experience using vario\u2026",
         "Key": "AWS:10595119"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Quantity surveying and cost management role for data center construction projects."
     },
     "AWS:10603963": {
@@ -704,10 +739,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - 2\u002B years of electrical and mechanical facilities maintenance, or 2\u002B years of relevant discipline work experience - Experience maintaining or operating electrical or mechanical systems in a crit\u2026",
         "Key": "AWS:10603963"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10590853": {
@@ -722,10 +758,11 @@
         "Summary": "AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data - 6\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 2\u002B years of re\u2026",
         "Key": "AWS:10590853"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior engineering role focusing on industrial and commercial mission-critical facilities."
     },
     "AWS:10594378": {
@@ -740,10 +777,11 @@
         "Summary": "You\u0027ll join a diverse team of data center professionals. You\u0027ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity - 6\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - Bachelor\u0027s\u2026",
         "Key": "AWS:10594378"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10591896": {
@@ -758,10 +796,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Experience in industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities - Experience with the d\u2026",
         "Key": "AWS:10591896"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: ICT design engineering role focused on industrial and commercial mission-critical facilities."
     },
     "AWS:10592067": {
@@ -776,10 +815,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 5\u002B years of procurement, supply chain, inventory management, contract management, lease administration or operations experience - 5\u002B years of relevant strategic sourcing including vendor negot\u2026",
         "Key": "AWS:10592067"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Procurement and supply chain management role, not hands-on IT technician work."
     },
     "AWS:10599458": {
@@ -794,10 +834,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - 5\u002B years of deploying and operating in a Linux/Unix environment experience - 5\u002B years of systems development in an IT or data center environment experience - 3\u002B years of systems design, softwar\u2026",
         "Key": "AWS:10599458"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior systems development engineering role requiring 5\u002B years of advanced experience."
     },
     "AWS:10589442": {
@@ -812,10 +853,11 @@
         "Summary": "At AWS, we are working to be the most customer-centric company on earth. To get there, we need exceptionally bright, talented, and driven people. If you would like to help us build, this is your chance - 2\u002B years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience - High school or equivalent diploma, or experience with cabling infrastructur\u2026",
         "Key": "AWS:10589442"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10589439": {
@@ -830,10 +872,11 @@
         "Summary": "At AWS, we are working to be the most customer-centric company on earth. To get there, we need exceptionally bright, talented, and driven people. If you would like to help us build, this is your chance - 2\u002B years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles - Demonstrated knowle\u2026",
         "Key": "AWS:10589439"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10589404": {
@@ -848,10 +891,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of direct people management, including managing managers or senior individual contributors experience - 3\u002B years of data center engineering or operations experience",
         "Key": "AWS:10589404"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10584888": {
@@ -866,10 +910,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10584888"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities operations trainee role focusing on building infrastructure, power, and cooling."
     },
     "AWS:10594643": {
@@ -884,10 +929,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers -3\u002B years of non-internship professional software development experience -2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems\u2026",
         "Key": "AWS:10594643"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Software development engineer role requiring professional software design experience."
     },
     "AWS:10584921": {
@@ -902,10 +948,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 4\u002B years of relevant work in a data center or other critical environment experience - Experience in vendor management",
         "Key": "AWS:10584921"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities/DCEO role requiring 4\u002B years of critical environment experience."
     },
     "AWS:10585847": {
@@ -920,10 +967,11 @@
         "Summary": "Amazon Web Services (AWS) provides a highly reliable, scalable, and low-cost cloud platform that powers thousands of businesses in over 190 countries. AWS\u2019 Infrastructure Supply Chain \u0026 Procurement (ISCaP) - 3\u002B years of supply chain management, production planning, capacity planning or manufacturing operations experience - Experience with data analysis tools such as Excel, Pivot Tables, SQL, Table\u2026",
         "Key": "AWS:10585847"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10578086": {
@@ -938,10 +986,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics",
         "Key": "AWS:10578086"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10578084": {
@@ -956,10 +1005,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics",
         "Key": "AWS:10578084"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10575488": {
@@ -974,10 +1024,11 @@
         "Summary": "At AWS, we are working to be the most customer-centric company on earth. To get there, we need exceptionally bright, talented, and driven people. If you would like to help us build, this is your chance - 2\u002B years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience - High school or equivalent diploma, or experience with cabling infrastructur\u2026",
         "Key": "AWS:10575488"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10584625": {
@@ -992,10 +1043,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 6\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 10\u002B years of\u2026",
         "Key": "AWS:10584625"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior engineering role in mission critical facilities, not IT infrastructure."
     },
     "AWS:10576445": {
@@ -1010,10 +1062,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics",
         "Key": "AWS:10576445"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Logistics and inventory role, not hands-on server or network IT work."
     },
     "AWS:10578386": {
@@ -1028,10 +1081,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of program or project management experience - 3\u002B years of working cross functionally with tech and non-tech teams experience - Experienced in vendor management and procurement process\u2026",
         "Key": "AWS:10578386"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Program management role, requires 3\u002B years experience."
     },
     "AWS:10576673": {
@@ -1046,10 +1100,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - Experience working on physical security design and implementation of Access Control/Intrusion Detection and CCTV Surveillance systems - Experience overseeing security operations and working with se\u2026",
         "Key": "AWS:10576673"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10567674": {
@@ -1064,10 +1119,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Valid and active driver\u0027s license - Experience with computer hardware troubleshooting and repair - Ability to cover 24x7 shift rotation",
         "Key": "AWS:10567674"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10567672": {
@@ -1082,10 +1138,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Valid and active driver\u0027s license - Experience with computer hardware troubleshooting and repair - Ability to cover 24x7 shift rotation",
         "Key": "AWS:10567672"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10564449": {
@@ -1100,10 +1157,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - High school or equivalent diploma - 1\u002B years of construction or project management, or 1\u002B years of electrical or mechanical engineering experience - 2\u002B years of data center engineering or opera\u2026",
         "Key": "AWS:10564449"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities operations centre role focused on electrical/mechanical engineering."
     },
     "AWS:10559647": {
@@ -1118,10 +1176,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - - Bachelor\u0027s degree",
         "Key": "AWS:10559647"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10555728": {
@@ -1136,10 +1195,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of technical infrastructure management experience - Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software) - \u2026",
         "Key": "AWS:10555728"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior technical program management role, not an entry-level IT technician position."
     },
     "AWS:10618666": {
@@ -1154,10 +1214,11 @@
         "Summary": "Are you passionate about driving process improvements and operational efficiency within data center environments? Amazon is looking for an Sr. Operational Excellence Engineer to join our AWS Infrastructure - Experience in computer networking - Experience working with Linux operating systems - 3\u002B years of performance metrics, process improvement or lean techniques experience - Experience in scripti\u2026",
         "Key": "AWS:10618666"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10541197": {
@@ -1172,10 +1233,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - High school or equivalent diploma",
         "Key": "AWS:10541197"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10538343": {
@@ -1190,10 +1252,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 4\u002B years of relevant work experience - Can bend or twist the body into unusual positions while working - Can use hands to manipulate small wires and objects",
         "Key": "AWS:10538343"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10535680": {
@@ -1208,10 +1271,11 @@
         "Summary": "At AWS, we are working to be the most customer-centric company on earth. To get there, we need exceptionally bright, talented, and driven people. If you would like to help us build, this is your chance - 1\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma",
         "Key": "AWS:10535680"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10544491": {
@@ -1226,10 +1290,11 @@
         "Summary": "Amazon Web Services (AWS) is a fast-paced computing technology company and the world\u0027s leading cloud infrastructure provider, operating a global network of mission-critical data centers that power innovation - 2\u002B years of people management experience - Experience delivering complex projects with prior ownership of the operation of a mission-critical team and/or product - In-depth knowledge and exp\u2026",
         "Key": "AWS:10544491"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10561073": {
@@ -1244,10 +1309,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Valid and active driver\u0027s license - Experience with computer hardware troubleshooting and repair - Ability to cover 24x7 shift rotation",
         "Key": "AWS:10561073"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531292": {
@@ -1262,10 +1328,11 @@
         "Summary": "The Facility Engineer with be responsible for Data Center Engineering Operations within an Amazon Data Center including risk management and mitigation, corrective and preventative maintenance of critical - High school or equivalent diploma",
         "Key": "AWS:10531292"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities/DCEO engineering role focused on critical infrastructure maintenance."
     },
     "AWS:10531465": {
@@ -1280,10 +1347,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of \u2026",
         "Key": "AWS:10531465"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531464": {
@@ -1298,10 +1366,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of \u2026",
         "Key": "AWS:10531464"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10531334": {
@@ -1316,10 +1385,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u0027re the people who run the projects that build the cloud. Our projects - Experience managing direct reports - Experience in project management disciplines including scope, schedule, budget, quality, along with risk and critical path management - 5\u002B years of project man\u2026",
         "Key": "AWS:10531334"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior management role requiring 5\u002B years of project management experience."
     },
     "AWS:10559680": {
@@ -1334,10 +1404,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of technical product or program management experience - 3\u002B years of project management disciplines including scope, schedule, budget, quality, along with risk and critical path manage\u2026",
         "Key": "AWS:10559680"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Environmental audit and management role, not hands-on IT technician work."
     },
     "AWS:10541284": {
@@ -1352,10 +1423,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - 2\u002B years of electrical and mechanical facilities maintenance experience - 2\u002B years of data center engineering or operations experience - 1\u002B years of experience working with Building and/or Elec\u2026",
         "Key": "AWS:10541284"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10554925": {
@@ -1370,10 +1442,11 @@
         "Summary": "If you like to work with new technologies and optimizing existing technology have experience participating in network/systems support for a large-scale enterprise or service provider environment, we would - 4\u002B years of working in a Linux/Unix environment experience - 4\u002B years of experience with optical planning and modeling tools. - 4\u002B years of experience with optical network design and troublesho\u2026",
         "Key": "AWS:10554925"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "AWS:10537358": {
@@ -1390,7 +1463,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
@@ -1407,10 +1480,11 @@
         "Summary": "Amazon Web Services (AWS) is seeking a Network \u0026 Cable Decommissioning Manager to join our team. As a manager in this team, you will work directly with engineers and managers across the company to support - Experience as a general contractor and in vendor management (request for proposals, bidding, change orders, quality control, RFI/submittal tracking) associated with construction and project exe\u2026",
         "Key": "AWS:10516511"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Management role requiring construction and contractor experience."
     },
     "AWS:10537796": {
@@ -1427,7 +1501,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
@@ -1444,10 +1518,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of \u2026",
         "Key": "AWS:10531252"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities controls design engineering role requiring mission-critical experience."
     },
     "AWS:10511687": {
@@ -1462,10 +1537,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years of vendor management experience - 4\u002B years of relevant work in a data center or other critical environment experience - 5\u002B years of data center engineering or operations experience - \u2026",
         "Key": "AWS:10511687"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior facilities operations centre role requiring 5\u002B years experience."
     },
     "AWS:10503414": {
@@ -1480,10 +1556,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 1\u002B years of Microsoft Office products and applications experience - 2\u002B years of direct people management, including performance management and employee development experience - 4\u002B years of tra\u2026",
         "Key": "AWS:10503414"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503217": {
@@ -1500,7 +1577,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
@@ -1519,10 +1596,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 1\u002B years of Microsoft Office products and applications experience - 3\u002B years of acting in a team lead capacity, supporting, training, and mentoring less experienced maintenance technicians exp\u2026",
         "Key": "AWS:10503415"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503416": {
@@ -1537,10 +1615,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 1\u002B years of Microsoft Office products and applications experience - 3\u002B years of acting in a team lead capacity, supporting, training, and mentoring less experienced maintenance technicians exp\u2026",
         "Key": "AWS:10503416"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10503413": {
@@ -1555,10 +1634,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 1\u002B years of Microsoft Office products and applications experience - 3\u002B years of acting in a team lead capacity, supporting, training, and mentoring less experienced maintenance technicians exp\u2026",
         "Key": "AWS:10503413"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Training specialist role requiring senior mentoring and team lead experience."
     },
     "AWS:10503285": {
@@ -1575,7 +1655,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
@@ -1594,10 +1674,11 @@
         "Summary": "Australia\u0027s cloud infrastructure is expanding at pace, and the demand for reliable, cost-effective power has never been greater. As an Energy Strategy Manager in AWS\u0027s APAC Energy team, you\u0027ll be at the - Bachelor\u0027s degree in electrical engineering or equivalent - 6\u002B years of solving problems with technology in the Energy \u0026 Utilities industries experience - Bachelor\u0027s degree, or 5\u002B years of direct\u2026",
         "Key": "AWS:10511624"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10499412": {
@@ -1612,10 +1693,11 @@
         "Summary": "DescriptionAWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running.The Infrastructure - 1\u002B years of electrical or mechanical experience - High school diploma or equivalent - Can work at heights and from ladders",
         "Key": "AWS:10499412"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities/DCEO engineering operations role focused on electrical or mechanical maintenance."
     },
     "AWS:10500411": {
@@ -1630,10 +1712,11 @@
         "Summary": "DescriptionAWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS globalinfrastructure. In other words, we\u2019re the people who keep the cloud running.We are looking for - 2\u002B years of electrical or mechanical experience - Bachelor\u0027s degree or above in enginnering or equivalent - Can work at heights and from ladders",
         "Key": "AWS:10500411"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities/mechanical engineering role, not IT servers or networks."
     },
     "AWS:10503330": {
@@ -1648,10 +1731,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance, with the ability to successfully complete an Organisational Suitability Assessment. - 7\u002B years of experience working with physical security design and/or implementation of electronic security systems such as Access Control System, Intrusion Detection System, and CCTV Surveillance s\u2026",
         "Key": "AWS:10503330"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10510022": {
@@ -1666,10 +1750,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 3\u002B years\u2019 experience in delivery of technical infrastructure, including scope, schedule, budget, quality, along with risk and critical path management; - Experience managing projects across fu\u2026",
         "Key": "AWS:10510022"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior program management role requiring 3\u002B years of experience."
     },
     "AWS:10563362": {
@@ -1684,10 +1769,11 @@
         "Summary": "Amazon Web Services (AWS) serves customers and developers who rely on storage, compute, and our other service capabilities. Our customers trust us to handle their data with air-tight security measures, - Experience collecting, analyzing, and utilizing data to drive process and system improvements - 1\u002B years of customer facing IT role or physical security systems/infrastructure work experience, or \u2026",
         "Key": "AWS:10563362"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Physical security role, not hands-on IT infrastructure work."
     },
     "AWS:10524961": {
@@ -1704,7 +1790,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring advanced routing protocols and network operating systems."
@@ -1721,10 +1807,11 @@
         "Summary": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? If so, we want to meet you and help grow your technical skills! At Amazon, career progression - We\u0027re looking for the right person to train and develop \u2014 formal qualifications are helpful but not required. What matters most is your attitude, your willingness to learn, and your aptitude\u2026",
         "Key": "AWS:10459518"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10456871": {
@@ -1739,10 +1826,11 @@
         "Summary": "Are you an electrical designer with telecommunication experience? Are you passionate about BIM? Are you a creative, smart, and driven individual that enjoys working with complex projects within a team - 5\u002B years of design/engineering experience of electrical building systems for mission critical facilities. - 5\u002B years\u2019 experience using Revit for producing electrical engineering BIM models and cons\u2026",
         "Key": "AWS:10456871"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Electrical building systems design role for facilities."
     },
     "AWS:10445328": {
@@ -1757,10 +1845,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 4\u002B years of relevant work in a data center or other critical environment experience - 3\u002B years of experience working with electrical diagrams, single line diagrams, and electrical distribution\u2026",
         "Key": "AWS:10445328"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities controls design engineering role."
     },
     "AWS:10424800": {
@@ -1775,10 +1864,11 @@
         "Summary": "Data Centre Operations designs, installs and maintains the world\u2019s largest Computing Infrastructure. We are looking for skilled Data Centre Technicians with a passion for technology to help us expand - 1\u002B years of computer networking experience - 1\u002B years of Linux operating systems experience - Bachelor\u0027s degree in Information Technology, Computer Science, or a related field - Experience in comput\u2026",
         "Key": "AWS:10424800"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10399206": {
@@ -1795,7 +1885,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
@@ -1814,10 +1904,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - 6\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - Bachelor\u0027s d\u2026",
         "Key": "AWS:10411136"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior electrical engineering role requiring 6\u002B years experience."
     },
     "AWS:10418104": {
@@ -1832,10 +1923,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Comprehensive understanding of the various code requirements across the APAC region across critical MV and LV electrical equipment. - Bachelor\u0027s degree in enginnering or equivalent, or 10\u002B yea\u2026",
         "Key": "AWS:10418104"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Principal electrical design engineer role, senior and facilities."
     },
     "AWS:10395552": {
@@ -1850,10 +1942,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 4\u002B years of relevant work in a data center or other critical environment experience - Experience in vendor management - Experience prioritizing and delivering projects on time in a fast-moving\u2026",
         "Key": "AWS:10395552"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Facilities engineering operations role requiring 4\u002B years experience."
     },
     "AWS:3207033": {
@@ -1868,10 +1961,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - 5\u002B years of deploying and operating in a Linux/Unix environment experience - 5\u002B years of systems development in an IT or data center environment experience - 3\u002B years of systems design, software de\u2026",
         "Key": "AWS:3207033"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3207098": {
@@ -1886,10 +1980,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - 5\u002B years of deploying and operating in a Linux/Unix environment experience - 5\u002B years of systems development in an IT or data center environment experience - 3\u002B years of systems design, software de\u2026",
         "Key": "AWS:3207098"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior systems development role requiring 5\u002B years experience."
     },
     "AWS:3185758": {
@@ -1904,10 +1999,11 @@
         "Summary": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? We are looking for skilled Data Center Technicians with a passion for technology to help - 1\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma - Experience using Linux",
         "Key": "AWS:3185758"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3178449": {
@@ -1922,10 +2018,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Experience in Network protocols like DNS/DHCP/TCP - 3\u002B years of computer hardware experience, including troubleshooting and repairing experience - Knowledge of Linux/Unix Administration - Valid\u2026",
         "Key": "AWS:3178449"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3174549": {
@@ -1940,10 +2037,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - 4\u002B years of relevant work experience - Bachelor\u0027s degree in Electrical Engineering, Mechanical Engineering, or a related field - Can bend or twist the body into unusual positions while working\u2026",
         "Key": "AWS:3174549"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3174551": {
@@ -1958,10 +2056,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - Bachelor\u0027s degree - 2\u002B years of electrical or mechanical experience",
         "Key": "AWS:3174551"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3141666": {
@@ -1976,10 +2075,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - 1\u002B years of data center or mission critical facilities (example: hospital, military facility, public safety facility, etc.) experience - Experience prioritizing and delivering projects on time \u2026",
         "Key": "AWS:3141666"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3132079": {
@@ -1994,10 +2094,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS Data Centers - Interest in maintenance of a Data Center or Critical space facility. Strong verbal and written communication skills. Strong attention to detail. Strong leadership and organizational skills. Fa\u2026",
         "Key": "AWS:3132079"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10597282": {
@@ -2012,10 +2113,11 @@
         "Summary": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data centers - Valid driver\u0027s license with access to a personal vehicle for daily use - 2\u002B years of shipping \u0026 receiving, inventory and warehousing practices experience - 2\u002B years of logistics experience",
         "Key": "AWS:10597282"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10573456": {
@@ -2030,10 +2132,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Knowledge of mechanical systems (Mechanical, HVAC systems, Controls) - Valid and active Driver\u0027s Licence - Ability to cover 24/7 shift rotations",
         "Key": "AWS:10573456"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10525127": {
@@ -2048,10 +2151,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Knowledge of mechanical systems (Mechanical, HVAC systems, Controls) - Valid and active Driver\u0027s Licence - Ability to cover 24/7 shift rotations",
         "Key": "AWS:10525127"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10461954": {
@@ -2066,10 +2170,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Experience with networking fundamentals - 2\u002B years of hands-on experience in a network-focused technical role working with routing protocols and platforms in data centre and/or Wide Area Networ\u2026",
         "Key": "AWS:10461954"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10461963": {
@@ -2084,10 +2189,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Knowledge of one or more scripting languages (e.g., Python, Ruby, Perl) - 4\u002B years\u0027 hands-on experience in a network-focused technical role working with routing protocols and platforms in large\u2026",
         "Key": "AWS:10461963"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10455945": {
@@ -2102,10 +2208,11 @@
         "Summary": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. - Experience in physical security best practices including application of physical security systems, investigation techniques, management of contract security guards and incident management - Experie\u2026",
         "Key": "AWS:10455945"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:3198054": {
@@ -2120,10 +2227,11 @@
         "Summary": "G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability - Knowledge of mechanical systems (Mechanical, HVAC systems, Controls) - Valid and active Driver\u0027s Licence - Ability to cover 24/7 shift rotations",
         "Key": "AWS:3198054"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10612348": {
@@ -2138,10 +2246,11 @@
         "Summary": "Amazon is seeking a Maintenance Technician to join our Reliability, Maintenance \u0026 Engineering (RME) team at our site in Lytton, QueenslandAs a Maintenance Technician, you\u2019ll keep our site operating safely - Formal Trade Qualifications: Certificate lll in Electrotechnology with current electrical trade license or Cert lll in Engineering OR Mechanical Trade (Fitter/Turner). Alternatively, equivalent\u2026",
         "Key": "AWS:10612348"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10605560": {
@@ -2156,10 +2265,11 @@
         "Summary": "Join us at the forefront of automation at our new Kewdale site (DWT1). We\u0027re building one of our most advanced automated facilities yet, and we need skilled Maintenance Technicians to help bring it to - Experience working to appropriate health \u0026 safety standards and regulations - Experience in preventative maintenance systems - Experience interpreting mechanical and electrical drawings - Experienc\u2026",
         "Key": "AWS:10605560"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "AWS:10596209": {
@@ -2176,7 +2286,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2195,7 +2305,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2212,10 +2322,11 @@
         "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
         "Key": "Oracle:343304"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Lead data centre technician role requiring senior experience."
     },
     "Oracle:340026": {
@@ -2230,10 +2341,11 @@
         "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
         "Key": "Oracle:340026"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:348916": {
@@ -2248,10 +2360,11 @@
         "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
         "Key": "Oracle:348916"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:348915": {
@@ -2266,10 +2379,11 @@
         "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
         "Key": "Oracle:348915"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior data centre support technician role."
     },
     "Oracle:344322": {
@@ -2286,7 +2400,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2305,10 +2419,11 @@
         "Summary": "Principal Forward Deployment Scientist",
         "Key": "Oracle:352775"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Principal scientist role, completely irrelevant."
     },
     "Oracle:349110": {
@@ -2323,10 +2438,11 @@
         "Summary": "Principal Applied Scientist - Generative AI",
         "Key": "Oracle:349110"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Oracle:349106": {
@@ -2341,10 +2457,11 @@
         "Summary": "Senior/Principal Applied Scientist - Generative AI",
         "Key": "Oracle:349106"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Oracle:345731": {
@@ -2359,10 +2476,11 @@
         "Summary": "The Director Data Center Facilities Development JAPAC leads the planning and delivery of data center development programs across Japan and Asia Pacific. Based in Singapore or Australia, the role ensures facilities are delivered safely, on schedule, within budget, and ready for operations.",
         "Key": "Oracle:345731"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Director facilities development role, senior and facilities."
     },
     "TfNSW:1371061166": {
@@ -2377,10 +2495,11 @@
         "Summary": "You want to do work that makes a positive difference to local communities. You\u2019ve been developing your trade skills and are ready to work on projects that matter to the people of NSW. You know that quality matters and that delivering results requires a great team. In this role, you\u2019ll: Undertake a range of carpentry trade activities associated with the maintenance, repair and construction of bridg\u2026",
         "Key": "TfNSW:1371061166"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "TfNSW:jobs.transport.nsw.gov.au": {
@@ -2394,10 +2513,11 @@
         "Summary": "Click above to see other opportunities available atTransport for NSW",
         "Key": "TfNSW:jobs.transport.nsw.gov.au"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "TfNSW:1368758566": {
@@ -2412,10 +2532,11 @@
         "Summary": "You crave a career that pushes you, where you\u0027ll meet challenges head on and you\u0027re guaranteed to grow. Your innovative mindset is key to creating solutions to complex problems. Our systems drive our organisational success and underpin every journey our customers take. This is your opportunity to be part of an expert team who build and refine seamless technology experiences. In this role, you\u0027ll: \u2026",
         "Key": "TfNSW:1368758566"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "TfNSW:1371050166": {
@@ -2430,10 +2551,11 @@
         "Summary": "You may have been part of some big projects before, but this work is legacy-building. You have the opportunity to gain a wealth of expertise and a diverse range of skills, providing insight and knowledge without losing sight of your work-life balance or wellbeing. In this role, you\u0027ll: Join Sydney Trains in the Major Works Division as the Telecommunications Project Delivery Manager, where you will\u2026",
         "Key": "TfNSW:1371050166"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Senior project management role, not an entry-level hands-on IT position."
     },
     "TfNSW:948273910": {
@@ -2450,7 +2572,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2467,10 +2589,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000165175709"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000165172409": {
@@ -2485,10 +2608,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000165172409"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000165164699": {
@@ -2503,10 +2627,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000165164699"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000164959439": {
@@ -2523,7 +2648,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -2540,10 +2665,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000164946179"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163797120": {
@@ -2558,10 +2684,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000163797120"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163601785": {
@@ -2576,10 +2703,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000163601785"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000163104919": {
@@ -2594,10 +2722,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000163104919"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000162695559": {
@@ -2612,10 +2741,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000162695559"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000160543109": {
@@ -2630,10 +2760,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000160543109"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000160125310": {
@@ -2648,10 +2779,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000160125310"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000160124819": {
@@ -2666,10 +2798,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000160124819"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000159746959": {
@@ -2684,10 +2817,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000159746959"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "NEXTDC:744000157981221": {
@@ -2702,10 +2836,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000157981221"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "NEXTDC:744000149263769": {
@@ -2720,10 +2855,11 @@
         "Summary": "Mid-Senior Level",
         "Key": "NEXTDC:744000149263769"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:A8F013ABBC": {
@@ -2738,10 +2874,11 @@
         "Summary": "",
         "Key": "CDC:A8F013ABBC"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:01695A4A31": {
@@ -2756,10 +2893,11 @@
         "Summary": "Development",
         "Key": "CDC:01695A4A31"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Design project manager role, irrelevant to hands-on IT equipment work."
     },
     "CDC:30E01B154A": {
@@ -2774,10 +2912,11 @@
         "Summary": "Operations",
         "Key": "CDC:30E01B154A"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B124B7EBC5": {
@@ -2792,10 +2931,11 @@
         "Summary": "Operations",
         "Key": "CDC:B124B7EBC5"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:D864A113B5": {
@@ -2810,10 +2950,11 @@
         "Summary": "",
         "Key": "CDC:D864A113B5"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:F22704FCC1": {
@@ -2828,10 +2969,11 @@
         "Summary": "Information and Security",
         "Key": "CDC:F22704FCC1"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C0CE6208F9": {
@@ -2846,10 +2988,11 @@
         "Summary": "Customer",
         "Key": "CDC:C0CE6208F9"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:D256D1CF59": {
@@ -2864,10 +3007,11 @@
         "Summary": "Operations",
         "Key": "CDC:D256D1CF59"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B9D5078003": {
@@ -2882,10 +3026,11 @@
         "Summary": "Operations",
         "Key": "CDC:B9D5078003"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5FF5E535C6": {
@@ -2900,10 +3045,11 @@
         "Summary": "Operations",
         "Key": "CDC:5FF5E535C6"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:D6F45F631E": {
@@ -2918,10 +3064,11 @@
         "Summary": "People and Culture",
         "Key": "CDC:D6F45F631E"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:96075B9AA5": {
@@ -2936,10 +3083,11 @@
         "Summary": "",
         "Key": "CDC:96075B9AA5"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:00D19CC149": {
@@ -2954,10 +3102,11 @@
         "Summary": "Development",
         "Key": "CDC:00D19CC149"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:DA657E3219": {
@@ -2972,10 +3121,11 @@
         "Summary": "Operations",
         "Key": "CDC:DA657E3219"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Critical environment technician is a facilities and operations role, not IT hardware."
     },
     "CDC:3530EDC7A5": {
@@ -2990,10 +3140,11 @@
         "Summary": "Operations",
         "Key": "CDC:3530EDC7A5"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:9F4DCFAF79": {
@@ -3008,10 +3159,11 @@
         "Summary": "Operations",
         "Key": "CDC:9F4DCFAF79"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:358675DA81": {
@@ -3026,10 +3178,11 @@
         "Summary": "Operations",
         "Key": "CDC:358675DA81"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:772216EF26": {
@@ -3044,10 +3197,11 @@
         "Summary": "Operations",
         "Key": "CDC:772216EF26"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: HVAC and electrical facilities service technician, explicitly excluded."
     },
     "CDC:B42D9810BF": {
@@ -3062,10 +3216,11 @@
         "Summary": "Operations",
         "Key": "CDC:B42D9810BF"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:5C4C61C2D0": {
@@ -3080,10 +3235,11 @@
         "Summary": "Operations",
         "Key": "CDC:5C4C61C2D0"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:31DC0DC2A0": {
@@ -3098,10 +3254,11 @@
         "Summary": "Operations",
         "Key": "CDC:31DC0DC2A0"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:DF6EF7FEFB": {
@@ -3116,10 +3273,11 @@
         "Summary": "Finance",
         "Key": "CDC:DF6EF7FEFB"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:6A788D3403": {
@@ -3134,10 +3292,11 @@
         "Summary": "Strategy",
         "Key": "CDC:6A788D3403"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:9469EF4545": {
@@ -3152,10 +3311,11 @@
         "Summary": "Customer",
         "Key": "CDC:9469EF4545"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:6CB505C2E9": {
@@ -3170,10 +3330,11 @@
         "Summary": "Operations",
         "Key": "CDC:6CB505C2E9"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5464BCE8C5": {
@@ -3188,10 +3349,11 @@
         "Summary": "Operations",
         "Key": "CDC:5464BCE8C5"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5C34BF3173": {
@@ -3206,10 +3368,11 @@
         "Summary": "Customer",
         "Key": "CDC:5C34BF3173"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Customer success manager role, not a hands-on IT or infrastructure position."
     },
     "CDC:C982410A4F": {
@@ -3224,10 +3387,11 @@
         "Summary": "Operations",
         "Key": "CDC:C982410A4F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: HVAC and electrical service technician, strictly a facilities role."
     },
     "CDC:B5545B6997": {
@@ -3242,10 +3406,11 @@
         "Summary": "Operations",
         "Key": "CDC:B5545B6997"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:419A0D41F4": {
@@ -3260,10 +3425,11 @@
         "Summary": "Development",
         "Key": "CDC:419A0D41F4"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:5D80FAD350": {
@@ -3278,10 +3444,11 @@
         "Summary": "Finance",
         "Key": "CDC:5D80FAD350"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C7E86CA821": {
@@ -3296,10 +3463,11 @@
         "Summary": "People and Culture",
         "Key": "CDC:C7E86CA821"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:72A0DAF800": {
@@ -3314,10 +3482,11 @@
         "Summary": "Development",
         "Key": "CDC:72A0DAF800"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:C22C63F31F": {
@@ -3332,10 +3501,11 @@
         "Summary": "Operations",
         "Key": "CDC:C22C63F31F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:EC98ABBFE8": {
@@ -3350,10 +3520,11 @@
         "Summary": "Development",
         "Key": "CDC:EC98ABBFE8"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:CF9047C276": {
@@ -3368,10 +3539,11 @@
         "Summary": "Operations",
         "Key": "CDC:CF9047C276"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:B7A4A71774": {
@@ -3386,10 +3558,11 @@
         "Summary": "Operations",
         "Key": "CDC:B7A4A71774"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "CDC:F016EDB337": {
@@ -3404,10 +3577,11 @@
         "Summary": "Development",
         "Key": "CDC:F016EDB337"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "CDC:11628F1A69": {
@@ -3422,10 +3596,11 @@
         "Summary": "Development",
         "Key": "CDC:11628F1A69"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:4E21854494": {
@@ -3440,10 +3615,11 @@
         "Summary": "Australian Markets, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:4E21854494"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:185EE769F4": {
@@ -3458,10 +3634,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Cybersecurity",
         "Key": "Datacom:185EE769F4"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:39630D6A89": {
@@ -3476,10 +3653,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Networks",
         "Key": "Datacom:39630D6A89"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:AC720A0290": {
@@ -3494,10 +3672,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Cybersecurity",
         "Key": "Datacom:AC720A0290"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:4941E05B8F": {
@@ -3512,10 +3691,11 @@
         "Summary": "New Zealand Market, Professional Services, Digital Engineering",
         "Key": "Datacom:4941E05B8F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:73C0CC240E": {
@@ -3530,10 +3710,11 @@
         "Summary": "",
         "Key": "Datacom:73C0CC240E"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1BF8AF4F3B": {
@@ -3548,10 +3729,11 @@
         "Summary": "New Zealand Market, PSG, Field Engineering",
         "Key": "Datacom:1BF8AF4F3B"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6755A5BF7C": {
@@ -3566,10 +3748,11 @@
         "Summary": "New Zealand Market, Infrastructure Products, Cybersecurity",
         "Key": "Datacom:6755A5BF7C"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1644A5A777": {
@@ -3584,10 +3767,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Networks",
         "Key": "Datacom:1644A5A777"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:82841C83E3": {
@@ -3602,10 +3786,11 @@
         "Summary": "Australian Markets, PSG, Product Services Shared Costs",
         "Key": "Datacom:82841C83E3"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:80A5528935": {
@@ -3620,10 +3805,11 @@
         "Summary": "New Zealand Market, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:80A5528935"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:91BAA54DD9": {
@@ -3638,10 +3824,11 @@
         "Summary": "New Zealand Market, Professional Services, Digital Engineering",
         "Key": "Datacom:91BAA54DD9"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:462585761D": {
@@ -3656,10 +3843,11 @@
         "Summary": "Australian Markets, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:462585761D"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:3239477885": {
@@ -3674,10 +3862,11 @@
         "Summary": "New Zealand Market, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:3239477885"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:5CC1C0EC22": {
@@ -3692,10 +3881,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Networks",
         "Key": "Datacom:5CC1C0EC22"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:06F45356A6": {
@@ -3710,10 +3900,11 @@
         "Summary": "New Zealand Market, Managed Operations, Project Services",
         "Key": "Datacom:06F45356A6"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:37F261501F": {
@@ -3728,10 +3919,11 @@
         "Summary": "Australian Markets, Managed Operations, Customer Delivery",
         "Key": "Datacom:37F261501F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:DE39A1E812": {
@@ -3746,10 +3938,11 @@
         "Summary": "New Zealand Market, Managed Operations, Customer Delivery",
         "Key": "Datacom:DE39A1E812"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:9441F53512": {
@@ -3764,10 +3957,11 @@
         "Summary": "Corporate, Centralised Services, Common Overheads",
         "Key": "Datacom:9441F53512"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6AFA174269": {
@@ -3782,10 +3976,11 @@
         "Summary": "Australian Markets, Managed Operations, Customer Delivery",
         "Key": "Datacom:6AFA174269"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:D2C9378B3D": {
@@ -3800,10 +3995,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Networks",
         "Key": "Datacom:D2C9378B3D"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7528FE3703": {
@@ -3818,10 +4014,11 @@
         "Summary": "Australian Markets, Managed Operations, CX Operations",
         "Key": "Datacom:7528FE3703"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:3E354C5994": {
@@ -3836,10 +4033,11 @@
         "Summary": "New Zealand Market, Professional Services, Digital Engineering",
         "Key": "Datacom:3E354C5994"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:B02F444290": {
@@ -3854,10 +4052,11 @@
         "Summary": "New Zealand Market, Professional Services, Delivery Assurance",
         "Key": "Datacom:B02F444290"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:D3D46F82DB": {
@@ -3872,10 +4071,11 @@
         "Summary": "Australian Markets, Sales \u0026 Operations, Customer Practice",
         "Key": "Datacom:D3D46F82DB"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:9F73FA0C3C": {
@@ -3890,10 +4090,11 @@
         "Summary": "New Zealand Market, Professional Services, Artificial Intelligence",
         "Key": "Datacom:9F73FA0C3C"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:A9444A41E3": {
@@ -3908,10 +4109,11 @@
         "Summary": "New Zealand Market, Professional Services, Artificial Intelligence",
         "Key": "Datacom:A9444A41E3"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:3732EB79FF": {
@@ -3926,10 +4128,11 @@
         "Summary": "Australian Markets, Managed Operations, CX Operations",
         "Key": "Datacom:3732EB79FF"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:C669CA9AAC": {
@@ -3944,10 +4147,11 @@
         "Summary": "New Zealand Market, Managed Operations, Project Services",
         "Key": "Datacom:C669CA9AAC"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:60D9E0EE22": {
@@ -3962,10 +4166,11 @@
         "Summary": "",
         "Key": "Datacom:60D9E0EE22"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:6C4BF86D54": {
@@ -3980,10 +4185,11 @@
         "Summary": "Australian Markets, Managed Operations, Customer Delivery",
         "Key": "Datacom:6C4BF86D54"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:2A61678B80": {
@@ -3998,10 +4204,11 @@
         "Summary": "New Zealand Market, Professional Services, Delivery Assurance",
         "Key": "Datacom:2A61678B80"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:C441703551": {
@@ -4016,10 +4223,11 @@
         "Summary": "Australian Markets, Managed Operations, Customer Delivery",
         "Key": "Datacom:C441703551"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:CE93033F73": {
@@ -4034,10 +4242,11 @@
         "Summary": "Asia, Finance, Corp Group Financial Control \u0026 Accounting",
         "Key": "Datacom:CE93033F73"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:ADE514A7CF": {
@@ -4052,10 +4261,11 @@
         "Summary": "Australian Markets, Managed Operations, CX Operations",
         "Key": "Datacom:ADE514A7CF"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:37B7E7B8B2": {
@@ -4070,10 +4280,11 @@
         "Summary": "Australian Markets, PSG, Product Services Shared Costs",
         "Key": "Datacom:37B7E7B8B2"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:21B9D4DCE7": {
@@ -4088,10 +4299,11 @@
         "Summary": "New Zealand Market, Professional Services, Business Platforms",
         "Key": "Datacom:21B9D4DCE7"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:4899FE577E": {
@@ -4106,10 +4318,11 @@
         "Summary": "New Zealand Market, Professional Services, Business Platforms",
         "Key": "Datacom:4899FE577E"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:AFC07FF3CB": {
@@ -4124,10 +4337,11 @@
         "Summary": "New Zealand Market, Professional Services, Business Platforms",
         "Key": "Datacom:AFC07FF3CB"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:5A86DBADE9": {
@@ -4142,10 +4356,11 @@
         "Summary": "New Zealand Market, Professional Services, Business Platforms",
         "Key": "Datacom:5A86DBADE9"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7D27AA01B4": {
@@ -4160,10 +4375,11 @@
         "Summary": "SaaS Products, SaaS Products, LG Professional Services",
         "Key": "Datacom:7D27AA01B4"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:352F2FA20E": {
@@ -4178,10 +4394,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Cybersecurity",
         "Key": "Datacom:352F2FA20E"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:897CB6CC7D": {
@@ -4196,10 +4413,11 @@
         "Summary": "Australian Markets, Infrastructure Products, Cybersecurity",
         "Key": "Datacom:897CB6CC7D"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:D8E7F541BB": {
@@ -4214,10 +4432,11 @@
         "Summary": "New Zealand Market, Professional Services, Artificial Intelligence",
         "Key": "Datacom:D8E7F541BB"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1C6EE2BA7B": {
@@ -4232,10 +4451,11 @@
         "Summary": "Australian Markets, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:1C6EE2BA7B"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:1200C2068F": {
@@ -4250,10 +4470,11 @@
         "Summary": "New Zealand Market, Professional Services, Digital Engineering",
         "Key": "Datacom:1200C2068F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:93538F7309": {
@@ -4268,10 +4489,11 @@
         "Summary": "Australian Markets, Professional Services, Data and Intelligence Platforms",
         "Key": "Datacom:93538F7309"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:22A0D3CA59": {
@@ -4286,10 +4508,11 @@
         "Summary": "Australian Markets, Professional Services, Consulting Services",
         "Key": "Datacom:22A0D3CA59"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:094F16B766": {
@@ -4304,10 +4527,11 @@
         "Summary": "New Zealand Market, Professional Services, Core Platforms",
         "Key": "Datacom:094F16B766"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:FFD4AA1854": {
@@ -4322,10 +4546,11 @@
         "Summary": "New Zealand Market, Professional Services, Digital Engineering",
         "Key": "Datacom:FFD4AA1854"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:89F34C33A6": {
@@ -4340,10 +4565,11 @@
         "Summary": "Australian Markets, Managed Operations, Intelligent Workspace",
         "Key": "Datacom:89F34C33A6"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:E378F393FC": {
@@ -4358,10 +4584,11 @@
         "Summary": "New Zealand Market, Professional Services, Business Platforms",
         "Key": "Datacom:E378F393FC"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:ECFCF04737": {
@@ -4376,10 +4603,11 @@
         "Summary": "New Zealand Market, Professional Services, Core Platforms",
         "Key": "Datacom:ECFCF04737"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:2838FEA402": {
@@ -4394,10 +4622,11 @@
         "Summary": "Asia, Managed Operations, Tech SOE",
         "Key": "Datacom:2838FEA402"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:1E699C6EBB": {
@@ -4412,10 +4641,11 @@
         "Summary": "New Zealand Market, Professional Services, Data and Intelligence Platforms",
         "Key": "Datacom:1E699C6EBB"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:2E24FFAD2C": {
@@ -4430,10 +4660,11 @@
         "Summary": "New Zealand Market, Professional Services, Data and Intelligence Platforms",
         "Key": "Datacom:2E24FFAD2C"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:8C09F68497": {
@@ -4448,10 +4679,11 @@
         "Summary": "New Zealand Market, Professional Services, Data and Intelligence Platforms",
         "Key": "Datacom:8C09F68497"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:859C12B2F8": {
@@ -4468,7 +4700,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
@@ -4487,10 +4719,11 @@
         "Summary": "Asia, App Services ANZ, Core Platforms",
         "Key": "Datacom:ECDC827BA0"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:86AF8EDF68": {
@@ -4505,10 +4738,11 @@
         "Summary": "Australian Markets, Managed Operations, Customer Delivery",
         "Key": "Datacom:86AF8EDF68"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Datacom:9783872E0C": {
@@ -4523,10 +4757,11 @@
         "Summary": "New Zealand Market, Managed Operations, Customer Delivery",
         "Key": "Datacom:9783872E0C"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Datacom:7AE86BC58F": {
@@ -4541,10 +4776,11 @@
         "Summary": "Australian Markets, Managed Operations, CX Operations",
         "Key": "Datacom:7AE86BC58F"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-161198": {
@@ -4558,10 +4794,11 @@
         "Summary": "Posted 30\u002B Days Ago",
         "Key": "Equinix:JR-161198"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: Shift lead facilities role handling critical infrastructure, not IT servers."
     },
     "Equinix:JR-164745": {
@@ -4575,10 +4812,11 @@
         "Summary": "Posted 18 Days Ago",
         "Key": "Equinix:JR-164745"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "AI: HVAC and mechanical critical facilities engineer role, explicitly excluded."
     },
     "Equinix:JR-163390-1": {
@@ -4592,10 +4830,11 @@
         "Summary": "Posted 2 Days Ago",
         "Key": "Equinix:JR-163390-1"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-163356": {
@@ -4609,10 +4848,11 @@
         "Summary": "Posted 30\u002B Days Ago",
         "Key": "Equinix:JR-163356"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-165042": {
@@ -4626,10 +4866,11 @@
         "Summary": "Posted 5 Days Ago",
         "Key": "Equinix:JR-165042"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "no matching role words"
     },
     "Equinix:JR-164405-1": {
@@ -4643,10 +4884,11 @@
         "Summary": "Posted 30\u002B Days Ago",
         "Key": "Equinix:JR-164405-1"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-161357": {
@@ -4660,10 +4902,11 @@
         "Summary": "Posted 6 Days Ago",
         "Key": "Equinix:JR-161357"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164944": {
@@ -4677,10 +4920,11 @@
         "Summary": "Posted 6 Days Ago",
         "Key": "Equinix:JR-164944"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-163174": {
@@ -4694,10 +4938,11 @@
         "Summary": "Posted 30\u002B Days Ago",
         "Key": "Equinix:JR-163174"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164191": {
@@ -4711,10 +4956,11 @@
         "Summary": "Posted 18 Days Ago",
         "Key": "Equinix:JR-164191"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
     },
     "Equinix:JR-164041": {
@@ -4728,46 +4974,89 @@
         "Summary": "Posted 11 Days Ago",
         "Key": "Equinix:JR-164041"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 2,
       "RelevanceReason": "outside Sydney area"
+    },
+    "Oracle:336367": {
+      "Listing": {
+        "Source": "Oracle",
+        "Id": "336367",
+        "Title": "Data Center Support Services Technician",
+        "Company": "Oracle",
+        "Location": "NORTH RYDE, Australia",
+        "Url": "https://careers.oracle.com/en/sites/jobsearch/job/336367",
+        "PostedAt": "2026-12-07T00:00:00+00:00",
+        "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
+        "Key": "Oracle:336367"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-08T00:26:31.6560261+00:00"
+    },
+    "Oracle:336369": {
+      "Listing": {
+        "Source": "Oracle",
+        "Id": "336369",
+        "Title": "Data Center Support Services Technician",
+        "Company": "Oracle",
+        "Location": "NORTH RYDE, Australia",
+        "Url": "https://careers.oracle.com/en/sites/jobsearch/job/336369",
+        "PostedAt": "2026-12-07T00:00:00+00:00",
+        "Summary": "Data Centre Technician in Sydney, Australia. Exciting new opportunity to join a rapidly growing team. We\u0027re looking for an individual who thrives in a fast-paced data centre environment, can handle diverse functional responsibilities, is team-oriented, and results driven. If this sounds like you, apply today!",
+        "Key": "Oracle:336369"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
+      "LastSeen": "2026-12-08T00:26:31.6560261+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-08T00:26:31.6560261+00:00"
     }
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-07T03:02:49.1630191+00:00",
+      "LastSuccess": "2026-12-08T00:26:31.6560261+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
