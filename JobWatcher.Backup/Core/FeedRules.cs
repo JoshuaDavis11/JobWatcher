@@ -117,7 +117,7 @@ public sealed class DevRules(bool internships) : IFeedRules
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
     private static readonly Regex EntryWords = new(
-        @"junior|\bjnr\b|graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
+        @"junior|\bjnr\b|(?<!under|post)graduate|\bgrads?\b|entry[\s-]?level|associate|early[\s-]?career|apprentice|trainee|cadet|" +
         @"\b(engineer|developer)\s+(i|1)\b|level\s+1|new\s+grad",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
@@ -287,6 +287,9 @@ public sealed class DevRules(bool internships) : IFeedRules
     public string? RejectUnsupportedAi(JobListing job, string reason)
     {
         if (TitleIsEvidence(job.Title)) return null; // title is evidence
+        // Internship feed: every listing here already has an internship word in its title (PossiblyRelevant), so the
+        // level is proven and there's nothing to quote. The intern AI isn't asked for evidence at all.
+        if (internships && InternWords.IsMatch(job.Title)) return null;
         var r = reason.StartsWith("AI:", StringComparison.Ordinal) ? reason[3..].Trim() : reason.Trim();
         // "title: Graduate" is enough when the title really has an entry-level word: the title proves the level,
         // and the AI has judged it a software role (e.g. "2027 Graduate Program – Information Systems").
