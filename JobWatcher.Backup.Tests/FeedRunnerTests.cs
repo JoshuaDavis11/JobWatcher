@@ -17,6 +17,10 @@ public sealed class FeedRunnerTests : IDisposable
     private readonly FixtureHandler _http = new(); // no routes: every request throws
     private readonly DevRules _rules = new(internships: false);
 
+    // Read from the rules so these tests don't need editing at every ProfileVersion bump.
+    private static readonly int Current = new DevRules(internships: false).ProfileVersion;
+    private static readonly int Old = Current - 1;
+
     public FeedRunnerTests()
     {
         Directory.CreateDirectory(_dir);
@@ -41,10 +45,10 @@ public sealed class FeedRunnerTests : IDisposable
         Relevant = true, RelevanceReason = "title: Graduate",
     };
 
-    /// <summary>Saves a v7 state, runs the feed once (its only source fails, so nothing is fetched), returns output.</summary>
-    private async Task<string> RunWithOldState(bool dryRun, int savedVersion = 7)
+    /// <summary>Saves a previous-version state, runs the feed once (its only source fails, so nothing is fetched), returns output.</summary>
+    private async Task<string> RunWithOldState(bool dryRun, int? savedVersion = null)
     {
-        var state = new WatcherState { ClassifierVersion = savedVersion, LastRun = Day0.AddDays(1) };
+        var state = new WatcherState { ClassifierVersion = savedVersion ?? Old, LastRun = Day0.AddDays(1) };
         foreach (var t in new[] { Tracked(Electrical), Tracked(Software), Tracked(ClosedGeneric, JobStatus.Closed) })
             state.Jobs[t.Listing.Key] = t;
         StateStore.Save(Path.Combine(_dir, StateFile), state);
@@ -70,7 +74,7 @@ public sealed class FeedRunnerTests : IDisposable
     {
         var output = await RunWithOldState(dryRun: true);
 
-        Assert.Contains("rules changed (v7 -> v8)", output);
+        Assert.Contains($"rules changed (v{Old} -> v{Current})", output);
         Assert.Contains("dropped: Graduate Electrical Engineer (Co) - rule: non-software role", output);
         Assert.Contains("Filters updated.", output);
         Assert.DoesNotContain("dropped: Graduate Software Developer", output);
@@ -82,7 +86,7 @@ public sealed class FeedRunnerTests : IDisposable
     public async Task DryRun_DoesNotSaveState()
     {
         await RunWithOldState(dryRun: true);
-        Assert.Equal(7, Saved().ClassifierVersion);
+        Assert.Equal(Old, Saved().ClassifierVersion);
     }
 
     [Fact]
@@ -95,7 +99,7 @@ public sealed class FeedRunnerTests : IDisposable
         Assert.Equal(JobStatus.Open, job.Status);
         Assert.False(job.Relevant);
         Assert.StartsWith("rule: ", job.RelevanceReason);
-        Assert.Equal(8, Saved().ClassifierVersion);
+        Assert.Equal(Current, Saved().ClassifierVersion);
     }
 
     [Fact]

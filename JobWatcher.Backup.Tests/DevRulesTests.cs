@@ -272,6 +272,90 @@ public class DevRulesTests
         Assert.True(_dev.HardExclude(job).Excluded);
     }
 
+    // --- ProfileVersion 9: "AI" only in AI engineer/developer; more guard words (real SEEK dry-run titles) ---
+
+    [Fact]
+    public void AiBusinessAnalystHardExcluded()
+    {
+        const string title = "AI Business Analyst & Data Associate";
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.True(_dev.HardExclude(job).Excluded); // business analyst rule, no software word to override it
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+    }
+
+    [Theory]
+    [InlineData("Digital Communications Graduate")]
+    [InlineData("Digital Media Graduate Program")]
+    [InlineData("Technology Finance Graduate Program")]
+    [InlineData("Digital Design Graduate")]
+    [InlineData("People & Technology Graduate Program")]
+    [InlineData("UX Design Graduate Program - Digital")]
+    [InlineData("Digital Content Graduate")]
+    [InlineData("Content Creator Graduate - Digital")]
+    [InlineData("Graduate AI Specialist")]
+    [InlineData("AI Graduate")]
+    public void NonSoftwareDigitalStreamsNotKeptByTitle(string title)
+    {
+        var job = Listing(title);
+        Assert.False(DevRules.IsSoftwareTitle(title));
+        Assert.NotEqual(true, _dev.Decide(job)?.Relevant);
+        Assert.False(_dev.Fallback(job).Relevant);
+        Assert.NotNull(_dev.RejectUnsupportedAi(job, "AI: title: Graduate"));
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Engineer")]
+    [InlineData("AI & Automation Engineer Associate")]
+    [InlineData("Junior AI Developer")]
+    [InlineData("Sydney Water Graduate Program 2027 – Digital & Information Technology")]
+    [InlineData("ICT Graduate")]
+    [InlineData("Digital & Technology Graduate Intake")]
+    public void SoftwareAndTechProgramTitlesStillKept(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Specialist", false)]
+    [InlineData("AI Graduate", false)]
+    [InlineData("Graduate AI/ML Engineer", true)] // still kept: "ml" is a software word
+    [InlineData("Graduate Ai Engineer", true)]    // case-insensitive
+    public void AiAloneIsNotASoftwareWord(string title, bool software) =>
+        Assert.Equal(software, DevRules.IsSoftwareTitle(title));
+
+    // --- Review fix: anchored guard words (real tech programs survive) and wider AI engineer pattern ---
+
+    [Theory]
+    [InlineData("Digital & Technology Graduate Program – Product Design & Engineering")]
+    [InlineData("Technology Graduate Program (Systems Design)")]
+    [InlineData("IT Graduate Program – Solution Designer")]
+    [InlineData("Digital Graduate Program - Solution Design")]
+    [InlineData("Telecommunications Technology Graduate")]
+    [InlineData("ICT Graduate - Telecommunications")]
+    [InlineData("Technology Graduate Program - Content Platforms")]
+    public void AnchoredGuardWordsDontBlockTechPrograms(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
+    [Theory]
+    [InlineData("Graduate AI Solutions Engineer")]
+    [InlineData("Graduate AI Research Engineer")]
+    [InlineData("Junior AI Automation Engineer")]
+    [InlineData("AI and Automation Engineer Graduate")]
+    [InlineData("Junior AI-Engineer")]
+    [InlineData("Graduate Engineer - AI")]
+    [InlineData("Generative AI Engineer Graduate")]
+    [InlineData("Applied AI Engineer Graduate")]
+    public void AiEngineerVariantsKeptByTitle(string title)
+    {
+        Assert.True(DevRules.IsSoftwareTitle(title));
+        AssertKeptByTitle(title);
+    }
+
     private void AssertKeptByTitle(string title)
     {
         var job = Listing(title);
