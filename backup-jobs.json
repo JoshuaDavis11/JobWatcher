@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-13T09:07:44.2040604+00:00",
+  "LastRun": "2026-12-14T09:32:19.9826579+00:00",
   "LastDigest": "2026-12-13T22:49:09.2760641+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
@@ -94,7 +94,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
@@ -154,7 +154,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
@@ -1465,7 +1465,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
@@ -1503,7 +1503,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
@@ -1579,7 +1579,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
@@ -1657,7 +1657,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
@@ -1792,7 +1792,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring advanced routing protocols and network operating systems."
@@ -1887,7 +1887,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
@@ -2288,7 +2288,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2307,7 +2307,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2402,7 +2402,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2574,7 +2574,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2650,7 +2650,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -4702,7 +4702,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
@@ -4997,7 +4997,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
@@ -5040,7 +5040,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities/engineering role requiring 10\u002B years experience, not IT server/network work."
@@ -5059,47 +5059,66 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: involves computer networking, hardware troubleshooting, cabling, and Sydney location.",
       "LastChange": "New",
       "LastChangeAt": "2026-12-08T07:08:05.3882109+00:00"
+    },
+    "AWS:10626465": {
+      "Listing": {
+        "Source": "AWS",
+        "Id": "10626465",
+        "Title": "Network Development Engineer, Network - Core",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10626465/network-development-engineer-network-core",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Do you like to use network and Unix systems engineering to deliver simple, sustainable, and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next- \u2026 Would you like to play a key role in driving the stability and sustainability of next-generation Basic qualifications: - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - Knowledge of network analysis fundamentals and robust troubleshooting - Experience in major internet routing protocols, specifically BGP and OSPF - Experience with network operating systems such as Cisco IOS and Junos - Experience working in a Linux/Unix environment Preferred: - Knowledge of IT best practice frameworks (ITIL, COBIT) and operational excellence concepts or methodologies - Knowledge of network hardware and packet forwarding architectures - Experience with \u2026",
+        "Key": "AWS:10626465"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Engineering role requiring extensive networking and routing experience, not entry-level infrastructure."
     }
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
