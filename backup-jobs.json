@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-14T09:32:19.9826579+00:00",
+  "LastRun": "2026-12-15T15:26:19.3244555+00:00",
   "LastDigest": "2026-12-13T22:49:09.2760641+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
@@ -94,7 +94,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
@@ -154,7 +154,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
@@ -1465,7 +1465,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
@@ -1503,7 +1503,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
@@ -1579,7 +1579,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
@@ -1657,7 +1657,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
@@ -1792,7 +1792,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring advanced routing protocols and network operating systems."
@@ -1887,7 +1887,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
@@ -2288,7 +2288,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2307,7 +2307,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2402,7 +2402,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2574,7 +2574,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2650,7 +2650,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -4702,7 +4702,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
@@ -4997,7 +4997,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
@@ -5040,7 +5040,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities/engineering role requiring 10\u002B years experience, not IT server/network work."
@@ -5059,7 +5059,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: involves computer networking, hardware troubleshooting, cabling, and Sydney location.",
@@ -5080,45 +5080,111 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-14T09:32:19.9826579+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring extensive networking and routing experience, not entry-level infrastructure."
+    },
+    "AWS:10628986": {
+      "Listing": {
+        "Source": "AWS",
+        "Id": "10628986",
+        "Title": "Data Center IT Operations Technician, Data Center Operations",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10628986/data-center-it-operations-technician-data-center-operations",
+        "PostedAt": "2026-12-15T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma Preferred: - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS:10628986"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
+      "LastChange": "Reposted",
+      "LastChangeAt": "2026-12-15T15:26:19.3244555+00:00",
+      "RepostOfKey": "AWS:10517795"
+    },
+    "AWS:10628976": {
+      "Listing": {
+        "Source": "AWS",
+        "Id": "10628976",
+        "Title": "Data Center IT Operations Technician, Data Center Operations",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10628976/data-center-it-operations-technician-data-center-operations",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma Preferred: - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS:10628976"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
+      "LastChange": "Reposted",
+      "LastChangeAt": "2026-12-15T15:26:19.3244555+00:00",
+      "RepostOfKey": "AWS:10517795"
+    },
+    "AWS:10628987": {
+      "Listing": {
+        "Source": "AWS",
+        "Id": "10628987",
+        "Title": "Data Center IT Operations Technician, Data Center Operations",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10628987/data-center-it-operations-technician-data-center-operations",
+        "PostedAt": "2026-12-15T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 2\u002B years of computer hardware troubleshooting and repair experience - 1\u002B years of computer networking experience - High school or equivalent diploma Preferred: - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS:10628987"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
+      "LastChange": "Reposted",
+      "LastChangeAt": "2026-12-15T15:26:19.3244555+00:00",
+      "RepostOfKey": "AWS:10517795"
     }
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }

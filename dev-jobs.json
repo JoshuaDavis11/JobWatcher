@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-14T09:32:19.9826579+00:00",
+  "LastRun": "2026-12-15T15:26:19.3244555+00:00",
   "LastDigest": "2026-12-13T22:49:09.2760641+00:00",
   "ClassifierVersion": 10,
   "Jobs": {
@@ -18,7 +18,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
@@ -97,7 +97,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
@@ -116,7 +116,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00224\u002B years of non-internship professional software development experience\u0022"
@@ -135,7 +135,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of software development experience\u0022"
@@ -154,7 +154,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -175,7 +175,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -190,13 +190,13 @@
         "Company": "IMC Trading",
         "Location": "Sydney,  Australia",
         "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4760871101",
-        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "PostedAt": "2026-12-15T02:58:24-05:00",
         "Summary": "At IMC, technology is not a department; it\u2019s at the heart of everything we do. Developed in-house, our innovative software makes millions of trading decisions daily, and we win by making better and fa \u2026 IMC\u2019s Sydney based C\u002B\u002B Execution development teams work on software that sits directly in the latency-critical loop of our technology stack and touches every part of our organisation. Working through internal client requests. Gathering details, requirements and feedback from a range of internal stakeholders in order to implement creative automation solutions using innovative coding practices. Your Skills and Experience: Strong programming skills in C\u002B\u002B. Experience in latest versions of C\u002B\u002B highly desirable Comfortable in Linux environments Experience gathering business requirements, communicating with key stakeholders and delivering solutions quickly The ability to work on greenfield proj\u2026",
         "Key": "Greenhouse:imc-4760871101"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -209,13 +209,13 @@
         "Company": "IMC Trading",
         "Location": "Sydney,  Australia",
         "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/5020041101",
-        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "PostedAt": "2026-12-15T02:58:24-05:00",
         "Summary": "At IMC, technology is not a department; it\u2019s at the heart of everything we do. Developed in house, our innovative software makes millions of trading decisions daily, and we win by making better and fa \u2026 The team partners with trading, technology and risk stakeholders in Sydney and around the world to help IMC enter new markets, make smarter decisions and run more reliable, performant systems. Your Core Responsibilities: Design, build and maintain high-performance Java services for instrument definition, position tracking, market risk, execution risk controls and PnL reporting Extend our core platforms so IMC\u0027s trading systems can support new markets, products and exchanges Work directly with traders, risk managers and engineers, locally and globally, to turn their requirements into robust, scalable solutions Improve the reliability, latency and throughput of systems that every IMC tradin\u2026",
         "Key": "Greenhouse:imc-5020041101"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -228,13 +228,13 @@
         "Company": "IMC Trading",
         "Location": "Hong Kong, Hong Kong; Sydney,  Australia",
         "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4908869101",
-        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "PostedAt": "2026-12-15T02:58:24-05:00",
         "Summary": "Machine Learning Engineers at IMC play a pivotal role in building the systems that drive training and deployment of large-scale ML models across IMC\u0027s global operations. They collaborate with quantita \u2026 Across both areas: Extend and improve the internals of machine learning frameworks and open-source tools to raise their performance for our workloads. Your Skills and Experience: Core, regardless of focus area: 3\u002B years\u0027 experience in machine learning, with a focus on training or inference systems. Production inference systems: hands-on experience building and hardening real-time, low-latency prediction pipelines in high-performance environments.",
         "Key": "Greenhouse:imc-4908869101"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years\u0027 experience\u0022"
@@ -247,13 +247,13 @@
         "Company": "IMC Trading",
         "Location": "Sydney,  Australia",
         "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4871364101",
-        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "PostedAt": "2026-12-15T02:58:24-05:00",
         "Summary": "As a Performance Engineer at IMC, you will play a pivotal role in analysing, optimising, and tuning our systems\u0027 interaction with exchange systems holistically. Working closely with traders and engine \u2026 Your Skills and Experience: Most of the following will apply \u2014 we don\u0027t expect every candidate to check every box: Comfortable using statistics and data analysis to test hypotheses at scale, not just qualitative or manual investigation. Strong understanding of networking, computer internals, and Linux systems. Proven commercial experience writing and shipping production code \u2014 Python and/or C\u002B\u002B or Java About Us IMC is a research-driven trading firm where quantitative modeling, machine learning, and engineering shape how modern markets are traded.",
         "Key": "Greenhouse:imc-4871364101"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -266,13 +266,13 @@
         "Company": "IMC Trading",
         "Location": "Sydney,  Australia",
         "Url": "https://job-boards.eu.greenhouse.io/imc/jobs/4697639101",
-        "PostedAt": "2026-11-30T08:23:40-05:00",
+        "PostedAt": "2026-12-15T02:58:24-05:00",
         "Summary": "Join our dynamic and high-impact Data Engineering team, where you\u0027ll be responsible for our large-scale data collection, storage, access and query platforms. The work includes the safe and reliable op \u2026 You will join a growing team of four in Sydney which is part of the larger APAC Data Team, and will collaborate with counterparts in Chicago, Mumbai and Amsterdam. Your Skills and Experience: 2\u002B years of experience in managing large-scale multi-petabyte data infrastructure in a similar role. Knowledge of Linux system administration and internals, with proven ability to troubleshoot issues in Linux environments. Experience in at least one of the following technologies: Kafka, HDFS, Kubernetes. Experience with data access technologies such as Dremio and Presto.",
         "Key": "Greenhouse:imc-4697639101"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "asks: \u00222\u002B years of experience\u0022",
@@ -333,7 +333,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -372,7 +372,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -391,7 +391,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -410,7 +410,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of professional experience\u0022"
@@ -429,7 +429,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: support and escalations role, not a software developer position"
@@ -448,7 +448,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: support and escalations role, not a software developer position"
@@ -467,7 +467,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: sales and account development role, not software engineering"
@@ -486,7 +486,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: level 3 senior engineering role requiring advanced experience"
@@ -505,7 +505,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: technical services support role, not software development"
@@ -544,7 +544,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of total professional experience\u0022"
@@ -558,12 +558,12 @@
         "Location": "Australia (remote)",
         "Url": "https://jobs.lever.co/megaport/49b7579a-729e-44a9-b6c2-e8b95847708d",
         "PostedAt": "2026-10-29T06:08:08.387+00:00",
-        "Summary": "Employment type: Full-time - Permanent. About Megaport We\u2019re not your typical tech company \u2013 and we don\u2019t want to be. Megaport is the global leader in Network as a Service (NaaS), and has transformed the way businesses connect to the cloud, \u2026 We\u2019re publicly listed on the Australian Stock Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, Oracle, IBM, and more. Headquartered in Brisbane with a crew of over 600 people spread across Asia-Pacific, Europe, and the Americas, our employees enjoy an environment that is collaborative, supportive, and (actually) fun. Your Role You\u2019ve got a few years of building backend services under your belt, and you\u2019re ready to own real features on systems that customers depend on every day. We\u2019re looking for a mid-level Backend Engineer to join our Engineering team and help us ship high-quality software, faster.",
+        "Summary": "Employment type: Full-time - Permanent. About Megaport We\u2019re not your typical tech company - and don\u2019t want to be. Megaport\u2019s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, an \u2026 We\u2019re publicly listed on the Australian Securities Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, and more. Headquartered in Brisbane with a crew of over 600 people spread across Asia-Pacific, Europe, and the Americas, our employees enjoy an environment that is collaborative, supportive, and (actually) fun. Your Role You\u2019ve got a few years of building backend services under your belt, and you\u2019re ready to own real features on systems that customers depend on every day. We\u2019re looking for a mid-level Backend Engineer to join our Engineering team and help us ship high-quality software, faster.",
         "Key": "Lever:megaport-49b7579a-729e-44a9-b6c2-e8b95847708d"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks: \u0022a few years\u0022 of backend experience"
@@ -582,7 +582,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -601,7 +601,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no specific junior or experience level stated in requirements"
@@ -640,7 +640,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: IT support and operations role, not software development"
@@ -659,7 +659,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -697,7 +697,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: hardware and data center technicians are not relevant software roles"
@@ -716,7 +716,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: consultant role is not a software engineering role"
@@ -735,7 +735,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: hardware technicians are not relevant software roles"
@@ -774,7 +774,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Senior role requires senior experience level."
@@ -793,7 +793,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-10T09:40:46.0036208+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00224-6 years of systems engineering experience\u0022"
@@ -812,7 +812,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-11T10:55:48.1648348+00:00",
-      "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
@@ -831,7 +831,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-11T10:55:48.1648348+00:00",
-      "LastSeen": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Support role without required junior/graduate title or experience quote."
@@ -848,64 +848,124 @@
         "Summary": "Employment type: Max term contract - Full time. HomeMade, Mable, Leap in! and Mable Direct are entities under the Attain Healthtech Group of companies. While our companies are diverse, three similarities bind us: 1. We exist to create lasting, posi \u2026 About Mable Mable is one of Australia\u0027s leading and fastest-growing healthtech platforms. As a purpose-driven company, we are where thousands of people with disability and older Australians have connected with independent support workers of their choosing and on terms that suit them. With more than 25 million hours of support facilitated since 2014, it\u0027s no wonder we have been recognised on the AFR\u0027s Top 100, Deloitte Tech Fast 50, were previously awarded Australian Growth \u0026 Technology Growth Company of the Year. By working at Mable, you will join a high productivity and dynamic team environment, leading to meaningful change in Australia\u0027s care and support sectors. You will be responsible\u2026",
         "Key": "Lever:mable-870bf494-f3be-4378-94b9-a608c19ff44f"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-11T10:55:48.1648348+00:00",
       "LastSeen": "2026-12-13T09:07:44.2040604+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 2,
       "Relevant": false,
       "RelevanceReason": "AI: Max term contract and non-software technical trainer role."
+    },
+    "AWS Dev:10610800": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10610800",
+        "Title": "Software Development Engineer, Building Connectivity Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10610800/software-development-engineer-building-connectivity-engineering",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Every Amazon data center runs on networks no customer ever sees: the corporate network that engineers and tools use to reach the fleet, the segmented networks that cameras and badge readers ride on, t \u2026 Every Amazon data center runs on networks no customer ever sees: the corporate network that engineers and tools use to reach the fleet, the segmented networks that cameras and badge readers ride on, the Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Knowledge of professional software engineering \u0026 best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control ma\u2026",
+        "Key": "AWS Dev:10610800"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10610789": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10610789",
+        "Title": "Software Development Engineer, Building Connectivity Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10610789/software-development-engineer-building-connectivity-engineering",
+        "PostedAt": "2026-12-15T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Every Amazon data center runs on networks no customer ever sees: the corporate network that engineers and tools use to reach the fleet, the segmented networks that cameras and badge readers ride on, t \u2026 Every Amazon data center runs on networks no customer ever sees: the corporate network that engineers and tools use to reach the fleet, the segmented networks that cameras and badge readers ride on, the Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Knowledge of professional software engineering \u0026 best practices for full software development life cycle, including coding standards, software architectures, code reviews, source control ma\u2026",
+        "Key": "AWS Dev:10610789"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
+    },
+    "AWS Dev:10628978": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10628978",
+        "Title": "Software Engineer",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10628978/software-engineer",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Bachelor\u0027s degree in Computer Science or other technical degree or related experience - 1\u002B years of software development experience - Experience with at least one general-purpose programming language such as Java, Python, C\u002B\u002B, C#, Go, Rust, or TypeScript - Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments Preferred: - Knowledge of best practices for the full software development life cycle; SQL/NoSQL, scalability and fault-tolerance) Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of countr\u2026",
+        "Key": "AWS Dev:10628978"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "LastSeen": "2026-12-15T15:26:19.3244555+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "asks: \u00221\u002B years of software development experience\u0022",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-15T15:26:19.3244555+00:00"
     }
   },
   "Sources": {
     "AWS Dev": {
-      "LastSuccess": "2026-12-13T09:07:44.2040604+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "LastFailure": "2026-12-14T09:32:19.9826579+00:00",
       "LastError": "Response status code does not indicate success: 503 (Service Temporarily Unavailable).",
-      "ConsecutiveFailures": 1,
+      "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW Dev": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Greenhouse": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Lever": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Ashby": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Canva": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-14T09:32:19.9826579+00:00",
+      "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
