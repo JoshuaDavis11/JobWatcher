@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-17T01:47:40.4198562+00:00",
+  "LastRun": "2026-12-18T00:36:24.5721615+00:00",
   "LastDigest": "2026-12-13T22:49:09.2760641+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
@@ -94,7 +94,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
@@ -154,7 +154,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
@@ -1465,7 +1465,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
@@ -1503,7 +1503,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
@@ -1579,7 +1579,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
@@ -1657,7 +1657,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
@@ -1792,7 +1792,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring advanced routing protocols and network operating systems."
@@ -1887,7 +1887,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
@@ -2288,7 +2288,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2403,7 +2403,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2575,7 +2575,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2651,7 +2651,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -4703,7 +4703,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
@@ -4998,7 +4998,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
@@ -5041,7 +5041,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities/engineering role requiring 10\u002B years experience, not IT server/network work."
@@ -5060,7 +5060,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: involves computer networking, hardware troubleshooting, cabling, and Sydney location.",
@@ -5081,7 +5081,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-14T09:32:19.9826579+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring extensive networking and routing experience, not entry-level infrastructure."
@@ -5100,7 +5100,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5122,7 +5122,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5144,7 +5144,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5166,45 +5166,141 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-16T09:30:51.4921318+00:00",
-      "LastSeen": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Procurement and supply chain operations role, not hands-on IT hardware or infrastructure."
+    },
+    "AWS:10632445": {
+      "Listing": {
+        "Source": "AWS",
+        "Id": "10632445",
+        "Title": "Network Development Engineer, Corporate Network Automation Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10632445/network-development-engineer-corporate-network-automation-engineering",
+        "PostedAt": "2026-12-17T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon Corporate Network Automation Engineering Team owns automation for the deployment of every product and service that Network Engineering teams design and produce. In other words, we\u2019re the people \u2026 In other words, we\u2019re the people Basic qualifications: - 4\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 4\u002B years\u2019 hands-on experience in a network-focused technical role working with routing protocols and platforms in large-scale data centre and/or Enterprise Network - Solid understanding of network troubleshooting and performance including TCP performance (latency, jitter, buffers), throughput/packet rate testing, and L2/L3 path selection - Ability to discuss and compare features within routing protocols (e.g., BGP policy, OSPF LSDB, SD-WAN OMP) from a distributed systems perspective, with experience applying routing protocols to large-scale networks \u2026",
+        "Key": "AWS:10632445"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: asks 4\u002B yrs: requires 4\u002B years of network automation and routing experience."
+    },
+    "Oracle:350305": {
+      "Listing": {
+        "Source": "Oracle",
+        "Id": "350305",
+        "Title": "Implementation Consultant - Hospitality",
+        "Company": "Oracle",
+        "Location": "NORTH RYDE, Australia",
+        "Url": "https://careers.oracle.com/en/sites/jobsearch/job/350305",
+        "PostedAt": "2026-12-17T00:00:00+00:00",
+        "Summary": "We\u2019re hiring an experienced Consultant to implement and lead the delivery of Oracle Hospitality products, onsite or remotely, to the highest standards of quality and technical ability",
+        "Key": "Oracle:350305"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Not relevant: implementation consultant role, not hands-on IT infrastructure or hardware."
+    },
+    "CDC:521782A7DA": {
+      "Listing": {
+        "Source": "CDC",
+        "Id": "521782A7DA",
+        "Title": "Service Desk Coordinator (24/7 Shift)",
+        "Company": "CDC Data Centres",
+        "Location": "Eastern Creek, New South Wales, Australia",
+        "Url": "https://apply.workable.com/cdc-data-centres/j/521782A7DA/",
+        "PostedAt": "2026-12-17T00:00:00+00:00",
+        "Summary": "Operations",
+        "Key": "CDC:521782A7DA"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Not relevant: service desk coordinator role, likely call-centre or administrative focused."
+    },
+    "Datacom:4DB948A688": {
+      "Listing": {
+        "Source": "Datacom",
+        "Id": "4DB948A688",
+        "Title": "Service Desk Agent - North Sydney",
+        "Company": "Datacom",
+        "Location": "North Sydney, New South Wales, Australia",
+        "Url": "https://apply.workable.com/datacom1/j/4DB948A688/",
+        "PostedAt": "2026-12-17T00:00:00+00:00",
+        "Summary": "Australian Markets, Managed Operations, Customer Delivery",
+        "Key": "Datacom:4DB948A688"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: Not relevant: service desk agent role, mainly phone/call-centre based."
+    },
+    "Equinix:JR-165189": {
+      "Listing": {
+        "Source": "Equinix",
+        "Id": "JR-165189",
+        "Title": "Data Center Customer Operations Engineer (Entry-level)",
+        "Company": "Equinix",
+        "Location": "Alexandria / Mascot, Australia",
+        "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Customer-Operations-Engineer--Entry-level-_JR-165189",
+        "Summary": "Posted Today",
+        "Key": "Equinix:JR-165189"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "LastSeen": "2026-12-18T00:36:24.5721615+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: Relevant: entry-level data center operations engineer role involving physical hardware.",
+      "LastChange": "New",
+      "LastChangeAt": "2026-12-18T00:36:24.5721615+00:00"
     }
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-17T01:47:40.4198562+00:00",
+      "LastSuccess": "2026-12-18T00:36:24.5721615+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }

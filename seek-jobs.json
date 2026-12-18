@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-17T01:47:40.4198562+00:00",
+  "LastRun": "2026-12-18T00:36:24.5721615+00:00",
   "LastDigest": "2026-12-13T22:49:09.2760641+00:00",
   "ClassifierVersion": 10,
   "Jobs": {
@@ -3072,10 +3072,10 @@
   "Sources": {
     "SEEK": {
       "LastSuccess": "2026-12-15T15:26:19.3244555+00:00",
-      "LastFailure": "2026-12-17T01:47:40.4198562+00:00",
+      "LastFailure": "2026-12-18T00:36:24.5721615+00:00",
       "LastError": "Response status code does not indicate success: 500 (Internal Server Error).",
-      "ConsecutiveFailures": 2,
-      "FailureAlertSent": false
+      "ConsecutiveFailures": 3,
+      "FailureAlertSent": true
     }
   }
 }
