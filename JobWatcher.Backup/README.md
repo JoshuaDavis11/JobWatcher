@@ -7,10 +7,13 @@
 
 | Feed | Channel secret | What it posts | Sources |
 |---|---|---|---|
-| Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | AWS, Oracle, TfNSW, NEXTDC, CDC, Datacom, Equinix |
-| Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | Adzuna, Jooble, Greenhouse/Lever/Ashby boards of ~120 tech companies, AWS, TfNSW, Oracle, Datacom, NEXTDC, Equinix |
+| Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | TfNSW / Sydney Trains, Commonwealth Bank, Westpac, ANZ, EnergyAustralia, Transgrid |
+| Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | TfNSW / Sydney Trains, Commonwealth Bank, Westpac, ANZ, EnergyAustralia, Transgrid |
 | Internships | `DISCORD_WEBHOOK_INTERNSHIPS` | Software / dev internships and vacation programs | same as dev jobs |
-| SEEK | `DISCORD_WEBHOOK_SEEK` | Junior / graduate / associate / entry-level software developer and engineer roles (same rules as dev jobs) | SEEK, via a self-hosted [omkarcloud/seek-scraper](https://github.com/omkarcloud/seek-scraper) |
+| SEEK (paused) | `DISCORD_WEBHOOK_SEEK` | Junior / graduate / associate / entry-level software developer and engineer roles (same rules as dev jobs) | SEEK, via a self-hosted [omkarcloud/seek-scraper](https://github.com/omkarcloud/seek-scraper) |
+
+**Paused sources:** AWS, Oracle, NEXTDC, CDC, Datacom, Equinix, Adzuna, Jooble, the Greenhouse/Lever/Ashby tech boards,
+Canva and SEEK. Their code and memory are kept. To resume one, add its name back to a feed in `Config.cs`.
 
 A feed only runs once its webhook secret is set. Location for the dev feeds: Greater Sydney within ~1 hour of
 Voyager Point, or fully remote in Australia. The same job found via two sources (e.g. Adzuna and the company's
@@ -20,7 +23,7 @@ Optional source keys (feeds work without them, with less coverage):
 - `ADZUNA_APP_ID` / `ADZUNA_APP_KEY`: <https://developer.adzuna.com> (Australian index). Note: as of Dec 2026 new keys only get 25 test calls and real use needs a paid plan, so this is off unless you choose to pay.
 - `JOOBLE_API_KEY`: free on request at <https://jooble.org/api/about>
 
-**SEEK:** SEEK's terms prohibit automated collection. The owner chose to accept that for low-volume personal alerts.
+**SEEK (paused since Dec 2026: its Cloudflare check blocks the scraper):** SEEK's terms prohibit automated collection. The owner chose to accept that for low-volume personal alerts.
 The workflow builds omkarcloud/seek-scraper at a pinned commit and runs it in a Docker container with no secrets,
 then the `SEEK` source searches it (one page per search, once a day). If SEEK blocks it, the source shows up as
 failing in the weekly summary. To run it locally: start the scraper (`python run.py` in its repo) and set
@@ -111,7 +114,7 @@ DRY_RUN=true dotnet run -- run             # fetch everything, print instead of 
 
 ## Adding or removing employers
 
-Edit `Config.cs`. Supported site types: amazon.jobs, Oracle HCM, SuccessFactors RSS (TfNSW), SmartRecruiters,
+Edit `Config.cs`. Supported site types: amazon.jobs, Oracle HCM, SuccessFactors sitemaps (TfNSW, ANZ), SmartRecruiters,
 Workable and Workday. Many employers use one of the last three, so adding one is usually a single line.
 
 SEEK searches are in `Config.cs` (`SeekSearches`).

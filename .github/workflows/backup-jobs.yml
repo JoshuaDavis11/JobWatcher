@@ -90,8 +90,9 @@ jobs:
       # reading the new code. If it fails to start, the SEEK source reports as failing (other feeds are unaffected).
       - name: Start SEEK scraper
         id: seek
+        # Paused unless the repo variable SEEK_ENABLED is 'true' (SEEK blocks the scraper; see Config.cs).
         # Not on pull requests: keeps SEEK traffic to the daily run (test with a manual dry run instead).
-        if: ${{ steps.mode.outputs.mode == 'run' && github.event_name != 'pull_request' }}
+        if: ${{ vars.SEEK_ENABLED == 'true' && steps.mode.outputs.mode == 'run' && github.event_name != 'pull_request' }}
         continue-on-error: true
         env:
           SEEK_SCRAPER_SHA: b8348762f752ff5ca8c0e68e1027413abd87f222
