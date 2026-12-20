@@ -10,7 +10,8 @@ public sealed record FeedDefinition(
     string WebhookEnv,       // env var / GitHub secret holding the channel webhook
     string StateFile,        // memory file name (in the state folder); never rename once in use
     IReadOnlyList<string> SourceNames,
-    IFeedRules Rules);
+    IFeedRules Rules,
+    bool Paused = false);    // true = never fetched, posted or summarised; its memory file is kept
 
 /// <summary>
 /// Which sites to watch and what to search for. Edit this file to add/remove employers or feeds.
@@ -32,6 +33,10 @@ public static class Config
         new WorkableSource("Datacom", "datacom1", "Datacom"),
         new WorkdaySource("Equinix", "equinix.wd1.myworkdayjobs.com", "equinix", "External", "Equinix",
                           ["Sydney", "Australia"]),
+
+        // Banks
+        new WorkdaySource("CommBank", "cba.wd3.myworkdayjobs.com", "cba", "CommBank_Careers", "Commonwealth Bank",
+                          ["graduate", "junior", "associate engineer", "trainee", "network engineer"]),
 
         // Wide net for dev roles + internships (official APIs; optional ones are skipped until their key is set)
         new AdzunaSource("Adzuna",
@@ -72,17 +77,28 @@ public static class Config
 
     // ---------------- Feeds (Discord channels) ----------------
 
-    private static readonly string[] DevSources =
-        ["Adzuna", "Jooble", "AWS Dev", "TfNSW Dev", "Greenhouse", "Lever", "Ashby", "Canva", "Oracle", "Datacom", "NEXTDC", "Equinix"];
+    // Since Dec 2026 the owner only wants core employers: banks, Sydney Trains / TfNSW, government and energy.
+    // Everything else is paused, not deleted: a source only runs if a feed below names it. To resume one, add its name back.
+    // Paused for dev + internships: Adzuna, Jooble, AWS Dev, Greenhouse, Lever, Ashby, Canva, Oracle, Datacom, NEXTDC, Equinix.
+    // Paused for backup: AWS, Oracle, NEXTDC, CDC, Datacom, Equinix.
+    private static readonly string[] BackupSources = ["TfNSW", "CommBank"];
+    private static readonly string[] DevSources = ["TfNSW Dev", "CommBank"];
 
-    public static IReadOnlyList<FeedDefinition> Feeds() =>
+    /// <summary>The feeds that run.</summary>
+    public static IReadOnlyList<FeedDefinition> Feeds() => AllFeeds().Where(f => !f.Paused).ToList();
+
+    /// <summary>Every feed, including paused ones.</summary>
+    public static IReadOnlyList<FeedDefinition> AllFeeds() =>
     [
         new("backup", "Backup Job Watcher", "DISCORD_WEBHOOK_URL", "backup-jobs.json",
-            ["AWS", "Oracle", "TfNSW", "NEXTDC", "CDC", "Datacom", "Equinix"], new BackupRules()),
+            BackupSources, new BackupRules()),
         new("dev", "Dev Job Watcher", "DISCORD_WEBHOOK_DEV", "dev-jobs.json", DevSources, new DevRules(internships: false)),
         new("internships", "Internship Watcher", "DISCORD_WEBHOOK_INTERNSHIPS", "internships.json", DevSources, new DevRules(internships: true)),
         // Same rules as #dev-jobs (Greater Sydney or remote AU, permanent, junior), SEEK listings only.
-        new("seek", "SEEK Job Watcher", "DISCORD_WEBHOOK_SEEK", "seek-jobs.json", ["SEEK"], new DevRules(internships: false)),
+        // Paused: SEEK answers the scraper with a Cloudflare challenge (since 16 Dec 2026). To resume, also set the
+        // repo variable SEEK_ENABLED=true so the workflow starts the scraper.
+        new("seek", "SEEK Job Watcher", "DISCORD_WEBHOOK_SEEK", "seek-jobs.json", ["SEEK"], new DevRules(internships: false),
+            Paused: true),
     ];
 
     /// <summary>

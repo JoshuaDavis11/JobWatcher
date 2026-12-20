@@ -1,6 +1,6 @@
 # JobWatcher
 
-Personal job alerts for Sydney. A small .NET console app checks employer careers sites, job boards and SEEK
+Personal job alerts for Sydney. A small .NET console app checks employer careers sites
 once a day, filters out anything that isn't a fit, and posts what's new to Discord. It runs free on GitHub
 Actions, so no PC needs to be on.
 
@@ -13,7 +13,10 @@ Each feed posts to its own Discord channel and only runs once its webhook secret
 | `#backup-jobs` | Entry-level IT-side data centre, network and Sydney Trains telecoms roles |
 | `#dev-jobs` | Graduate / junior software developer and engineer roles (incl. tech graduate programs) |
 | `#internships` | Software / dev internships and vacation programs |
-| `#seek` | Junior / graduate software roles from SEEK |
+| `#seek` | **Paused.** Junior / graduate software roles from SEEK |
+
+**Currently watching core employers only:** Transport for NSW / Sydney Trains and Commonwealth Bank. The other sources
+(tech company boards, data centre operators, job aggregators, SEEK) are paused, not deleted: see `Config.cs`.
 
 ## What you'll see
 
