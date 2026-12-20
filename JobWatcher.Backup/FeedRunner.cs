@@ -18,7 +18,7 @@ public sealed class FeedRunner(FeedDefinition feed, HttpClient http, bool dryRun
     {
         var (state, isNew) = StateStore.Load(StatePath);
         if (isNew) { Console.WriteLine($"[{feed.Key}] no memory yet; skipping digest"); return; }
-        await Digest.PostAsync(state, Discord(), feed.DisplayName, now, tz, ct);
+        await Digest.PostAsync(state, Discord(), feed.DisplayName, feed.SourceNames, now, tz, ct);
         state.LastDigest = now;
         if (!dryRun) StateStore.Save(StatePath, state);
     }

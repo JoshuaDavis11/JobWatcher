@@ -7,10 +7,11 @@ namespace JobWatcher.Backup;
 /// <summary>Weekly Sunday summary so nothing gets missed.</summary>
 public static class Digest
 {
-    public static async Task PostAsync(WatcherState state, DiscordNotifier discord, string feedName, DateTimeOffset now, TimeZoneInfo tz, CancellationToken ct)
+    public static async Task PostAsync(WatcherState state, DiscordNotifier discord, string feedName, IReadOnlyList<string> sourceNames, DateTimeOffset now, TimeZoneInfo tz, CancellationToken ct)
     {
         var weekAgo = now.AddDays(-7);
-        var relevant = state.Jobs.Values.Where(j => j.Relevant == true).ToList();
+        // Paused sources are never fetched, so their listings would look open forever: leave them out.
+        var relevant = state.Jobs.Values.Where(j => j.Relevant == true && sourceNames.Contains(j.Listing.Source)).ToList();
         var open = relevant.Where(j => j.Status == JobStatus.Open).ToList();
 
         var newThisWeek = open.Where(j => j.LastChangeAt >= weekAgo && j.LastChange == ChangeKind.New).ToList();
@@ -28,7 +29,7 @@ public static class Digest
             Section("❌ Closed this week", closedThisWeek, DiscordNotifier.Grey, tz),
         };
 
-        var broken = state.Sources.Where(s => s.Value.ConsecutiveFailures > 0).ToList();
+        var broken = state.Sources.Where(s => sourceNames.Contains(s.Key) && s.Value.ConsecutiveFailures > 0).ToList();
         if (broken.Count > 0)
             embeds.Add(DiscordNotifier.TextEmbed("⚠️ Sites that couldn't be checked",
                 string.Join("\n", broken.Select(b => $"**{b.Key}**: failing for {b.Value.ConsecutiveFailures} run(s)")), DiscordNotifier.Red));
