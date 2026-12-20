@@ -25,9 +25,9 @@ public static class Config
     [
         // Backup-career employers (unchanged)
         new AmazonJobsSource(["datacenter", "data center", "data centre", "trainee", "technician"]),
-        new OracleSource(["Sydney", "Australia", "data centre technician trainee"]),
-        new TransportNswSource(["apprentice", "apprenticeship", "trainee", "traineeship", "telecommunications",
-                                "expression of interest", "intake", "cadet", "graduate"]),
+        new OracleSource("Oracle", "eeho.fa.us2.oraclecloud.com", "CX_45001", "Oracle", "https://careers.oracle.com/en/sites/jobsearch/job/",
+                         ["Sydney", "Australia", "data centre technician trainee"]),
+        new SuccessFactorsSource("TfNSW", "jobs.transport.nsw.gov.au", "Transport for NSW", "Sydney Trains", "NSW TrainLink"),
         new SmartRecruitersSource("NEXTDC", "NEXTDC", "NEXTDC"),
         new WorkableSource("CDC", "cdc-data-centres", "CDC Data Centres"),
         new WorkableSource("Datacom", "datacom1", "Datacom"),
@@ -37,6 +37,14 @@ public static class Config
         // Banks
         new WorkdaySource("CommBank", "cba.wd3.myworkdayjobs.com", "cba", "CommBank_Careers", "Commonwealth Bank",
                           ["graduate", "junior", "associate engineer", "trainee", "network engineer"]),
+        new OracleSource("Westpac", "ebuu.fa.ap1.oraclecloud.com", "CX", "Westpac",
+                         "https://ebuu.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/",
+                         ["graduate", "junior", "associate engineer", "trainee", "network engineer", "intern"]),
+        new SuccessFactorsSource("ANZ", "careers.anz.com", "ANZ"),
+
+        // Energy
+        new SuccessFactorsSource("EnergyAustralia", "jobs.energyaustralia.com.au", "EnergyAustralia"),
+        new SuccessFactorsSource("Transgrid", "careers.transgrid.com.au", "Transgrid"),
 
         // Wide net for dev roles + internships (official APIs; optional ones are skipped until their key is set)
         new AdzunaSource("Adzuna",
@@ -51,7 +59,7 @@ public static class Config
         ]),
         new JoobleSource("Jooble", ["junior developer, graduate software engineer, junior software engineer", "software internship, developer intern"]),
         new AmazonJobsSource(["software development engineer", "software engineer", "graduate", "intern"], name: "AWS Dev"),
-        new TransportNswSource(["software", "developer", "graduate", "intern", "ict"], name: "TfNSW Dev"),
+        new SuccessFactorsSource("TfNSW Dev", "jobs.transport.nsw.gov.au", "Transport for NSW", "Sydney Trains", "NSW TrainLink"),
         new AtsDirectorySource("Greenhouse", "greenhouse", TechCompanies),
         new AtsDirectorySource("Lever", "lever", TechCompanies),
         new AtsDirectorySource("Ashby", "ashby", TechCompanies),
@@ -81,8 +89,9 @@ public static class Config
     // Everything else is paused, not deleted: a source only runs if a feed below names it. To resume one, add its name back.
     // Paused for dev + internships: Adzuna, Jooble, AWS Dev, Greenhouse, Lever, Ashby, Canva, Oracle, Datacom, NEXTDC, Equinix.
     // Paused for backup: AWS, Oracle, NEXTDC, CDC, Datacom, Equinix.
-    private static readonly string[] BackupSources = ["TfNSW", "CommBank"];
-    private static readonly string[] DevSources = ["TfNSW Dev", "CommBank"];
+    private static string[] BanksAndEnergy => ["CommBank", "Westpac", "ANZ", "EnergyAustralia", "Transgrid"];
+    private static readonly string[] BackupSources = ["TfNSW", .. BanksAndEnergy];
+    private static readonly string[] DevSources = ["TfNSW Dev", .. BanksAndEnergy];
 
     /// <summary>The feeds that run.</summary>
     public static IReadOnlyList<FeedDefinition> Feeds() => AllFeeds().Where(f => !f.Paused).ToList();

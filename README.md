@@ -15,7 +15,8 @@ Each feed posts to its own Discord channel and only runs once its webhook secret
 | `#internships` | Software / dev internships and vacation programs |
 | `#seek` | **Paused.** Junior / graduate software roles from SEEK |
 
-**Currently watching core employers only:** Transport for NSW / Sydney Trains and Commonwealth Bank. The other sources
+**Currently watching core employers only:** Transport for NSW / Sydney Trains,
+Commonwealth Bank, Westpac, ANZ, EnergyAustralia and Transgrid. The other sources
 (tech company boards, data centre operators, job aggregators, SEEK) are paused, not deleted: see `Config.cs`.
 
 ## What you'll see

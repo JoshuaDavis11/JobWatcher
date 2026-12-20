@@ -1,0 +1,4 @@
+{"items":[{"requisitionList":[
+ {"Id":"1","Title":"Graduate Engineer","PostedDate":"2026-12-17","PrimaryLocationCountry":"AU","PrimaryLocation":"Melbourne, VIC, Australia","ShortDescriptionStr":"Join us","secondaryLocations":[{"Name":"Sydney, NSW, Australia"}]},
+ {"Id":"2","Title":"Graduate Engineer","PostedDate":"2026-12-17","PrimaryLocationCountry":"US","PrimaryLocation":"Austin","ShortDescriptionStr":"","secondaryLocations":[]}
+]}]}

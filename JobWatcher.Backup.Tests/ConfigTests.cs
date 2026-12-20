@@ -10,7 +10,7 @@ public sealed class ConfigTests
     public void OnlyCoreEmployersRun()
     {
         Assert.Equal(["backup", "dev", "internships"], Config.Feeds().Select(f => f.Key));
-        Assert.Equal(["CommBank", "TfNSW", "TfNSW Dev"],
+        Assert.Equal(["ANZ", "CommBank", "EnergyAustralia", "TfNSW", "TfNSW Dev", "Transgrid", "Westpac"],
             Config.Feeds().SelectMany(f => f.SourceNames).Distinct().Order(StringComparer.Ordinal));
     }
 

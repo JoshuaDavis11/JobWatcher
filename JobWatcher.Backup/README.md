@@ -7,8 +7,8 @@
 
 | Feed | Channel secret | What it posts | Sources |
 |---|---|---|---|
-| Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | TfNSW, Commonwealth Bank |
-| Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | TfNSW, Commonwealth Bank |
+| Backup careers | `DISCORD_WEBHOOK_URL` | IT-side data centre / network / Sydney Trains telecoms roles | TfNSW / Sydney Trains, Commonwealth Bank, Westpac, ANZ, EnergyAustralia, Transgrid |
+| Dev jobs | `DISCORD_WEBHOOK_DEV` | Graduate / junior software dev roles (any stack; C#/.NET tagged) | TfNSW / Sydney Trains, Commonwealth Bank, Westpac, ANZ, EnergyAustralia, Transgrid |
 | Internships | `DISCORD_WEBHOOK_INTERNSHIPS` | Software / dev internships and vacation programs | same as dev jobs |
 | SEEK (paused) | `DISCORD_WEBHOOK_SEEK` | Junior / graduate / associate / entry-level software developer and engineer roles (same rules as dev jobs) | SEEK, via a self-hosted [omkarcloud/seek-scraper](https://github.com/omkarcloud/seek-scraper) |
 
@@ -114,7 +114,7 @@ DRY_RUN=true dotnet run -- run             # fetch everything, print instead of 
 
 ## Adding or removing employers
 
-Edit `Config.cs`. Supported site types: amazon.jobs, Oracle HCM, SuccessFactors RSS (TfNSW), SmartRecruiters,
+Edit `Config.cs`. Supported site types: amazon.jobs, Oracle HCM, SuccessFactors sitemaps (TfNSW, ANZ), SmartRecruiters,
 Workable and Workday. Many employers use one of the last three, so adding one is usually a single line.
 
 SEEK searches are in `Config.cs` (`SeekSearches`).
