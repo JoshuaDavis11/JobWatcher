@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-21T00:24:33.5023939+00:00",
+  "LastRun": "2026-12-22T02:41:16.78087+00:00",
   "LastDigest": "2026-12-20T13:15:10.4328077+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
@@ -2404,7 +2404,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2576,7 +2576,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2652,7 +2652,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -4704,7 +4704,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-19T23:53:11.0139454+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
@@ -5000,7 +5000,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-08T00:26:31.6560261+00:00",
       "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
-      "MissedRuns": 0,
+      "MissedRuns": 1,
       "Relevant": true,
       "RelevanceReason": "AI: Entry-level data centre hardware and support role in Sydney.",
       "LastChange": "New",
@@ -5205,7 +5205,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: implementation consultant role, not hands-on IT infrastructure or hardware."
@@ -5224,7 +5224,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-19T23:53:11.0139454+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: service desk coordinator role, likely call-centre or administrative focused."
@@ -5243,7 +5243,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-19T23:53:11.0139454+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: service desk agent role, mainly phone/call-centre based."
@@ -5256,12 +5256,12 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Customer-Operations-Engineer--Entry-level-_JR-165189",
-        "Summary": "Posted 3 Days Ago",
+        "Summary": "Posted 4 Days Ago",
         "Key": "Equinix:JR-165189"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSeen": "2026-12-22T02:41:16.78087+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Relevant: entry-level data center operations engineer role involving physical hardware.",
@@ -5291,40 +5291,42 @@
   "Sources": {
     "AWS": {
       "LastSuccess": "2026-12-21T00:24:33.5023939+00:00",
-      "ConsecutiveFailures": 0,
+      "LastFailure": "2026-12-22T02:41:16.78087+00:00",
+      "LastError": "Response status code does not indicate success: 503 (Service Temporarily Unavailable).",
+      "ConsecutiveFailures": 1,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-19T23:53:11.0139454+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
-      "ConsecutiveFailures": 1,
+      "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-19T23:53:11.0139454+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
-      "ConsecutiveFailures": 1,
+      "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-21T00:24:33.5023939+00:00",
+      "LastSuccess": "2026-12-22T02:41:16.78087+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
