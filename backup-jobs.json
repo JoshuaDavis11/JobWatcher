@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-23T01:25:25.6563915+00:00",
+  "LastRun": "2026-12-24T01:29:47.6629706+00:00",
   "LastDigest": "2026-12-20T13:15:10.4328077+00:00",
   "ClassifierVersion": 7,
   "Jobs": {
@@ -94,7 +94,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Datacenter trainee role involving hands-on server and networking infrastructure work.",
@@ -152,10 +152,11 @@
         "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 4\u002B years of major internet routing protocols experience - 4\u002B years of working in a Linux/Unix environment experience - Experience in automation via Bash/shell scripting and Perl/Python programming Preferred: - 3\u002B years of work in large-scale networking environments experience - Experience troubleshooting and documenting findings, or experience dealing effectively with customers during problem resolution and operating efficiently under pressure - Knowledge of network analysis fundamentals and robust troubleshooting Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country thr\u2026",
         "Key": "AWS:10406937"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-24T01:29:47.6629706+00:00",
+      "MissedRuns": 2,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior network engineering role exceeding entry-level requirements."
     },
@@ -1463,10 +1464,11 @@
         "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Knowledge of network analysis fundamentals and robust troubleshooting - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 1\u002B years of work experience on optical communication systems, networking planning and optimization. - 1\u002B years of work experience on operating and maintaining optical (DWDM) networks Preferred: - Experience with Unix and scripting in Perl, shell, C or C\u002B\u002B - Experience working with customers to diagnose a problem and work towards resolution - Expertise in debugging and troubleshooting hardware; systems design and development - Experience working with ODM and CM suppliers of Optical\u2026",
         "Key": "AWS:10537358"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-24T01:29:47.6629706+00:00",
+      "MissedRuns": 2,
       "Relevant": false,
       "RelevanceReason": "AI: asks 1\u002B yrs optical experience: specialised optical network engineering role."
     },
@@ -1501,10 +1503,11 @@
         "Summary": "Employment type: full-time. AWS Infrastructure Services (AIS) owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS d \u2026 We support all AWS data Basic qualifications: - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 4\u002B years\u2019 experience with the rollout and operations of large DWDM networks and Optical network technologies - 3\u002B years\u2019 experience with optical planning and modelling tools Preferred: - Knowledge of network design, protocols and troubleshooting - Experience with network, system, or software architecture - Experience in a fast paced, dynamic organization - 3\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - Thorough understanding of deploying and operating high capacity DWDM and Optical network systems Acknowledgement of countr\u2026",
         "Key": "AWS:10537796"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-21T00:24:33.5023939+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-24T01:29:47.6629706+00:00",
+      "MissedRuns": 2,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: senior optical network engineering role."
     },
@@ -1579,7 +1582,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs: matches hardware and networking troubleshooting experience.",
@@ -1657,7 +1660,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: data center IT operations technician role involving hardware work.",
@@ -1888,7 +1891,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: entry-level hardware troubleshooting and networking role.",
@@ -2289,7 +2292,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role requiring electrical or mechanical trade qualifications."
@@ -2404,7 +2407,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Structured trainee program for early-career data center technicians.",
@@ -2576,7 +2579,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: School crossing supervisor role, completely unrelated to IT."
@@ -2652,7 +2655,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities role focused on electrical, cooling, and critical infrastructure management."
@@ -4705,7 +4708,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T00:57:52.4010535+00:00",
       "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
-      "MissedRuns": 0,
+      "MissedRuns": 1,
       "Relevant": true,
       "RelevanceReason": "AI: Desktop support engineering role involving hands-on IT equipment support.",
       "LastChange": "New",
@@ -5043,7 +5046,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities/engineering role requiring 10\u002B years experience, not IT server/network work."
@@ -5062,7 +5065,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: involves computer networking, hardware troubleshooting, cabling, and Sydney location.",
@@ -5083,7 +5086,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-14T09:32:19.9826579+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Engineering role requiring extensive networking and routing experience, not entry-level infrastructure."
@@ -5102,7 +5105,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5124,7 +5127,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5146,7 +5149,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 2\u002B yrs hardware: hands-on server deployment and hardware break/fix in Sydney data centre.",
@@ -5168,7 +5171,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-16T09:30:51.4921318+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Procurement and supply chain operations role, not hands-on IT hardware or infrastructure."
@@ -5187,7 +5190,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks 4\u002B yrs: requires 4\u002B years of network automation and routing experience."
@@ -5206,7 +5209,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: implementation consultant role, not hands-on IT infrastructure or hardware."
@@ -5225,7 +5228,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: service desk coordinator role, likely call-centre or administrative focused."
@@ -5244,7 +5247,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Not relevant: service desk agent role, mainly phone/call-centre based."
@@ -5257,12 +5260,12 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Customer-Operations-Engineer--Entry-level-_JR-165189",
-        "Summary": "Posted 5 Days Ago",
+        "Summary": "Posted 6 Days Ago",
         "Key": "Equinix:JR-165189"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: Relevant: entry-level data center operations engineer role involving physical hardware.",
@@ -5283,7 +5286,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-19T00:30:57.5045853+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Facilities/mechanical trade role focused on RME, electrical, and automation maintenance."
@@ -5302,7 +5305,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-23T01:25:25.6563915+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "AI: asks 1\u002B yrs: hands-on data centre server hardware and network troubleshooting in Sydney.",
@@ -5313,43 +5316,43 @@
   },
   "Sources": {
     "AWS": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "LastFailure": "2026-12-22T02:41:16.78087+00:00",
       "LastError": "Response status code does not indicate success: 503 (Service Temporarily Unavailable).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "CDC": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }

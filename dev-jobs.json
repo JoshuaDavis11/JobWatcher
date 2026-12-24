@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2026-12-23T01:25:25.6563915+00:00",
+  "LastRun": "2026-12-24T01:29:47.6629706+00:00",
   "LastDigest": "2026-12-20T13:15:10.4328077+00:00",
   "ClassifierVersion": 10,
   "Jobs": {
@@ -16,10 +16,11 @@
         "Summary": "Employment type: full-time. Do you like to use network and Unix systems engineering to deliver simple, sustainable, and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next- \u2026 Would you like to play a key role in driving the stability and sustainability of next-generation Basic qualifications: - 3\u002B years of non-internship professional software development experience - 2\u002B years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language - Experience working in a Linux/Unix environment Preferred: - 3\u002B years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor\u0027s degree in computer science or equivalent - Knowledg\u2026",
         "Key": "AWS Dev:10602671"
       },
-      "Status": "Open",
+      "Status": "Closed",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
       "LastSeen": "2026-12-22T02:41:16.78087+00:00",
-      "MissedRuns": 1,
+      "ClosedAt": "2026-12-24T01:29:47.6629706+00:00",
+      "MissedRuns": 2,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of non-internship professional software development experience\u0022"
     },
@@ -137,7 +138,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of software development experience\u0022"
@@ -156,7 +157,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -177,7 +178,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -198,7 +199,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -237,7 +238,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years\u0027 experience\u0022"
@@ -257,7 +258,7 @@
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
       "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
-      "MissedRuns": 0,
+      "MissedRuns": 1,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
     },
@@ -275,7 +276,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "asks: \u00222\u002B years of experience\u0022",
@@ -336,7 +337,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -375,7 +376,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -414,7 +415,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of professional experience\u0022"
@@ -433,7 +434,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: support and escalations role, not a software developer position"
@@ -472,7 +473,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: sales and account development role, not software engineering"
@@ -511,7 +512,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: technical services support role, not software development"
@@ -550,7 +551,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of total professional experience\u0022"
@@ -569,7 +570,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks: \u0022a few years\u0022 of backend experience"
@@ -588,7 +589,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -607,7 +608,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no specific junior or experience level stated in requirements"
@@ -666,7 +667,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -704,7 +705,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: hardware and data center technicians are not relevant software roles"
@@ -723,7 +724,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: consultant role is not a software engineering role"
@@ -782,7 +783,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Senior role requires senior experience level."
@@ -801,7 +802,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-10T09:40:46.0036208+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00224-6 years of systems engineering experience\u0022"
@@ -840,7 +841,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-11T10:55:48.1648348+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Support role without required junior/graduate title or experience quote."
@@ -919,7 +920,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "asks: \u00221\u002B years of software development experience\u0022",
@@ -940,7 +941,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: No experience level or junior evidence provided in the summary."
@@ -953,12 +954,12 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot / Silverwater, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Critical-Facilities-Engineer--Military-Transition-_JR-165188",
-        "Summary": "Posted 5 Days Ago",
+        "Summary": "Posted 6 Days Ago",
         "Key": "Equinix:JR-165188"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Non-software engineering discipline (critical facilities / data center infrastructure)."
@@ -971,69 +972,88 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Customer-Operations-Engineer--Entry-level-_JR-165189",
-        "Summary": "Posted 5 Days Ago",
+        "Summary": "Posted 6 Days Ago",
         "Key": "Equinix:JR-165189"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Title is operations/support engineer, not a software development or tech role."
+    },
+    "Lever:megaport-4c09a935-9ad4-4e94-8377-ee960d258dea": {
+      "Listing": {
+        "Source": "Lever",
+        "Id": "megaport-4c09a935-9ad4-4e94-8377-ee960d258dea",
+        "Title": "Compute Network Engineer",
+        "Company": "Megaport",
+        "Location": "Australia (remote)",
+        "Url": "https://jobs.lever.co/megaport/4c09a935-9ad4-4e94-8377-ee960d258dea",
+        "PostedAt": "2026-09-11T04:11:18.848+00:00",
+        "Summary": "Employment type: Full-time - Permanent. About Megaport We\u2019re not your typical tech company - and don\u2019t want to be. Megaport\u2019s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, an \u2026 We\u2019re publicly listed on the Australian Securities Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, and more. Headquartered in Brisbane with a crew of over 600 people spread across Asia-Pacific, Europe, and the Americas, our employees enjoy an environment that is collaborative, supportive, and (actually) fun. You\u0027ll work across leaf-spine fabrics, GPU and storage networks, and the automation that keeps them consistent at scale - partnering with internal engineering teams, vendors and integration partners to deliver infrastructure that is fast, predictable and operable. This is the first Compute Networking role based in Australia.",
+        "Key": "Lever:megaport-4c09a935-9ad4-4e94-8377-ee960d258dea"
+      },
+      "Status": "Open",
+      "FirstSeen": "2026-12-24T01:29:47.6629706+00:00",
+      "LastSeen": "2026-12-24T01:29:47.6629706+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No junior title or experience requirement stated for this engineering role."
     }
   },
   "Sources": {
     "AWS Dev": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "LastFailure": "2026-12-14T09:32:19.9826579+00:00",
       "LastError": "Response status code does not indicate success: 503 (Service Temporarily Unavailable).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW Dev": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Greenhouse": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Lever": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Ashby": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Canva": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2026-12-23T01:25:25.6563915+00:00",
+      "LastSuccess": "2026-12-24T01:29:47.6629706+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
