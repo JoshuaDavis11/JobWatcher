@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "LastRun": "2027-01-01T01:55:48.3382364+00:00",
+  "LastRun": "2027-01-02T01:59:39.3500915+00:00",
   "LastDigest": "2026-12-27T14:29:29.7221224+00:00",
   "ClassifierVersion": 10,
   "Jobs": {
@@ -158,7 +158,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -179,7 +179,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "title: Graduate",
@@ -200,7 +200,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -239,7 +239,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00223\u002B years\u0027 experience\u0022"
@@ -278,7 +278,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "asks: \u00222\u002B years of experience\u0022",
@@ -339,7 +339,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -378,7 +378,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -417,7 +417,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of professional experience\u0022"
@@ -436,7 +436,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: support and escalations role, not a software developer position"
@@ -475,7 +475,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: sales and account development role, not software engineering"
@@ -514,7 +514,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: technical services support role, not software development"
@@ -553,7 +553,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of total professional experience\u0022"
@@ -572,7 +572,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: asks: \u0022a few years\u0022 of backend experience"
@@ -591,7 +591,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -610,7 +610,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no specific junior or experience level stated in requirements"
@@ -669,7 +669,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: no junior or graduate experience indicators or requirements specified"
@@ -707,7 +707,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: hardware and data center technicians are not relevant software roles"
@@ -726,7 +726,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-07T03:02:49.1630191+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: consultant role is not a software engineering role"
@@ -785,7 +785,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-08T07:08:05.3882109+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Senior role requires senior experience level."
@@ -804,7 +804,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-10T09:40:46.0036208+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "asks 3\u002B years: \u00224-6 years of systems engineering experience\u0022"
@@ -843,7 +843,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-11T10:55:48.1648348+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Support role without required junior/graduate title or experience quote."
@@ -922,7 +922,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-15T15:26:19.3244555+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": true,
       "RelevanceReason": "asks: \u00221\u002B years of software development experience\u0022",
@@ -943,7 +943,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: No experience level or junior evidence provided in the summary."
@@ -956,12 +956,12 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot / Silverwater, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Critical-Facilities-Engineer--Military-Transition-_JR-165188",
-        "Summary": "Posted 14 Days Ago",
+        "Summary": "Posted 15 Days Ago",
         "Key": "Equinix:JR-165188"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Non-software engineering discipline (critical facilities / data center infrastructure)."
@@ -974,12 +974,12 @@
         "Company": "Equinix",
         "Location": "Alexandria / Mascot, Australia",
         "Url": "https://equinix.wd1.myworkdayjobs.com/External/job/Alexandria/Data-Center-Customer-Operations-Engineer--Entry-level-_JR-165189",
-        "Summary": "Posted 14 Days Ago",
+        "Summary": "Posted 15 Days Ago",
         "Key": "Equinix:JR-165189"
       },
       "Status": "Open",
       "FirstSeen": "2026-12-18T00:36:24.5721615+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: Title is operations/support engineer, not a software development or tech role."
@@ -998,7 +998,7 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-24T01:29:47.6629706+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: No junior title or experience requirement stated for this engineering role."
@@ -1017,64 +1017,374 @@
       },
       "Status": "Open",
       "FirstSeen": "2026-12-25T01:21:10.5751858+00:00",
-      "LastSeen": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
       "MissedRuns": 0,
       "Relevant": false,
       "RelevanceReason": "AI: title: Software Engineer without graduate, junior, or experience requirements"
+    },
+    "AWS Dev:10638399": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10638399",
+        "Title": "Data Center Operations Field Engineer, Global Field Operations",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10638399/data-center-operations-field-engineer-global-field-operations",
+        "PostedAt": "2026-12-29T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Are you passionate about keeping the world\u0027s largest cloud infrastructure running? Amazon Web Services (AWS) is looking for a motivated and technically skilled Data Center Operations Field Engineer to \u2026 Amazon Web Services (AWS) is looking for a motivated and technically skilled Data Center Operations Field Engineer to Basic qualifications: - 2\u002B years of computer networking experience, or experience with Network Protocols: TCP/IP, Ethernet, L2/L3 technologies - 2\u002B years of relevant work in a data center or other critical environment, or 2\u002B years of data center engineering or operations experience Preferred: - Experience in customer-facing roles - Experience that includes strong analytical skills, attention to detail, and effective communication abilities, or experience troubleshooting and debugging technical systems and experience in managing and troublshooting network - 2\u002B years of in d\u2026",
+        "Key": "AWS Dev:10638399"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "asks: \u00222\u002B years of computer networking experience\u0022",
+      "LastChange": "New",
+      "LastChangeAt": "2027-01-02T01:59:39.3500915+00:00"
+    },
+    "AWS Dev:10627866": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10627866",
+        "Title": "Systems Development Engineer, AWS Resilience",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10627866/systems-development-engineer-aws-resilience",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. When AWS has a large event, AWS Incident Response (AIR) takes the bridge. We coordinate the service teams that own the broken components and drive the event to mitigation. Then we build whatever would \u2026 Then we build whatever would Basic qualifications: - Experience in automating, deploying, and supporting large-scale infrastructure - Experience programming with at least one modern language such as Python, Ruby, Golang, Java, C\u002B\u002B, C#, Rust - Experience with Linux/Unix - Experience with CI/CD pipelines build processes Preferred: - Experience with distributed systems at scale Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS Dev:10627866"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or junior evidence provided in the ad."
+    },
+    "AWS Dev:10626465": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10626465",
+        "Title": "Network Development Engineer, Network - Core",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10626465/network-development-engineer-network-core",
+        "PostedAt": "2026-12-14T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Do you like to use network and Unix systems engineering to deliver simple, sustainable, and repeatable solutions? Would you like to play a key role in driving the stability and sustainability of next- \u2026 Would you like to play a key role in driving the stability and sustainability of next-generation Basic qualifications: - Knowledge of IP networking fundamentals and extensive experience in the application of IP protocols - Knowledge of network analysis fundamentals and robust troubleshooting - Experience in major internet routing protocols, specifically BGP and OSPF - Experience with network operating systems such as Cisco IOS and Junos - Experience working in a Linux/Unix environment Preferred: - Knowledge of IT best practice frameworks (ITIL, COBIT) and operational excellence concepts or methodologies - Knowledge of network hardware and packet forwarding architectures - Experience with \u2026",
+        "Key": "AWS Dev:10626465"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or junior evidence provided in the ad."
+    },
+    "AWS Dev:10632445": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10632445",
+        "Title": "Network Development Engineer, Corporate Network Automation Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10632445/network-development-engineer-corporate-network-automation-engineering",
+        "PostedAt": "2026-12-17T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon Corporate Network Automation Engineering Team owns automation for the deployment of every product and service that Network Engineering teams design and produce. In other words, we\u2019re the people \u2026 In other words, we\u2019re the people Basic qualifications: - 4\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience - 4\u002B years\u2019 hands-on experience in a network-focused technical role working with routing protocols and platforms in large-scale data centre and/or Enterprise Network - Solid understanding of network troubleshooting and performance including TCP performance (latency, jitter, buffers), throughput/packet rate testing, and L2/L3 path selection - Ability to discuss and compare features within routing protocols (e.g., BGP policy, OSPF LSDB, SD-WAN OMP) from a distributed systems perspective, with experience applying routing protocols to large-scale networks \u2026",
+        "Key": "AWS Dev:10632445"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00224\u002B years\u2019 hands-on experience\u0022"
+    },
+    "AWS Dev:10617389": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10617389",
+        "Title": "Systems Development Engineer",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10617389/systems-development-engineer",
+        "PostedAt": "2026-12-01T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. \u2026 Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. Basic qualifications: - 1\u002B years of contributing to automation for new and current system experience - Experience programming with at least one modern language such as Python, Ruby, Golang, Java, C\u002B\u002B, C#, Rust - Experience with Linux/Unix Preferred: - Experience operating 24x7 high-availability, distributed software applications and performance tuning software applications and optimizing fleet utilization - Understanding of network fundamentals (DNS, DHCP, TCP/IP, routing, load balancing, lo\u2026",
+        "Key": "AWS Dev:10617389"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "AI: asks: \u00221\u002B years\u0022",
+      "LastChange": "New",
+      "LastChangeAt": "2027-01-02T01:59:39.3500915+00:00"
+    },
+    "AWS Dev:10619012": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10619012",
+        "Title": "Systems Development Engineer, AWS Resilience",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10619012/systems-development-engineer-aws-resilience",
+        "PostedAt": "2026-12-03T00:00:00+00:00",
+        "Summary": "Employment type: full-time. When AWS has a large event, AWS Incident Response (AIR) takes the bridge. We coordinate the service teams that own the broken components and drive the event to mitigation. Then we build whatever would \u2026 Then we build whatever would Basic qualifications: - Experience in automating, deploying, and supporting large-scale infrastructure - Experience programming with at least one modern language such as Python, Ruby, Golang, Java, C\u002B\u002B, C#, Rust - Experience with Linux/Unix - Experience with CI/CD pipelines build processes Preferred: - Experience with distributed systems at scale Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS Dev:10619012"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or junior evidence provided in the ad."
+    },
+    "AWS Dev:10608812": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10608812",
+        "Title": "Security Engineer, AWS Security Incident Response",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10608812/security-engineer-aws-security-incident-response",
+        "PostedAt": "2026-11-18T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Security Incident Response is looking for technical Security Engineers that are passionate about learning new concepts and work well within a team environment to keep customers secure. We value en \u2026 We value engineers Basic qualifications: - 4\u002B years of scripting, programming, and security code review in a common programming language (non-internship) experience - 4\u002B years of troubleshooting systems issues, analyzing logs, or automating basic tasks using command line tools (non-internship) experience - 3\u002B years of hands-on work developing security solutions through traditional scripting or agentic coding approaches experience - Bachelor\u0027s degree in computer science or equivalent - Knowledge of industry-based security vulnerabilities and remediation techniques - Experience in security operations, risk management, and incident response - Strong understanding of AI and machine learning c\u2026",
+        "Key": "AWS Dev:10608812"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: asks: \u00224\u002B years\u0022"
+    },
+    "AWS Dev:10617242": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10617242",
+        "Title": "System Development Engineer, ICON",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10617242/system-development-engineer-icon",
+        "PostedAt": "2026-11-30T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon has an opportunity for a System Development Engineer in our specialist Intelligent Cloud Hosting (ICON) team. This team hosts Amazon\u2019s websites including Amazon\u2019s global marketplaces and partne \u2026 This team hosts Amazon\u2019s websites including Amazon\u2019s global marketplaces and partner Basic qualifications: - Experience in automating, deploying, and supporting infrastructure - Experience programming with at least one modern language such as Python, Ruby, Golang, Java, C\u002B\u002B, C#, Rust - Experience in networking, storage systems, operating systems and hands-on systems engineering Preferred: - Experience with CI/CD pipelines build processes - Knowledge of computer science fundamentals such as object-oriented design, operating systems, algorithms, data structures, and complexity analysis Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians\u2026",
+        "Key": "AWS Dev:10617242"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or junior evidence provided in the ad."
+    },
+    "AWS Dev:10606631": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10606631",
+        "Title": "Commissioning Engineer",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10606631/commissioning-engineer",
+        "PostedAt": "2026-11-16T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud growing. We support all AWS data ce \u2026 3\u002B years\u2019 experience in any one of the following areas: Commissioning; Experience with stakeholder management \u2022 Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS Dev:10606631"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years\u2019 experience\u0022"
+    },
+    "AWS Dev:10591896": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10591896",
+        "Title": "ICT Design Engineer, DC Design Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10591896/ict-design-engineer-dc-design-engineering",
+        "PostedAt": "2026-10-28T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - Experience in industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities - Experience with the design, construction, operation, or maintenance of mission critical facilities, especially data centers - Experience in commissioning of ICT / telecommunications infrastructure. - 2\u002B years of infrastructure, construction, or data center operations experience with hands-on ICT / structured cabling / telecommunications physical-layer design Preferred: - Bachelor\u0027s degree in Electrical Engineering or a related field - Professional Engineer License -\u2026",
+        "Key": "AWS Dev:10591896"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: asks: \u00222\u002B years\u0022 in non-software infrastructure operations"
+    },
+    "AWS Dev:10598704": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10598704",
+        "Title": "Tech Ops Engineer - Incident Management, Central Technical Operations Services (CTOS)",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10598704/tech-ops-engineer-incident-management-central-technical-operations-services-ctos",
+        "PostedAt": "2026-11-06T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Amazon is seeking an exceptional Systems Engineer to join our world-class Central Technical Operations Services (C-TOS) team as an Incident Manager commanding high impact calls with stakeholders drivi \u2026 Amazon is seeking an exceptional Systems Engineer to join our world-class Central Technical Operations Services (C-TOS) team as an Incident Manager commanding high impact calls with stakeholders driving Basic qualifications: - Bachelor\u0027s degree or equivalent, or experience in operations management - Experience with automation or working with scripting languages like Python, Java, Perl, PHP, Ruby, Bash, Shell, or equivalent - Knowledge of fundamentals of networking, security, databases (relational or NoSQL), operating systems (Unix, Linux, and/or Windows) - Experience driving collaborative projects from conception to delivery - Fluent written and verbal communication skills in English, wit\u2026",
+        "Key": "AWS Dev:10598704"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: No experience level or junior evidence provided in the ad."
+    },
+    "AWS Dev:10554925": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10554925",
+        "Title": "Optical Network Development Engineer, Core Networking",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10554925/optical-network-development-engineer-core-networking",
+        "PostedAt": "2026-09-21T00:00:00+00:00",
+        "Summary": "Employment type: full-time. If you like to work with new technologies and optimizing existing technology have experience participating in network/systems support for a large-scale enterprise or service provider environment, we w \u2026 If you like to work with new technologies and optimizing existing technology have experience participating in network/systems support for a large-scale enterprise or service provider environment, we would Basic qualifications: - 4\u002B years of working in a Linux/Unix environment experience - 4\u002B years of experience with optical planning and modeling tools. - 4\u002B years of experience with optical network design and troubleshooting. - 1\u002B years of professional development experience with Python or a similar tool for network automation scripting. Preferred: - Experience in Unix, or experience scripting in one or more language (e.g. Bash, Python, Perl, Ruby) - 4\u002B years of network engineering and dep\u2026",
+        "Key": "AWS Dev:10554925"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": true,
+      "RelevanceReason": "asks: \u00221\u002B years of professional development experience\u0022",
+      "LastChange": "New",
+      "LastChangeAt": "2027-01-02T01:59:39.3500915+00:00"
+    },
+    "AWS Dev:10531252": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10531252",
+        "Title": "Controls Design Engineer, Controls Design Engineering",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10531252/controls-design-engineer-controls-design-engineering",
+        "PostedAt": "2026-09-07T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 4\u002B years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience - 4\u002B years of engineering, installation, or startup/commissioning of electrical and mechanical systems experience - Knowledge of Microsoft Office including Outlook, Word, and Excel - Experience researching new designs, technologies, and construction methods of data center equipment and facilities - Good understanding of electrical diagrams, control diagrams, building operations, control circuits, industrial HVAC Preferred: - Professional Engineer License - Ex\u2026",
+        "Key": "AWS Dev:10531252"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "AI: asks: \u00224\u002B years\u0022"
+    },
+    "AWS Dev:10406352": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "10406352",
+        "Title": "Systems Engineer, Route 53",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/10406352/systems-engineer-route-53",
+        "PostedAt": "2026-04-29T00:00:00+00:00",
+        "Summary": "Employment type: full-time. G\u0027day! You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the abi \u2026 You\u0027ve found an opportunity that could define your next chapter.Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability Basic qualifications: - Bachelor\u0027s degree in Systems Engineering, Computer Science, or related field or relevant work experience - 5\u002B years of highly scalable systems experience - Knowledge of networking protocols such as HTTP, DNS and TCP/IP - Experience with automation or working with scripting languages like Python, Java, Perl, PHP, Ruby, Bash, Shell, or equivalent - Experience in Linux OS and network troubleshooting Preferred: - Experience with AWS, networks and operating systems - Experien\u2026",
+        "Key": "AWS Dev:10406352"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00225\u002B years of highly scalable systems experience\u0022"
+    },
+    "AWS Dev:3179480": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "3179480",
+        "Title": "Systems Engineer, Region Services",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/3179480/systems-engineer-region-services",
+        "PostedAt": "2026-02-12T00:00:00+00:00",
+        "Summary": "Employment type: full-time. Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. \u2026 Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment. Basic qualifications: - 3\u002B years of experience with Linux, using the command line and basic administration, and computer networking fundamentals - 3\u002B Years of Operations experience working with CI/CD Pipelines and deployment systems like; Terraform, Github Actions, Jenkins, or others - Able to troubleshoot at all levels, from network to operating systems to software applications - 3\u002B Years working in Linux or other UNIX based Operating Systems - Experience supporting cloud systems or other s\u2026",
+        "Key": "AWS Dev:3179480"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00223\u002B years of experience\u0022"
+    },
+    "AWS Dev:3161701": {
+      "Listing": {
+        "Source": "AWS Dev",
+        "Id": "3161701",
+        "Title": "Network Development Engineer",
+        "Company": "Amazon Web Services",
+        "Location": "Sydney, New South Wales, AUS",
+        "Url": "https://www.amazon.jobs/en/jobs/3161701/network-development-engineer",
+        "PostedAt": "2026-01-19T00:00:00+00:00",
+        "Summary": "Employment type: full-time. AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we\u2019re the people who keep the cloud running. We support all AWS data ce \u2026 We support all AWS data centers Basic qualifications: - 4\u002B years of major internet routing protocols experience - 4\u002B years of working in a Linux/Unix environment experience Preferred: - 1\u002B years of automation scripting using Python, Bash, Shell and/or Perl experience Acknowledgement of country: In the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community.",
+        "Key": "AWS Dev:3161701"
+      },
+      "Status": "Open",
+      "FirstSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "LastSeen": "2027-01-02T01:59:39.3500915+00:00",
+      "MissedRuns": 0,
+      "Relevant": false,
+      "RelevanceReason": "asks 3\u002B years: \u00224\u002B years of major internet routing protocols experience\u0022"
     }
   },
   "Sources": {
     "AWS Dev": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "LastFailure": "2026-12-14T09:32:19.9826579+00:00",
       "LastError": "Response status code does not indicate success: 503 (Service Temporarily Unavailable).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "TfNSW Dev": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Greenhouse": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Lever": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Ashby": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Canva": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Oracle": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Datacom": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "LastFailure": "2026-12-21T00:24:33.5023939+00:00",
       "LastError": "Response status code does not indicate success: 429 (Too Many Requests).",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "NEXTDC": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     },
     "Equinix": {
-      "LastSuccess": "2027-01-01T01:55:48.3382364+00:00",
+      "LastSuccess": "2027-01-02T01:59:39.3500915+00:00",
       "ConsecutiveFailures": 0,
       "FailureAlertSent": false
     }
